@@ -98,14 +98,14 @@ function splitPlot(puzzle) {
         for (const { p, text } of group) {
             paragraphs.set(p, paragraphs.has(p) ? `${paragraphs.get(p)} ${text}` : text);
         }
-        return [...paragraphs].map(([p, text]) => ({ p, text }));
+        return [...paragraphs.values()];
     });
 }
 
 function cluesFor(film) {
     return [
         ...splitPlot(film.puzzle).map((paragraphs) => ({ paragraphs })),
-        { label: 'Year', value: `${film.year}, ${film.won ? 'won' : 'nominated for'} Best Picture` },
+        { label: 'Year', value: film.year + (film.won ? ', won Best Picture' : '') },
         { label: 'Director', value: film.director.join(', ') },
         { label: 'Starring', value: film.starring.join(', ') },
         { label: 'Title', value: wordShape(film.name), shape: true },
@@ -200,16 +200,13 @@ function startRound(film, { mode = 'random', day = null, label = 'Random film', 
     $('answer').hidden = true;
     $('source').hidden = true;
     $('fullPlot').open = false;
-    $('facts').replaceChildren();
     $('plot').replaceChildren();
     $('guessInput').value = '';
     closeSuggestions();
     say('');
-
-    $('roundLabel').textContent = label;
-    $('dailyBtn').setAttribute('aria-current', mode === 'daily');
-    $('seasonBtn').setAttribute('aria-current', mode === 'season');
-    $('randomBtn').setAttribute('aria-current', mode === 'random');
+    setSign('Name this film', { label, note: 'Best Picture nominee' });
+    renderMisses();
+    renderFacts();
     $('progress').replaceChildren(...round.clues.map(() => document.createElement('span')));
 
     if (mode === 'group') {
@@ -218,47 +215,76 @@ function startRound(film, { mode = 'random', day = null, label = 'Random film', 
     }
     const stage = resume ? Math.min(resume.stage, round.clues.length - 1) : 0;
     while (round.stage < stage) showNextClue();
-    renderMisses();
     if (resume?.outcome) finish(resume.outcome, { replay: true });
     window.scrollTo(0, 0);
 }
+
+// The marquee: a small line, and the big one that ends up spelling the title.
+// Each letter is its own element so they can drop in one after another.
+function setSign(text, { label, note, drop = false } = {}) {
+    if (label !== undefined) $('roundLabel').textContent = label;
+    if (note !== undefined) $('signNote').textContent = note;
+    let i = 0;
+    const words = text.split(' ').map((word) => {
+        const span = document.createElement('span');
+        span.append(...[...word].map((ch) => {
+            const letter = document.createElement('span');
+            letter.textContent = ch;
+            letter.style.setProperty('--i', i++);
+            if (ch === '_') letter.className = 'blank';
+            return letter;
+        }));
+        return span;
+    });
+    $('sign').replaceChildren(...words.flatMap((word, w) => (w ? [' ', word] : [word])));
+    $('sign').setAttribute('aria-label', text);
+    $('sign').style.setProperty('--length', text.length);
+    $('sign').classList.toggle('drop', drop);
+    $('marquee').classList.remove('chase');
+}
+
+const paragraph = (text) => {
+    const p = document.createElement('p');
+    p.textContent = text;
+    return p;
+};
 
 function showNextClue() {
     round.stage += 1;
     const clue = round.clues[round.stage];
 
     if (clue.paragraphs) {
-        $('plot').querySelectorAll('.new').forEach((span) => span.classList.remove('new'));
-        for (const { p, text } of clue.paragraphs) {
-            // A part can start mid-paragraph; carry on in the same one.
-            const last = $('plot').lastElementChild;
-            const span = document.createElement('span');
-            span.className = 'new';
-            if (last && last.dataset.p === String(p)) {
-                span.textContent = ` ${text}`;
-                last.append(span);
-            } else {
-                const paragraph = document.createElement('p');
-                paragraph.dataset.p = p;
-                span.textContent = text;
-                paragraph.append(span);
-                $('plot').append(paragraph);
-            }
-        }
+        const reel = document.createElement('section');
+        const heading = document.createElement('h3');
+        heading.textContent = `Reel ${round.stage + 1}`;
+        reel.className = 'reel new';
+        reel.append(heading, ...clue.paragraphs.map(paragraph));
+        $('plot').append(reel);
     } else {
-        const dt = document.createElement('dt');
-        const dd = document.createElement('dd');
-        dt.textContent = clue.label;
-        dd.textContent = clue.value;
-        dt.className = 'new';
-        dd.className = clue.shape ? 'new shape' : 'new';
-        $('facts').append(dt, dd);
+        renderFacts();
+        if (clue.shape) setSign(clue.value);
     }
     renderStatus();
     if (round.mode === 'group') {
         fitPlot();
         startTimer();
     }
+}
+
+// Clues still to come show their number, so you know what you'd be buying.
+function renderFacts() {
+    const { clues, stage, outcome } = round;
+    $('facts').replaceChildren(...clues.flatMap((clue, i) => {
+        if (clue.paragraphs || (outcome && clue.shape)) return [];
+        const open = outcome || i <= stage;
+        const dt = document.createElement('dt');
+        const dd = document.createElement('dd');
+        dt.textContent = clue.label;
+        dd.textContent = open ? clue.value : `Clue ${i + 1}`;
+        const state = [!open && 'locked', i === stage && !outcome && 'new', clue.shape && open && 'shape'];
+        dt.className = dd.className = state.filter(Boolean).join(' ');
+        return [dt, dd];
+    }));
 }
 
 function renderStatus() {
@@ -297,8 +323,7 @@ function nextClue() {
     showNextClue();
     saveProgress();
     const isFact = !round.clues[round.stage].paragraphs;
-    const added = isFact ? $('facts').lastElementChild : [...$('plot').querySelectorAll('.new')].at(-1);
-    added.scrollIntoView({ block: 'nearest' });
+    $(isFact ? 'facts' : 'plot').querySelector(isFact ? 'dd.new' : '.reel:last-child').scrollIntoView({ block: 'nearest' });
 }
 
 function tallyText() {
@@ -327,32 +352,24 @@ function finish(outcome, { replay = false } = {}) {
         if (mode === 'daily') updateStreak();
     }
 
+    const won = outcome === 'won';
     $('banner').textContent = {
         won: `Correct on clue ${round.stage + 1}!`,
-        lost: 'Out of guesses. It was:',
-        revealed: 'The answer:',
+        lost: 'Out of guesses',
+        revealed: "Here's the answer",
     }[outcome];
     $('banner').className = `banner ${outcome}`;
-    $('answerTitle').textContent = film.name;
-    $('answerMeta').textContent = [
-        `${film.year}, ${film.won ? 'won Best Picture' : 'nominated for Best Picture'}`,
-        `directed by ${film.director.join(', ')}`,
-        `starring ${film.starring.join(', ')}`,
-    ].join(' · ');
-
+    setSign(film.name, { note: `${film.year} ${film.won ? 'winner' : 'nominee'}`, drop: !replay });
+    $('marquee').classList.toggle('chase', won && !replay);
     $('tally').textContent = tallyText();
     $('shareBtn').hidden = mode !== 'season' && outcome === 'revealed';
     if (mode === 'group') $('nextFilmBtn').textContent = 'Next film';
     else $('nextFilmBtn').textContent = mode === 'season' && seasonTally().left ? 'Next nominee' : 'Play a random film';
 
-    // Show the whole puzzle once it's over; the answer covers the other clues.
-    $('facts').replaceChildren();
+    // The whole puzzle and every credit, now that it's over.
+    renderFacts();
     $('misses').replaceChildren();
-    $('plot').replaceChildren(...film.puzzle.split(/\n+/).map((text) => {
-        const paragraph = document.createElement('p');
-        paragraph.textContent = text;
-        return paragraph;
-    }));
+    $('plot').replaceChildren(...film.puzzle.split(/\n+/).map(paragraph));
 
     $('wikiLink').textContent = decodeURIComponent(film.wiki.split('/wiki/')[1]).replaceAll('_', ' ');
     $('wikiLink').href = film.wiki;
@@ -380,11 +397,7 @@ $('fullPlot').addEventListener('toggle', async () => {
         if (!response.ok) throw new Error(response.status);
         const { plot } = await response.json();
         if (box.dataset.file !== file) return; // a new round started meanwhile
-        box.replaceChildren(...plot.split(/\n+/).map((text) => {
-            const paragraph = document.createElement('p');
-            paragraph.textContent = text;
-            return paragraph;
-        }));
+        box.replaceChildren(...plot.split(/\n+/).map(paragraph));
         box.dataset.loaded = file;
     } catch {
         box.textContent = "The full plot didn't load. Close this and open it again to retry.";
@@ -396,17 +409,19 @@ $('fullPlot').addEventListener('toggle', async () => {
 // For playing off a shared screen: the room calls out guesses, so there's no
 // guess bar or hearts. Each film waits until the host has looked up the answer.
 function waitForHost() {
-    $('readyTitle').textContent = `Film ${round.film.id}`;
+    setSign(`Film ${round.film.id}`, { label: 'Up next' });
     $('hostAddress').textContent = `${location.host}${location.pathname}?host`;
     $('clueLabel').textContent = '';
     $('ready').hidden = false;
     $('dock').hidden = true;
     window.scrollTo(0, 0);
+    $('startBtn').focus({ preventScroll: true }); // so Space or Enter starts it
 }
 
 function startGroupRound() {
     $('ready').hidden = true;
     $('dock').hidden = false;
+    setSign('Name this film', { label: `Film ${round.film.id}` });
     showNextClue();
 }
 
@@ -414,7 +429,7 @@ function startGroupRound() {
 function fitPlot() {
     const root = document.documentElement;
     if (view !== 'group' || !round || round.outcome) return;
-    for (let size = 44; size >= 20; size -= 1) {
+    for (let size = 44; size >= 17; size -= 1) {
         root.style.setProperty('--plot-size', `${size}px`);
         if (root.scrollHeight <= root.clientHeight) break;
     }
@@ -468,7 +483,7 @@ function showHostAnswer(number) {
         startRound(film, { mode: 'host', label: `Film ${film.id}` });
         finish('revealed', { replay: true });
     } else {
-        showMessage(number ? 'No film has that number.' : 'Enter the number to see the answer. Keep this screen to yourself.');
+        showMessage('For the host', number ? 'No film has that number.' : 'Enter the number to see the answer. Keep this screen to yourself.');
     }
 }
 
@@ -664,11 +679,11 @@ $('shareBtn').addEventListener('click', async () => {
 
 /* ---------- choosing a puzzle ---------- */
 
-function showMessage(text) {
+function showMessage(sign, text) {
     stopTimer();
     round = null;
+    setSign(sign, { label: 'Movie Guesser', note: '' });
     $('round').hidden = true;
-    $('dock').hidden = true;
     $('message').hidden = false;
     $('message').textContent = text;
 }
@@ -686,7 +701,7 @@ function playDaily() {
 
 function playSeason() {
     if (!season) {
-        showMessage('New nominees are only here between the nominations and the ceremony. Try the daily puzzle or a random film.');
+        showMessage('Back in January', 'New nominees are only here between the nominations and the ceremony. Try the daily puzzle or a random film.');
         return;
     }
     const progress = seasonProgress();
@@ -712,7 +727,7 @@ function playRandom() {
     const pool = $('pool').value;
     const inRange = films.filter((film) => film.year >= min && film.year <= max && inPool(film, pool));
     if (!inRange.length) {
-        showMessage('No films match. Try a wider range of years, or all films.');
+        showMessage('No films match', 'Try a wider range of years, or all films.');
         return;
     }
     // No upper limit is saved as null, so next year's films are included too.
@@ -731,63 +746,65 @@ function playRandom() {
     const unspoiled = fresh.filter((film) => film.id !== daily); // keep today's puzzle a surprise
     const choices = [unspoiled, fresh, inRange].find((list) => list.length);
     const film = choices[Math.floor(Math.random() * choices.length)];
-    if (view === 'group') {
-        // The bare ?group address has no film yet, so fill it in.
-        const save = new URLSearchParams(location.search).has('id') ? 'pushState' : 'replaceState';
-        history[save](null, '', `?group&id=${film.id}`);
-        startRound(film, { mode: 'group', label: `Film ${film.id}` });
-        return;
-    }
-    history.pushState(null, '', `?id=${film.id}`);
-    startRound(film);
+    // Name the film in the address, so a reload or a shared link brings it back.
+    history.replaceState(null, '', view === 'group' ? `?group&id=${film.id}` : `?id=${film.id}`);
+    startFilm(film);
 }
 
-// The address decides the puzzle: ?id=1234 is that film, ?nominees is the
-// new nominees, and neither is the daily. Adding ?group plays on a shared
-// screen, and ?host=1234 is the host's answer.
+function startFilm(film) {
+    startRound(film, view === 'group' ? { mode: 'group', label: `Film ${film.id}` } : {});
+}
+
+// The address decides the puzzle: ?id=1234 is that film, ?random picks one,
+// ?nominees is the new nominees, and none of them is the daily. ?group plays
+// on a shared screen, and ?host=1234 is the host's answer.
 function playFromAddress() {
     const params = new URLSearchParams(location.search);
     const id = params.get('id');
     view = ['group', 'host'].find((name) => params.has(name)) ?? 'solo';
+    let mode = view;
+    if (view === 'solo') mode = params.has('nominees') ? 'season' : id !== null || params.has('random') ? 'random' : 'daily';
+
     document.body.dataset.view = view;
+    document.body.dataset.mode = mode;
+    for (const name of ['daily', 'season', 'random', 'group']) {
+        $(`${name}Btn`).setAttribute('aria-current', name === mode);
+    }
     stopTimer();
 
-    if (view === 'host') {
+    if (mode === 'host') {
         showHostAnswer(params.get('host'));
-    } else if (view === 'group' && id === null) {
-        playRandom();
-    } else if (params.has('nominees')) {
+    } else if (mode === 'season') {
         playSeason();
-    } else if (id === null) {
+    } else if (mode === 'daily') {
         playDaily();
+    } else if (id === null) {
+        playRandom();
     } else if (filmsById.has(Number(id))) {
-        startRound(filmsById.get(Number(id)), view === 'group' ? { mode: 'group', label: `Film ${id}` } : {});
+        startFilm(filmsById.get(Number(id)));
     } else {
-        showMessage('That puzzle does not exist. Try the daily puzzle or a random film.');
+        showMessage('No such film', 'That puzzle does not exist. Try the daily puzzle or a random film.');
     }
 }
 
-$('dailyBtn').addEventListener('click', () => {
-    history.pushState(null, '', location.pathname);
-    playDaily();
-});
-$('randomBtn').addEventListener('click', playRandom);
-$('groupBtn').addEventListener('click', () => {
-    history.pushState(null, '', '?group');
+function go(address, { replace = false } = {}) {
+    history[replace ? 'replaceState' : 'pushState'](null, '', address);
     playFromAddress();
-});
-$('exitGroupBtn').addEventListener('click', () => {
-    history.pushState(null, '', location.pathname);
-    playFromAddress();
-});
-$('seasonBtn').addEventListener('click', () => {
-    history.pushState(null, '', '?nominees');
-    playSeason();
-});
+}
+
+const anotherFilm = () => (view === 'group' ? '?group' : '?random');
+
+$('dailyBtn').addEventListener('click', () => go(location.pathname));
+$('seasonBtn').addEventListener('click', () => go('?nominees'));
+$('randomBtn').addEventListener('click', () => go('?random'));
+$('groupBtn').addEventListener('click', () => go('?group'));
 $('nextFilmBtn').addEventListener('click', () => {
     if (round.mode === 'season' && seasonTally().left) playSeason();
-    else playRandom();
+    else go(anotherFilm());
 });
+for (const id of ['pool', 'minYear', 'maxYear']) {
+    $(id).addEventListener('change', () => go(anotherFilm(), { replace: true }));
+}
 window.addEventListener('popstate', playFromAddress);
 
 async function loadJson(path) {
@@ -797,12 +814,12 @@ async function loadJson(path) {
 }
 
 async function init() {
-    setTheme(document.documentElement.dataset.theme || 'light');
+    setTheme(document.documentElement.dataset.theme);
     try {
         [films, schedule] = await Promise.all([loadJson('db.json'), loadJson('daily.json')]);
     } catch (error) {
         console.error(error);
-        showMessage("The films didn't load. Check your connection and refresh the page.");
+        showMessage('Out of order', "The films didn't load. Check your connection and refresh the page.");
         return;
     }
     films.forEach((film) => (film.key = normalize(film.name)));
