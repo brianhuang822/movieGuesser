@@ -4,17 +4,22 @@ import anthropic
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-def obfuscate_plot(plot_text, client):
+from title_leak import leaks_title
+
+MODEL = "claude-haiku-5-5"
+
+def obfuscate_plot(title, plot_text, client):
     """Use Claude to obfuscate a movie plot by removing identifying information."""
 
-    prompt = f"""Please rewrite the following movie plot by removing all unique proper nouns and identifying features, but keep the general plotline the same.
+    prompt = f"""Please rewrite the following movie plot by removing all unique proper nouns and identifying features, but keep the general plotline the same. It is a puzzle: players read it and guess the movie.
 
 Rules:
-- Replace character names with generic pseudonyms (e.g., "John", "Sarah", "Detective Smith")
+- Replace character names with roles or generic pseudonyms (e.g., "the detective", "John", "Sarah")
 - Replace specific place names with generic descriptions (e.g., "Paris" → "a European city", "New York" → "a large city")
 - Keep time periods, general settings, and occupations/roles as long as they're generic enough
 - Preserve the story structure and key plot points
-- Do NOT mention the movie title or any uniquely identifying details
+- The movie is called "{title}". Never use the title, or its distinctive words, anywhere in the rewrite. Find another word even where the title is an everyday word
+- Aim for about 300 words in 4 to 6 paragraphs, with a blank line between paragraphs
 - Keep it natural and readable
 - Only put the obfuscated plot, do not put any other text into the output as we use it in JSON later
 
@@ -23,15 +28,23 @@ Original plot:
 
 Obfuscated plot:"""
 
-    message = client.messages.create(
-        model="claude-3-5-haiku-20241022",
-        max_tokens=2000,
-        messages=[
-            {"role": "user", "content": prompt}
-        ]
-    )
+    for _ in range(3):
+        message = client.messages.create(
+            model=MODEL,
+            max_tokens=16000,
+            messages=[
+                {"role": "user", "content": prompt}
+            ]
+        )
+        if message.stop_reason != "end_turn":
+            raise RuntimeError(f"stopped early: {message.stop_reason}")
 
-    return message.content[0].text.strip()
+        # The model thinks first, so the answer isn't always the first block.
+        text = "".join(block.text for block in message.content if block.type == "text").strip()
+        if text and not leaks_title(title, text):
+            return text
+
+    raise RuntimeError("the rewrite kept using the title; write this one by hand")
 
 def process_single_file(json_file, output_dir, client):
     """Process a single movie file."""
@@ -51,7 +64,7 @@ def process_single_file(json_file, output_dir, client):
             return {'status': 'no_plot', 'file': json_file.name}
 
         # Obfuscate plot
-        obfuscated = obfuscate_plot(plot, client)
+        obfuscated = obfuscate_plot(movie_data['name'], plot, client)
 
         # Create new JSON with only obfuscated_plot
         output_data = {
@@ -73,12 +86,8 @@ def process_movie_files(input_dir='movie_data', output_dir='obfuscated_movie_plo
     # Create output directory
     os.makedirs(output_dir, exist_ok=True)
 
-    # Initialize Anthropic client
-    api_key = os.environ.get('ANTHROPIC_API_KEY')
-    if not api_key:
-        raise ValueError("ANTHROPIC_API_KEY environment variable not set")
-
-    client = anthropic.Anthropic(api_key=api_key)
+    # Reads ANTHROPIC_API_KEY, or the sign-in saved by `ant auth login`
+    client = anthropic.Anthropic()
 
     # Get all JSON files
     input_path = Path(input_dir)

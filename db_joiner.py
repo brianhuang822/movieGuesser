@@ -1,44 +1,94 @@
+"""Builds db.json, the films the site loads, from movie_data/ and
+obfuscated_movie_plot/, and tops up the daily puzzle schedule in daily.json."""
 import json
-import os
+import random
+from datetime import date
 from pathlib import Path
 
+from title_leak import leaks_title
+
+DAILY_FILE = Path("daily.json")
+DAILY_MIN_LANGUAGES = 40   # famous enough for a puzzle everyone plays
+DAILY_MIN_PUZZLE = 800     # characters; shorter ones are too vague
+DAILY_DAYS_AHEAD = 60
+
+
+def load_films():
+    films, problems = [], []
+    for movie_file in sorted(Path("movie_data").glob("*.json")):
+        movie = json.loads(movie_file.read_text(encoding="utf-8"))
+        puzzle_file = Path("obfuscated_movie_plot") / movie_file.name
+        if not puzzle_file.exists():
+            problems.append(f"{movie_file.name}: no puzzle yet, run obfuscate_plots.py")
+            continue
+        puzzle = json.loads(puzzle_file.read_text(encoding="utf-8"))["obfuscated_plot"].strip()
+        if leaks_title(movie["name"], puzzle):
+            problems.append(f"{movie_file.name}: the puzzle contains the title")
+            continue
+        films.append({
+            "id": movie["id"],
+            "year": movie["year"],
+            "name": movie["name"],
+            "won": movie["won"],
+            "director": movie["director"],
+            "starring": movie["starring"],
+            "puzzle": puzzle,
+            "wiki": movie["wiki"],
+            # The full plot is most of the data, so the page loads it from
+            # movie_data/ only once the answer is revealed.
+            "file": movie_file.name,
+            "languages": movie["languages"],
+        })
+    return films, problems
+
+
+def update_daily(films, today):
+    """One film id per day. Past days never change; new films are shuffled
+    into the days ahead, and nothing repeats until every film has been used."""
+    # New films have few translations at first, so the latest year always counts.
+    latest = max(film["year"] for film in films)
+    pool = {
+        film["id"] for film in films
+        if len(film["puzzle"]) >= DAILY_MIN_PUZZLE
+        and (film["languages"] >= DAILY_MIN_LANGUAGES or film["year"] == latest)
+    }
+
+    if DAILY_FILE.exists():
+        daily = json.loads(DAILY_FILE.read_text(encoding="utf-8"))
+    else:
+        daily = {"start": today.isoformat(), "ids": []}
+
+    # Tomorrow is fixed too: it has already begun in some time zones.
+    fixed = max(0, (today - date.fromisoformat(daily["start"])).days) + 2
+    past, ahead = daily["ids"][:fixed], [i for i in daily["ids"][fixed:] if i in pool]
+    new = sorted(pool - set(past) - set(ahead))
+    if new:
+        ahead += new
+        random.shuffle(ahead)
+    while len(past) + len(ahead) < fixed + DAILY_DAYS_AHEAD:
+        ahead += random.sample(sorted(pool), len(pool))
+
+    daily["ids"] = past + ahead
+    DAILY_FILE.write_text(json.dumps(daily) + "\n", encoding="utf-8")
+
+
 def main():
-    # Define directories
-    movie_data_dir = Path("movie_data")
-    obfuscated_dir = Path("obfuscated_movie_plot")
+    films, problems = load_films()
+    update_daily(films, date.today())
+    for film in films:
+        del film["languages"]
 
-    # Initialize result array
-    movies = []
+    # One film per line keeps the file small and its diffs readable.
+    lines = ",\n".join(json.dumps(film, ensure_ascii=False) for film in films)
+    Path("db.json").write_text(f"[\n{lines}\n]\n", encoding="utf-8")
+    print(f"Wrote db.json with {len(films)} films")
 
-    # Get all JSON files from movie_data directory
-    movie_data_files = list(movie_data_dir.glob("*.json"))
+    if problems:
+        print(f"\nLeft out {len(problems)} films:")
+        for problem in problems:
+            print(f"  - {problem}")
+        raise SystemExit(1)
 
-    for movie_file in movie_data_files:
-        filename = movie_file.name
-        obfuscated_file = obfuscated_dir / filename
-
-        # Check if corresponding obfuscated file exists
-        if obfuscated_file.exists():
-            # Read both JSON files
-            with open(movie_file, 'r', encoding='utf-8') as f:
-                movie_data = json.load(f)
-
-            with open(obfuscated_file, 'r', encoding='utf-8') as f:
-                obfuscated_data = json.load(f)
-
-            # Combine the data
-            combined = {**movie_data, **obfuscated_data}
-            movies.append(combined)
-            print(f"Processed: {filename}")
-        else:
-            print(f"Warning: No obfuscated file found for {filename}")
-
-    # Write output to db.json
-    output_file = Path("db.json")
-    with open(output_file, 'w', encoding='utf-8') as f:
-        json.dump(movies, f, indent=2, ensure_ascii=False)
-
-    print(f"\nSuccessfully created db.json with {len(movies)} movies")
 
 if __name__ == "__main__":
     main()

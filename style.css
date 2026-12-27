@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* An author display value would otherwise beat the hidden attribute. */
+[hidden] {
+    display: none !important;
+}
+
+:root {
+    --bg: #faf8f3;
+    --panel: #ffffff;
+    --text: #26221a;
+    --dim: #6b6455;
+    --line: #ddd6c6;
+    --accent: #7d6010;
+    --button: #d4af37;
+    --button-text: #1f1a0c;
+    --heart: #c2352b;
+    --win: #2c7a4b;
+    --shadow: rgba(60, 45, 10, 0.12);
+    --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:root[data-theme="dark"] {
+    --bg: #1a1a1a;
+    --panel: #262626;
+    --text: #e8e6e1;
+    --dim: #a9a59b;
+    --line: #404040;
+    --accent: #d4af37;
+    --heart: #f0685d;
+    --win: #62c78a;
+    --shadow: rgba(0, 0, 0, 0.4);
+}
+
+:root[data-theme="movie"] {
+    --bg: #0d0d0d;
+    --panel: #171614;
+    --text: #ecd58a;
+    --dim: #b89a3f;
+    --line: #4d4120;
+    --accent: #f2cb55;
+    --button: #c8140f;
+    --button-text: #ffffff;
+    --heart: #ff4a3d;
+    --win: #62c78a;
+    --shadow: rgba(212, 175, 55, 0.12);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body > * {
+    width: 100%;
+    max-width: 46rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+}
+
+a {
+    color: var(--accent);
+}
+
+button,
+input {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+button:hover {
+    border-color: var(--accent);
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: default;
+    border-color: var(--line);
+}
+
+button.primary {
+    background: var(--button);
+    border-color: var(--button);
+    color: var(--button-text);
+}
+
+button.primary:hover {
+    filter: brightness(1.08);
+}
+
+input {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+}
+
+:is(button, input, a, summary):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* ---------- header ---------- */
+
+.site-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem 2rem;
+    flex-wrap: wrap;
+    padding-top: 1.75rem;
+}
+
+.site-head > div:first-child {
+    flex: 1 1 18rem;
+}
+
+h1 {
+    font-family: var(--serif);
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.tagline {
+    color: var(--dim);
+    margin-top: 0.25rem;
+}
+
+.theme-toggle {
+    display: flex;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.theme-btn {
+    border: 0;
+    border-radius: 0;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--dim);
+}
+
+.theme-btn:focus-visible {
+    outline-offset: -2px;
+}
+
+.theme-btn[aria-pressed="true"] {
+    background: var(--button);
+    color: var(--button-text);
+}
+
+.modes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+}
+
+.modes button[aria-current="true"] {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.years {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--dim);
+}
+
+.years input {
+    width: 5.2rem;
+    color: var(--text);
+}
+
+/* ---------- round ---------- */
+
+main {
+    flex: 1;
+    padding-top: 1.25rem;
+    padding-bottom: 2rem;
+}
+
+.message {
+    padding: 3rem 0;
+    text-align: center;
+    color: var(--dim);
+}
+
+#round {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 6px 24px var(--shadow);
+    padding: 1.25rem 1.75rem 1.75rem;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.9rem;
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.92rem;
+    color: var(--dim);
+}
+
+.round-label {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.progress {
+    display: flex;
+    gap: 3px;
+}
+
+.progress span {
+    width: 16px;
+    height: 11px;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+}
+
+.progress .seen { background: #d4af37; border-color: #d4af37; }
+.progress .won { background: var(--win); border-color: var(--win); }
+.progress .lost { background: var(--heart); border-color: var(--heart); }
+
+.lives {
+    margin-left: auto;
+    color: var(--heart);
+    font-size: 1.25rem;
+    line-height: 1;
+    letter-spacing: 0.1em;
+}
+
+.plot {
+    font-family: var(--serif);
+    font-size: 1.12rem;
+    line-height: 1.65;
+    margin-top: 1.1rem;
+}
+
+.plot p + p {
+    margin-top: 0.9em;
+}
+
+.new {
+    animation: arrive 0.6s ease;
+    /* Room for the guess bar when a new clue is scrolled into view. */
+    scroll-margin: 1.5rem 0 8rem;
+}
+
+@keyframes arrive {
+    from { opacity: 0; transform: translateY(8px); }
+}
+
+.facts:empty {
+    display: none;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.35rem 1.1rem;
+    margin-top: 1.1rem;
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.facts dt {
+    color: var(--dim);
+}
+
+.facts dd {
+    font-weight: 600;
+}
+
+.facts .shape {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    letter-spacing: 0.08em;
+    overflow-wrap: anywhere;
+}
+
+/* ---------- answer ---------- */
+
+.answer {
+    padding: 1.4rem 0;
+    border-bottom: 1px solid var(--line);
+    outline: none;
+}
+
+.banner {
+    font-weight: 700;
+    color: var(--dim);
+}
+
+.banner.won { color: var(--win); }
+.banner.lost { color: var(--heart); }
+
+.answer h2 {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 6vw, 2.6rem);
+    line-height: 1.12;
+    color: var(--accent);
+    text-wrap: balance;
+}
+
+.answer-meta {
+    margin-top: 0.5rem;
+}
+
+.streak:empty {
+    display: none;
+}
+
+.streak {
+    color: var(--dim);
+    margin-top: 0.25rem;
+}
+
+.answer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.source {
+    margin-top: 1.5rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+    color: var(--dim);
+}
+
+.source summary {
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.source .plot {
+    color: var(--text);
+    font-size: 1.02rem;
+}
+
+.source > p {
+    margin-top: 1rem;
+}
+
+/* ---------- guess bar ---------- */
+
+/* Plots are long, so the guess bar stays in reach while you read. */
+.dock {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    background: var(--bg);
+    padding-block: 0.7rem calc(0.7rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+}
+
+.feedback:empty {
+    display: none;
+}
+
+.feedback {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.dock-row {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.guess {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    gap: 0.6rem;
+}
+
+.guess input {
+    flex: 1;
+    min-width: 0;
+    /* Below 16px, iPhones zoom the page when the field is tapped. */
+    font-size: 1rem;
+}
+
+.guess input.wrong {
+    border-color: var(--heart);
+    animation: shake 0.35s;
+}
+
+@keyframes shake {
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+
+.dock-actions {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.suggestions {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    list-style: none;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    box-shadow: 0 -6px 24px var(--shadow);
+    max-height: 45vh;
+    overflow-y: auto;
+}
+
+.suggestions li {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+}
+
+.suggestions li:hover {
+    background: var(--line);
+}
+
+.suggestions li[aria-selected="true"] {
+    background: var(--button);
+    color: var(--button-text);
+}
+
+footer {
+    padding-block: 1rem 1.5rem;
+    font-size: 0.85rem;
+    color: var(--dim);
+}
+
+@media (max-width: 640px) {
+    .site-head { padding-top: 1.1rem; }
+    h1 { font-size: 1.65rem; }
+    #round { padding: 1rem 1.1rem 1.25rem; }
+    .dock-row { flex-direction: column; }
+    .dock-actions button { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .new,
+    .guess input.wrong {
+        animation: none;
+    }
+}

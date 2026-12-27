@@ -2,5 +2,17 @@
   "year": "1936",
   "name": "Three Smart Girls",
   "plot": "Three sisters living in Switzerland hear their father is going to marry a younger woman in New York City so they travel there to prevent it. Their plan involves getting a man to seduce her father's fiancée. They accidentally hire a genuinely rich man who falls for one of the sisters.",
-  "wiki": "https://en.wikipedia.org/wiki/Three_Smart_Girls"
+  "wiki": "https://en.wikipedia.org/wiki/Three_Smart_Girls",
+  "director": [
+    "Henry Koster"
+  ],
+  "starring": [
+    "Barbara Read",
+    "Nan Grey",
+    "Deanna Durbin",
+    "Ray Milland"
+  ],
+  "languages": 16,
+  "won": false,
+  "id": 4899
 }
