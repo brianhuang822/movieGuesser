@@ -14,7 +14,7 @@ def obfuscate_plot(title, plot_text, client):
     prompt = f"""Please rewrite the following movie plot by removing all unique proper nouns and identifying features, but keep the general plotline the same. It is a puzzle: players read it and guess the movie.
 
 Rules:
-- Replace character names with roles (e.g., "the detective", "her younger brother"). Never make up a name for anyone: players would take it for a clue
+- Replace character names with roles (e.g., "the detective", "her younger brother"). Never make up a name for anyone: players would take it for a clue. Never use labels like "Detective A" or "Friend" as a name either
 - Replace specific place names with generic descriptions (e.g., "Paris" → "a European city", "New York" → "a large city")
 - Keep time periods, general settings, and occupations/roles as long as they're generic enough
 - Preserve the story structure and key plot points
