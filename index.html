@@ -5,8 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Movie Guesser: name the Best Picture nominee from its plot</title>
     <meta name="description" content="A daily puzzle for film fans. Read the plot with the names taken out and guess the Best Picture nominee in as few clues as you can.">
+    <meta property="og:type" content="website">
     <meta property="og:title" content="Movie Guesser">
     <meta property="og:description" content="Read the plot with the names taken out. Guess the Best Picture nominee.">
+    <meta property="og:image" content="https://brianhuang822.github.io/movieGuesser/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A one-line film plot with the title left blank for you to guess">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231a1712'/><path d='M5 13h22v13H5z' fill='%23d4af37'/><path d='M5 6h22v5H5z' fill='%23f4efe2'/><path d='M8 6h4l-3 5H5zM16 6h4l-3 5h-4zM24 6h3v1l-2.400 4H21z' fill='%231a1712'/></svg>">
     <link rel="stylesheet" href="style.css">
     <script>
@@ -29,12 +35,18 @@
 
     <nav class="modes" aria-label="Choose a puzzle">
         <button id="dailyBtn">Daily puzzle</button>
+        <button id="seasonBtn" hidden>New nominees</button>
         <button id="randomBtn">Random film</button>
+        <select id="pool" aria-label="Which films">
+            <option value="all">All films</option>
+            <option value="famous">Well-known</option>
+            <option value="winners">Winners</option>
+        </select>
         <span class="years">
-            <label for="minYear">from</label>
-            <input type="number" id="minYear" inputmode="numeric">
-            <label for="maxYear">to</label>
-            <input type="number" id="maxYear" inputmode="numeric">
+            <span class="from">from</span>
+            <input type="number" id="minYear" inputmode="numeric" aria-label="From year">
+            <span>to</span>
+            <input type="number" id="maxYear" inputmode="numeric" aria-label="To year">
         </span>
     </nav>
 
@@ -53,13 +65,14 @@
                 <p id="banner" class="banner"></p>
                 <h2 id="answerTitle"></h2>
                 <p id="answerMeta" class="answer-meta"></p>
-                <p id="streak" class="streak"></p>
+                <p id="tally" class="tally"></p>
                 <div class="answer-actions">
                     <button id="shareBtn" class="primary">Share result</button>
                     <button id="nextFilmBtn">Play a random film</button>
                 </div>
             </section>
 
+            <ul id="misses" class="misses" aria-label="Wrong guesses"></ul>
             <dl id="facts" class="facts"></dl>
             <div id="plot" class="plot"></div>
 

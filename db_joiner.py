@@ -8,7 +8,7 @@ from pathlib import Path
 from title_leak import leaks_title
 
 DAILY_FILE = Path("daily.json")
-DAILY_MIN_LANGUAGES = 40   # famous enough for a puzzle everyone plays
+FAMOUS_LANGUAGES = 40      # Wikipedia editions that cover a well-known film
 DAILY_MIN_PUZZLE = 800     # characters; shorter ones are too vague
 DAILY_DAYS_AHEAD = 60
 
@@ -42,15 +42,19 @@ def load_films():
     return films, problems
 
 
+def mark_famous(films):
+    # New films have few translations at first, so the latest year always counts.
+    latest = max(film["year"] for film in films)
+    for film in films:
+        film["famous"] = film.pop("languages") >= FAMOUS_LANGUAGES or film["year"] == latest
+
+
 def update_daily(films, today):
     """One film id per day. Past days never change; new films are shuffled
     into the days ahead, and nothing repeats until every film has been used."""
-    # New films have few translations at first, so the latest year always counts.
-    latest = max(film["year"] for film in films)
     pool = {
         film["id"] for film in films
-        if len(film["puzzle"]) >= DAILY_MIN_PUZZLE
-        and (film["languages"] >= DAILY_MIN_LANGUAGES or film["year"] == latest)
+        if film["famous"] and len(film["puzzle"]) >= DAILY_MIN_PUZZLE
     }
 
     if DAILY_FILE.exists():
@@ -74,9 +78,8 @@ def update_daily(films, today):
 
 def main():
     films, problems = load_films()
+    mark_famous(films)
     update_daily(films, date.today())
-    for film in films:
-        del film["languages"]
 
     # One film per line keeps the file small and its diffs readable.
     lines = ",\n".join(json.dumps(film, ensure_ascii=False) for film in films)

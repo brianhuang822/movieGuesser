@@ -4,9 +4,10 @@ Read the plot of a Best Picture nominee with the names taken out, and guess the 
 
 Play it at https://brianhuang822.github.io/movieGuesser
 
-- There is one daily puzzle for everyone, or play random films from any range of years.
+- There is one daily puzzle for everyone, or play random films from any range of years. You can stick to well-known films or winners.
+- From the nominations in January to the ceremony in March, **New nominees** takes you through that year's films.
 - You get seven clues: the plot in three parts, then the year, director, cast and the shape of the title.
-- You have three hearts. A wrong guess costs one and gives you the next clue.
+- You have three hearts. A wrong guess costs one, gives you the next clue and tells you whether the answer is earlier or later.
 - You can also skip the guessing and just use **Next clue** and **Reveal**, which suits playing in a group.
 
 ## Running it locally
@@ -32,7 +33,7 @@ python obfuscate_plots.py   # writes a puzzle for each one into obfuscated_movie
 python db_joiner.py         # builds db.json and tops up daily.json
 ```
 
-Run `scrapper.py` and `db_joiner.py` again after the ceremony in March to mark the winner.
+Run `scrapper.py` and `db_joiner.py` again after the ceremony in March to mark the winner. **New nominees** appears on the site while the latest year has no winner, so this also turns it off.
 
 Every step only does what's missing, so running it twice is safe. `db_joiner.py` leaves out any film whose puzzle gives away its own title and tells you which. Fix the puzzle by hand, or delete its file and run `obfuscate_plots.py` again.
 

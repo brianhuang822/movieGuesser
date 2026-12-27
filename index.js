@@ -7,6 +7,7 @@ const $ = (id) => document.getElementById(id);
 let films = [];
 let filmsById = new Map();
 let schedule = null; // { start: "2026-12-27", ids: [...] }
+let season = null; // { year, films } while new nominees await a winner
 let round = null; // the puzzle on screen
 
 /* ---------- storage ---------- */
@@ -123,15 +124,6 @@ function today() {
     return Math.max(0, days);
 }
 
-function saveDaily() {
-    write('movieGuesserDaily', {
-        day: round.day,
-        stage: round.stage,
-        lives: round.lives,
-        outcome: round.outcome,
-    });
-}
-
 function updateStreak() {
     const streak = read('movieGuesserStreak', { count: 0, best: 0, day: -1 });
     if (round.outcome === 'won') {
@@ -144,18 +136,59 @@ function updateStreak() {
     write('movieGuesserStreak', streak);
 }
 
+/* ---------- new nominees ---------- */
+
+// Open while the latest year has nominees but no winner, so it starts when
+// January's films are added and ends when the winner is marked in March.
+function findSeason() {
+    const year = String(Math.max(...films.map((film) => Number(film.year))));
+    const nominees = films.filter((film) => film.year === year);
+    if (nominees.some((film) => film.won)) return null;
+    // Ids are arbitrary, so this is a shuffled order that is the same for everyone.
+    return { year, films: nominees.sort((a, b) => a.id - b.id) };
+}
+
+function seasonProgress() {
+    const saved = read('movieGuesserSeason', null);
+    return saved?.year === season.year ? saved.films : {};
+}
+
+function seasonTally() {
+    const progress = seasonProgress();
+    const outcomes = season.films.map((film) => progress[film.id]?.outcome ?? null);
+    return {
+        outcomes,
+        solved: outcomes.filter((outcome) => outcome === 'won').length,
+        left: outcomes.filter((outcome) => !outcome).length,
+        total: outcomes.length,
+    };
+}
+
 /* ---------- round ---------- */
 
-function startRound(film, day = null) {
-    const saved = day === null ? null : read('movieGuesserDaily', null);
-    const resume = saved && saved.day === day ? saved : null;
+// Daily and new-nominee rounds survive a reload; random ones start over.
+function saveProgress() {
+    const { mode, day, film, stage, lives, misses, outcome } = round;
+    const progress = { stage, lives, misses: misses.map((miss) => miss.id), outcome };
+    if (mode === 'daily') {
+        write('movieGuesserDaily', { day, ...progress });
+    } else if (mode === 'season') {
+        write('movieGuesserSeason', {
+            year: season.year,
+            films: { ...seasonProgress(), [film.id]: progress },
+        });
+    }
+}
 
+function startRound(film, { mode = 'random', day = null, label = 'Random film', resume = null } = {}) {
     round = {
         film,
+        mode,
         day,
         clues: cluesFor(film),
         stage: -1,
         lives: resume ? resume.lives : MAX_LIVES,
+        misses: (resume?.misses ?? []).map((id) => filmsById.get(id)).filter(Boolean),
         outcome: null, // "won", "lost" or "revealed" once it's over
     };
 
@@ -171,13 +204,15 @@ function startRound(film, day = null) {
     closeSuggestions();
     say('');
 
-    $('roundLabel').textContent = day === null ? 'Random film' : `Daily puzzle #${day + 1}`;
-    $('dailyBtn').setAttribute('aria-current', day !== null);
-    $('randomBtn').setAttribute('aria-current', day === null);
+    $('roundLabel').textContent = label;
+    $('dailyBtn').setAttribute('aria-current', mode === 'daily');
+    $('seasonBtn').setAttribute('aria-current', mode === 'season');
+    $('randomBtn').setAttribute('aria-current', mode === 'random');
     $('progress').replaceChildren(...round.clues.map(() => document.createElement('span')));
 
     const stage = resume ? Math.min(resume.stage, round.clues.length - 1) : 0;
     while (round.stage < stage) showNextClue();
+    renderMisses();
     if (resume?.outcome) finish(resume.outcome, { replay: true });
     window.scrollTo(0, 0);
 }
@@ -227,27 +262,57 @@ function renderStatus() {
     $('nextClueBtn').disabled = stage >= clues.length - 1;
 }
 
+// Where the answer falls next to a wrong guess: "earlier", "later" or "same year".
+function yearHint(film) {
+    const gap = Number(round.film.year) - Number(film.year);
+    if (gap === 0) return 'same year';
+    return gap < 0 ? 'earlier' : 'later';
+}
+
+function renderMisses() {
+    $('misses').replaceChildren(...round.misses.map((film) => {
+        const li = document.createElement('li');
+        const hint = document.createElement('span');
+        const direction = yearHint(film);
+        hint.textContent = direction === 'same year' ? 'right year' : `answer is ${direction}`;
+        li.append(`${titleWithYear(film)} `, hint);
+        return li;
+    }));
+}
+
 // A clue can land above the fold while you're reading, so bring it into view.
 function nextClue() {
     if (!round || round.outcome || round.stage >= round.clues.length - 1) return;
     showNextClue();
-    if (round.day !== null) saveDaily();
+    saveProgress();
     const isFact = !round.clues[round.stage].paragraphs;
     const added = isFact ? $('facts').lastElementChild : [...$('plot').querySelectorAll('.new')].at(-1);
     added.scrollIntoView({ block: 'nearest' });
 }
 
+function tallyText() {
+    if (round.mode === 'season') {
+        const { solved, left, total } = seasonTally();
+        return left
+            ? `${solved} of ${total - left} solved so far, ${left} to go.`
+            : `That's every nominee. You solved ${solved} of ${total}.`;
+    }
+    if (round.mode === 'daily' && round.outcome === 'won') {
+        const { count, best } = read('movieGuesserStreak', { count: 0, best: 0 });
+        return `Daily streak: ${count}. Best: ${best}. The next puzzle arrives at midnight.`;
+    }
+    return '';
+}
+
 function finish(outcome, { replay = false } = {}) {
-    const { film, day } = round;
+    const { film, mode } = round;
     round.outcome = outcome;
     closeSuggestions();
 
     if (!replay) {
         write('movieGuesserPlayed', [...new Set([...read('movieGuesserPlayed', []), film.id])]);
-        if (day !== null) {
-            saveDaily();
-            updateStreak();
-        }
+        saveProgress();
+        if (mode === 'daily') updateStreak();
     }
 
     $('banner').textContent = {
@@ -263,14 +328,13 @@ function finish(outcome, { replay = false } = {}) {
         `starring ${film.starring.join(', ')}`,
     ].join(' · ');
 
-    const streak = read('movieGuesserStreak', { count: 0, best: 0 });
-    $('streak').textContent = day !== null && outcome === 'won'
-        ? `Daily streak: ${streak.count}. Best: ${streak.best}. The next puzzle arrives at midnight.`
-        : '';
-    $('shareBtn').hidden = outcome === 'revealed';
+    $('tally').textContent = tallyText();
+    $('shareBtn').hidden = mode !== 'season' && outcome === 'revealed';
+    $('nextFilmBtn').textContent = mode === 'season' && seasonTally().left ? 'Next nominee' : 'Play a random film';
 
     // Show the whole puzzle once it's over; the answer covers the other clues.
     $('facts').replaceChildren();
+    $('misses').replaceChildren();
     $('plot').replaceChildren(...film.puzzle.split(/\n+/).map((text) => {
         const paragraph = document.createElement('p');
         paragraph.textContent = text;
@@ -359,22 +423,31 @@ function guess(film) {
         return;
     }
     shake();
+    if (round.misses.includes(film)) {
+        say(`You already tried ${titleWithYear(film)}. No heart lost.`);
+        $('guessInput').select();
+        return;
+    }
     if (film.key === round.film.key) {
         say(`Right title, but not the ${film.year} version. No heart lost.`);
         $('guessInput').select();
         return;
     }
     round.lives -= 1;
+    round.misses.push(film);
     if (round.lives === 0) {
         finish('lost');
         return;
     }
     const moreClues = round.stage < round.clues.length - 1;
-    say(`Not ${titleWithYear(film)}.${moreClues ? " Here's another clue." : ''}`);
+    const direction = yearHint(film);
+    const hint = direction === 'same year' ? "It's the right year, though." : `The answer is ${direction}.`;
+    say(`Not ${titleWithYear(film)}. ${hint}`);
     $('guessInput').value = '';
     renderStatus();
+    renderMisses();
     if (moreClues) nextClue();
-    else if (round.day !== null) saveDaily();
+    else saveProgress();
 }
 
 function submitGuess() {
@@ -458,15 +531,22 @@ $('revealBtn').addEventListener('click', () => finish('revealed'));
 /* ---------- sharing ---------- */
 
 function shareText() {
-    const { film, day, clues, stage, lives, outcome } = round;
-    const name = day === null ? 'Movie Guesser' : `Movie Guesser daily #${day + 1}`;
+    const { film, mode, day, clues, stage, lives, outcome } = round;
+    const home = location.origin + location.pathname;
+    if (mode === 'season') {
+        const { outcomes, solved, left, total } = seasonTally();
+        const grid = outcomes.map((o) => (o === 'won' ? '🟩' : o ? '🟥' : '⬜')).join('');
+        const score = left ? `${solved} of ${total - left} so far` : `${solved} of ${total}`;
+        return `Movie Guesser, ${season.year} Best Picture nominees: ${score}\n${grid}\n${home}?nominees`;
+    }
+    const name = mode === 'daily' ? `Movie Guesser daily #${day + 1}` : 'Movie Guesser';
     const result = outcome === 'won' ? `clue ${stage + 1} of ${clues.length}` : 'stumped';
     const squares = clues.map((_, i) => {
         if (i === stage) return outcome === 'won' ? '🟩' : '🟥';
         return i < stage ? '🟨' : '⬜';
     }).join('');
     const hearts = '❤️'.repeat(lives) + '🖤'.repeat(MAX_LIVES - lives);
-    const url = location.origin + location.pathname + (day === null ? `?id=${film.id}` : '');
+    const url = home + (mode === 'daily' ? '' : `?id=${film.id}`);
     return `${name}: ${result}\n${squares} ${hearts}\n${url}`;
 }
 
@@ -493,18 +573,49 @@ function showMessage(text) {
 
 function playDaily() {
     const day = today();
-    startRound(filmsById.get(schedule.ids[day % schedule.ids.length]), day);
+    const saved = read('movieGuesserDaily', null);
+    startRound(filmsById.get(schedule.ids[day % schedule.ids.length]), {
+        mode: 'daily',
+        day,
+        label: `Daily puzzle #${day + 1}`,
+        resume: saved?.day === day ? saved : null,
+    });
+}
+
+function playSeason() {
+    if (!season) {
+        showMessage('New nominees are only here between the nominations and the ceremony. Try the daily puzzle or a random film.');
+        return;
+    }
+    const progress = seasonProgress();
+    const next = season.films.findIndex((film) => !progress[film.id]?.outcome);
+    const index = next < 0 ? season.films.length - 1 : next;
+    const film = season.films[index];
+    startRound(film, {
+        mode: 'season',
+        label: `New nominees, film ${index + 1} of ${season.films.length}`,
+        resume: progress[film.id] ?? null,
+    });
+}
+
+// The filter next to the Random film button.
+function inPool(film, pool) {
+    if (pool === 'winners') return film.won;
+    return pool === 'famous' ? film.famous : true;
 }
 
 function playRandom() {
     const min = $('minYear').valueAsNumber;
     const max = $('maxYear').valueAsNumber;
-    const inRange = films.filter((film) => film.year >= min && film.year <= max);
+    const pool = $('pool').value;
+    const inRange = films.filter((film) => film.year >= min && film.year <= max && inPool(film, pool));
     if (!inRange.length) {
-        showMessage('No films in those years. Try a wider range.');
+        showMessage('No films match. Try a wider range of years, or all films.');
         return;
     }
-    write('movieGuesserYears', [min, max]);
+    // No upper limit is saved as null, so next year's films are included too.
+    write('movieGuesserYears', [min, max >= Number($('maxYear').max) ? null : max]);
+    write('movieGuesserPool', pool);
 
     // Don't repeat a film until everything in the range has been played.
     let played = new Set(read('movieGuesserPlayed', []));
@@ -515,17 +626,21 @@ function playRandom() {
     }
     const daily = schedule.ids[today() % schedule.ids.length];
     const fresh = inRange.filter((film) => !played.has(film.id) && film.id !== round?.film.id);
-    const pool = fresh.filter((film) => film.id !== daily); // don't spoil today's puzzle
-    const choices = pool.length ? pool : fresh.length ? fresh : inRange;
+    const unspoiled = fresh.filter((film) => film.id !== daily); // keep today's puzzle a surprise
+    const choices = [unspoiled, fresh, inRange].find((list) => list.length);
     const film = choices[Math.floor(Math.random() * choices.length)];
     history.pushState(null, '', `?id=${film.id}`);
     startRound(film);
 }
 
-// The address decides the puzzle: ?id=1234 is that film, no id is the daily.
+// The address decides the puzzle: ?id=1234 is that film, ?nominees is the
+// new nominees, and neither is the daily.
 function playFromAddress() {
-    const id = new URLSearchParams(location.search).get('id');
-    if (id === null) {
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id');
+    if (params.has('nominees')) {
+        playSeason();
+    } else if (id === null) {
         playDaily();
     } else if (filmsById.has(Number(id))) {
         startRound(filmsById.get(Number(id)));
@@ -539,7 +654,14 @@ $('dailyBtn').addEventListener('click', () => {
     playDaily();
 });
 $('randomBtn').addEventListener('click', playRandom);
-$('nextFilmBtn').addEventListener('click', playRandom);
+$('seasonBtn').addEventListener('click', () => {
+    history.pushState(null, '', '?nominees');
+    playSeason();
+});
+$('nextFilmBtn').addEventListener('click', () => {
+    if (round.mode === 'season' && seasonTally().left) playSeason();
+    else playRandom();
+});
 window.addEventListener('popstate', playFromAddress);
 
 async function loadJson(path) {
@@ -563,12 +685,16 @@ async function init() {
     const years = films.map((film) => Number(film.year));
     const first = Math.min(...years);
     const last = Math.max(...years);
-    const [min, max] = read('movieGuesserYears', [2000, last]);
-    for (const [input, value] of [[$('minYear'), min], [$('maxYear'), max]]) {
+    const [min, max] = read('movieGuesserYears', [2000, null]);
+    for (const [input, value] of [[$('minYear'), min], [$('maxYear'), max ?? last]]) {
         input.min = first;
         input.max = last;
         input.value = value;
     }
+    $('pool').value = read('movieGuesserPool', 'all');
+
+    season = findSeason();
+    $('seasonBtn').hidden = !season;
     playFromAddress();
 }
 
