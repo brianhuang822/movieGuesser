@@ -1,5 +1,6 @@
 const MAX_LIVES = 3;
 const PLOT_CLUES = 3;
+const TOTAL_CLUES = PLOT_CLUES + 4; // then the year, director, stars and title
 const SUGGESTION_LIMIT = 8;
 
 const $ = (id) => document.getElementById(id);
@@ -9,6 +10,7 @@ let filmsById = new Map();
 let schedule = null; // { start: "2026-12-27", ids: [...] }
 let season = null; // { year, films } while new nominees await a winner
 let round = null; // the puzzle on screen
+let loading = null; // the puzzle on its way, until something else is chosen
 let view = 'solo'; // "group" for a shared screen, "host" for the host's phone
 
 /* ---------- storage ---------- */
@@ -116,14 +118,23 @@ const titleWithYear = (film) => `${film.name} (${film.year})`;
 
 /* ---------- daily puzzle ---------- */
 
-// Whole days since the first puzzle, by the player's own calendar.
-function today() {
-    const now = new Date();
+// Days are counted from the first puzzle, by the player's own calendar.
+function dayOf(date) {
     const [y, m, d] = schedule.start.split('-').map(Number);
-    const days = Math.round(
-        (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 86400000);
-    return Math.max(0, days);
+    return Math.round(
+        (Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) - Date.UTC(y, m - 1, d)) / 86400000);
 }
+
+function dateOf(day) {
+    const [y, m, d] = schedule.start.split('-').map(Number);
+    return new Date(y, m - 1, d + day);
+}
+
+const today = () => Math.max(0, dayOf(new Date()));
+
+const filmOfDay = (day) => filmsById.get(schedule.ids[day % schedule.ids.length]);
+
+const formatDate = (date, parts) => date.toLocaleDateString('en-CA', parts);
 
 function updateStreak() {
     const streak = read('movieGuesserStreak', { count: 0, best: 0, day: -1 });
@@ -136,6 +147,20 @@ function updateStreak() {
     }
     write('movieGuesserStreak', streak);
 }
+
+// A tab left open overnight moves on to the new puzzle, unless you're part-way
+// through the old one or still have its answer in front of you.
+function checkNewDay({ returning = false } = {}) {
+    if (round?.mode !== 'daily' || round.day === today()) return;
+    const untouched = round.stage === 0 && !round.misses.length && !$('guessInput').value;
+    if (round.outcome ? returning : untouched) go(location.pathname, { replace: true });
+    else if (round.outcome) renderNext();
+}
+
+document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) checkNewDay({ returning: true });
+});
+setInterval(checkNewDay, 30000);
 
 /* ---------- new nominees ---------- */
 
@@ -181,7 +206,32 @@ function saveProgress() {
     }
 }
 
-function startRound(film, { mode = 'random', day = null, label = 'Random film', resume = null } = {}) {
+// Each puzzle is a small file of its own, so a visit loads only what it plays.
+async function loadPuzzle(film) {
+    const file = await loadJson(`obfuscated_movie_plot/${encodeURIComponent(film.file)}`);
+    film.puzzle = file.obfuscated_plot.trim();
+    film.sources = file.sources ?? [];
+}
+
+async function startRound(film, options) {
+    if (!film.puzzle) {
+        showMessage('Name this film', 'Loading the puzzle…');
+        const request = {};
+        loading = request;
+        try {
+            await loadPuzzle(film);
+        } catch (error) {
+            console.error(error);
+            if (loading === request) showMessage('Out of order', "The puzzle didn't load. Check your connection and refresh the page.");
+            return;
+        }
+        if (loading !== request) return; // something else was chosen meanwhile
+    }
+    loading = null;
+    showRound(film, options);
+}
+
+function showRound(film, { mode = 'random', day = null, label = 'Random film', resume = null } = {}) {
     round = {
         film,
         mode,
@@ -191,12 +241,14 @@ function startRound(film, { mode = 'random', day = null, label = 'Random film', 
         lives: resume ? resume.lives : MAX_LIVES,
         misses: (resume?.misses ?? []).map((id) => filmsById.get(id)).filter(Boolean),
         outcome: null, // "won", "lost" or "revealed" once it's over
+        award: null, // in group mode, the team that got it
     };
 
     $('message').hidden = true;
     $('round').hidden = false;
     $('dock').hidden = false;
     $('ready').hidden = true;
+    $('teams').hidden = true;
     $('answer').hidden = true;
     $('source').hidden = true;
     $('fullPlot').open = false;
@@ -266,6 +318,7 @@ function showNextClue() {
     }
     renderStatus();
     if (round.mode === 'group') {
+        renderTeams();
         fitPlot();
         startTimer();
     }
@@ -333,11 +386,34 @@ function tallyText() {
             ? `${solved} of ${total - left} solved so far, ${left} to go.`
             : `That's every nominee. You solved ${solved} of ${total}.`;
     }
-    if (round.mode === 'daily' && round.outcome === 'won') {
+    if (round.mode === 'daily') {
         const { count, best } = read('movieGuesserStreak', { count: 0, best: 0 });
-        return `Daily streak: ${count}. Best: ${best}. The next puzzle arrives at midnight.`;
+        const streak = round.outcome === 'won' ? `Daily streak: ${count}. Best: ${best}. ` : '';
+        return streak + (round.day === today() ? 'The next puzzle arrives at midnight.' : "Today's puzzle is ready.");
     }
-    return '';
+    return round.mode === 'past' ? "Past puzzles don't change your streak." : '';
+}
+
+function nextUp() {
+    if (round.mode === 'group') return ['Next film', () => go('?group')];
+    if (round.mode === 'season' && seasonTally().left) return ['Next nominee', playSeason];
+    if (round.mode === 'daily' && round.day !== today()) return ["Play today's puzzle", () => go(location.pathname)];
+    return ['Play a random film', () => go('?random')];
+}
+
+function renderNext() {
+    $('tally').textContent = tallyText();
+    [$('nextFilmBtn').textContent] = nextUp();
+}
+
+function renderBanner() {
+    const { outcome, award, stage } = round;
+    $('banner').textContent = {
+        won: award === null ? `Correct on clue ${stage + 1}!` : `${pointsNow()} to ${teams[award].name}!`,
+        lost: 'Out of guesses',
+        revealed: "Here's the answer",
+    }[outcome];
+    $('banner').className = `banner ${outcome}`;
 }
 
 function finish(outcome, { replay = false } = {}) {
@@ -351,20 +427,15 @@ function finish(outcome, { replay = false } = {}) {
         saveProgress();
         if (mode === 'daily') updateStreak();
     }
+    if (view === 'solo') recordResult();
 
-    const won = outcome === 'won';
-    $('banner').textContent = {
-        won: `Correct on clue ${round.stage + 1}!`,
-        lost: 'Out of guesses',
-        revealed: "Here's the answer",
-    }[outcome];
-    $('banner').className = `banner ${outcome}`;
+    renderBanner();
     setSign(film.name, { note: `${film.year} ${film.won ? 'winner' : 'nominee'}`, drop: !replay });
-    $('marquee').classList.toggle('chase', won && !replay);
-    $('tally').textContent = tallyText();
-    $('shareBtn').hidden = mode !== 'season' && outcome === 'revealed';
-    if (mode === 'group') $('nextFilmBtn').textContent = 'Next film';
-    else $('nextFilmBtn').textContent = mode === 'season' && seasonTally().left ? 'Next nominee' : 'Play a random film';
+    $('marquee').classList.toggle('chase', outcome === 'won' && !replay);
+    renderNext();
+    renderTeams();
+    $('shareBtn').hidden = mode === 'group' || (mode !== 'season' && outcome === 'revealed');
+    $('pastBtn').hidden = !['daily', 'past'].includes(mode) || today() === 0;
 
     // The whole puzzle and every credit, now that it's over.
     renderFacts();
@@ -374,6 +445,15 @@ function finish(outcome, { replay = false } = {}) {
     $('wikiLink').textContent = decodeURIComponent(film.wiki.split('/wiki/')[1]).replaceAll('_', ' ');
     $('wikiLink').href = film.wiki;
     $('historyLink').href = `${film.wiki}?action=history`;
+    $('sources').hidden = !film.sources.length;
+    $('sourceLinks').replaceChildren(...film.sources.flatMap(({ name, url }, i) => {
+        const link = document.createElement('a');
+        link.textContent = name;
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        return i ? [', ', link] : [link];
+    }));
     $('fullPlotText').textContent = 'Loading…';
     $('fullPlotText').dataset.file = film.file;
 
@@ -411,6 +491,7 @@ $('fullPlot').addEventListener('toggle', async () => {
 function waitForHost() {
     setSign(`Film ${round.film.id}`, { label: 'Up next' });
     $('hostAddress').textContent = `${location.host}${location.pathname}?host`;
+    renderTeamSetup();
     $('clueLabel').textContent = '';
     $('ready').hidden = false;
     $('dock').hidden = true;
@@ -429,7 +510,7 @@ function startGroupRound() {
 function fitPlot() {
     const root = document.documentElement;
     if (view !== 'group' || !round || round.outcome) return;
-    for (let size = 44; size >= 17; size -= 1) {
+    for (let size = 44; size >= 16; size -= 1) {
         root.style.setProperty('--plot-size', `${size}px`);
         if (root.scrollHeight <= root.clientHeight) break;
     }
@@ -464,8 +545,10 @@ $('timer').addEventListener('change', () => {
     startTimer();
 });
 document.addEventListener('keydown', (e) => {
-    if (view !== 'group' || !round || round.outcome) return;
+    if (view !== 'group' || !round || e.repeat) return;
     if (e.ctrlKey || e.metaKey || e.altKey || e.target.matches('input, select')) return;
+    if (/^[1-6]$/.test(e.key) && teams[e.key - 1] && round.stage >= 0) award(e.key - 1);
+    if (round.outcome) return;
     if (e.key === ' ' && e.target.matches('button, a, summary')) return; // already a click
     if (e.key === 'ArrowRight' || e.key === ' ') {
         e.preventDefault();
@@ -476,12 +559,102 @@ document.addEventListener('keydown', (e) => {
     }
 });
 
+/* ---------- team scores ---------- */
+
+let teams = read('movieGuesserTeams', []); // [{ name, score }], empty when not keeping score
+
+const saveTeams = () => write('movieGuesserTeams', teams);
+
+// 7 for getting it on the first clue, down to 1 on the last.
+function pointsNow() {
+    const points = round.clues.length - round.stage;
+    return points === 1 ? '1 point' : `${points} points`;
+}
+
+// Tapping the team that already has the points takes them back, and tapping
+// another moves them, so a slip is easy to put right.
+function award(i) {
+    const points = round.clues.length - round.stage;
+    const undo = round.award === i;
+    if (round.award !== null) teams[round.award].score -= points;
+    if (!undo) teams[i].score += points;
+    round.award = undo ? null : i;
+    saveTeams();
+    if (!round.outcome) {
+        finish('won');
+        return;
+    }
+    round.outcome = undo ? 'revealed' : 'won';
+    renderBanner();
+    renderStatus();
+    renderTeams();
+    $('teamButtons').children[i].focus({ preventScroll: true });
+}
+
+function renderTeams() {
+    $('teams').hidden = view !== 'group' || !teams.length;
+    if ($('teams').hidden) return;
+    if (round.award !== null) $('teamHint').textContent = 'Wrong team? Tap the right one, or tap again to undo.';
+    else $('teamHint').textContent = `Tap the team that ${round.outcome ? 'got' : 'gets'} it for ${pointsNow()}.`;
+    $('teamButtons').replaceChildren(...teams.map(({ name, score }, i) => {
+        const button = document.createElement('button');
+        const label = document.createElement('span');
+        const total = document.createElement('strong');
+        label.textContent = name;
+        total.textContent = score;
+        button.append(label, ' ', total);
+        button.setAttribute('aria-pressed', round.award === i);
+        button.addEventListener('click', () => award(i));
+        return button;
+    }));
+}
+
+// On the screen before each film, where there's time to change things.
+function renderTeamSetup() {
+    $('teamCount').value = teams.length;
+    $('resetScores').hidden = !teams.some((team) => team.score);
+    $('teamNames').replaceChildren(...teams.map((team, i) => {
+        const li = document.createElement('li');
+        const input = document.createElement('input');
+        const total = document.createElement('strong');
+        input.value = team.name;
+        input.maxLength = 16;
+        input.setAttribute('aria-label', `Name of team ${i + 1}`);
+        input.addEventListener('change', () => {
+            team.name = input.value.trim() || `Team ${i + 1}`;
+            input.value = team.name;
+            saveTeams();
+        });
+        total.textContent = team.score;
+        li.append(input, total);
+        return li;
+    }));
+}
+
+$('teamCount').addEventListener('change', () => {
+    teams = Array.from({ length: Number($('teamCount').value) }, (_, i) =>
+        teams[i] ?? { name: `Team ${i + 1}`, score: 0 });
+    saveTeams();
+    renderTeamSetup();
+});
+$('resetScores').addEventListener('click', () => {
+    for (const team of teams) team.score = 0;
+    saveTeams();
+    renderTeamSetup();
+    $('startBtn').focus();
+});
+
+/* ---------- the host's phone ---------- */
+
 function showHostAnswer(number) {
     $('filmNumber').value = number;
     const film = filmsById.get(Number(number));
     if (film) {
-        startRound(film, { mode: 'host', label: `Film ${film.id}` });
-        finish('revealed', { replay: true });
+        startRound(film, {
+            mode: 'host',
+            label: `Film ${film.id}`,
+            resume: { stage: 0, lives: MAX_LIVES, outcome: 'revealed' },
+        });
     } else {
         showMessage('For the host', number ? 'No film has that number.' : 'Enter the number to see the answer. Keep this screen to yourself.');
     }
@@ -655,14 +828,14 @@ function shareText() {
         const score = left ? `${solved} of ${total - left} so far` : `${solved} of ${total}`;
         return `Movie Guesser, ${season.year} Best Picture nominees: ${score}\n${grid}\n${home}?nominees`;
     }
-    const name = mode === 'daily' ? `Movie Guesser daily #${day + 1}` : 'Movie Guesser';
+    const name = day === null ? 'Movie Guesser' : `Movie Guesser daily #${day + 1}`;
     const result = outcome === 'won' ? `clue ${stage + 1} of ${clues.length}` : 'stumped';
     const squares = clues.map((_, i) => {
         if (i === stage) return outcome === 'won' ? '🟩' : '🟥';
         return i < stage ? '🟨' : '⬜';
     }).join('');
     const hearts = '❤️'.repeat(lives) + '🖤'.repeat(MAX_LIVES - lives);
-    const url = home + (mode === 'daily' ? '' : `?id=${film.id}`);
+    const url = home + { daily: '', past: `?day=${day + 1}`, random: `?id=${film.id}` }[mode];
     return `${name}: ${result}\n${squares} ${hearts}\n${url}`;
 }
 
@@ -677,11 +850,127 @@ $('shareBtn').addEventListener('click', async () => {
     }
 });
 
+/* ---------- stats and past puzzles ---------- */
+
+// Only the first result for a film counts, so replays can't change the numbers.
+// Daily puzzles are kept by day as well, for the calendar.
+function recordResult() {
+    const { film, day, stage, lives, outcome } = round;
+    const results = read('movieGuesserResults', {});
+    results[film.id] ??= { outcome, stage };
+    write('movieGuesserResults', results);
+    if (day === null) return;
+    const days = read('movieGuesserDays', {});
+    days[day] ??= { outcome, stage, lives };
+    write('movieGuesserDays', days);
+}
+
+function renderStats() {
+    const results = Object.values(read('movieGuesserResults', {}));
+    const solved = results.filter((result) => result.outcome === 'won');
+    const streak = read('movieGuesserStreak', { count: 0, best: 0, day: -1 });
+    const alive = streak.day >= today() - 1; // it lasts until a whole day is missed
+
+    $('statPlayed').textContent = results.length;
+    $('statSolved').textContent = results.length ? `${Math.round((100 * solved.length) / results.length)}%` : '–';
+    $('statStreak').textContent = alive ? streak.count : 0;
+    $('statBest').textContent = streak.best;
+
+    const average = solved.reduce((sum, result) => sum + result.stage + 1, 0) / solved.length;
+    $('usualClue').textContent = solved.length
+        ? `On average, you solve on clue ${average.toFixed(1).replace('.0', '')}.`
+        : 'Solve a puzzle to see which clue you usually need.';
+
+    const rows = Array.from({ length: TOTAL_CLUES }, (_, i) =>
+        [`Clue ${i + 1}`, solved.filter((result) => result.stage === i).length]);
+    rows.push(['Not solved', results.length - solved.length]);
+    const most = Math.max(1, ...rows.map(([, count]) => count));
+    $('clueBars').replaceChildren(...rows.map(([label, count]) => {
+        const row = document.createElement('tr');
+        const head = document.createElement('th');
+        const cell = document.createElement('td');
+        const bar = document.createElement('span');
+        head.scope = 'row';
+        head.textContent = label;
+        bar.style.setProperty('--share', count / most);
+        cell.append(bar, count);
+        row.append(head, cell);
+        return row;
+    }));
+}
+
+// Every daily puzzle so far, a month at a time, with the latest month first.
+function renderCalendar() {
+    const now = today();
+    const results = read('movieGuesserDays', {});
+    const months = new Map();
+    for (let day = 0; day <= now; day += 1) {
+        const date = dateOf(day);
+        const title = formatDate(date, { month: 'long', year: 'numeric' });
+        const link = document.createElement('a');
+        const result = results[day];
+        let state = 'not played';
+        if (result) {
+            const won = result.outcome === 'won';
+            state = won ? `solved on clue ${result.stage + 1}` : 'not solved';
+            link.className = won ? 'won' : 'lost';
+        }
+        link.textContent = date.getDate();
+        link.href = `?day=${day + 1}`;
+        link.setAttribute('aria-label', `${formatDate(date, { month: 'long', day: 'numeric' })}, ${state}`);
+        if (day === now) link.setAttribute('aria-current', 'date');
+        if (!months.has(title)) {
+            months.set(title, []);
+            link.style.gridColumnStart = date.getDay() + 1;
+        }
+        months.get(title).push(link);
+    }
+    $('calendar').replaceChildren(...[...months].reverse().map(([title, links]) => {
+        const section = document.createElement('section');
+        const heading = document.createElement('h4');
+        const grid = document.createElement('div');
+        heading.textContent = title;
+        grid.className = 'month';
+        grid.append(...[...'SMTWTFS'].map((letter) => {
+            const weekday = document.createElement('b');
+            weekday.textContent = letter;
+            weekday.setAttribute('aria-hidden', true);
+            return weekday;
+        }), ...links);
+        section.append(heading, grid);
+        return section;
+    }));
+}
+
+function openStats() {
+    renderStats();
+    renderCalendar();
+    $('stats').showModal();
+    $('stats').scrollTop = 0;
+}
+
+$('statsBtn').addEventListener('click', openStats);
+$('pastBtn').addEventListener('click', () => {
+    openStats();
+    $('calendarTitle').scrollIntoView();
+});
+$('stats').addEventListener('click', (e) => {
+    if (e.target === $('stats')) $('stats').close(); // the backdrop
+});
+$('calendar').addEventListener('click', (e) => {
+    const link = e.target.closest('a');
+    if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return; // or let it open in a new tab
+    e.preventDefault();
+    $('stats').close();
+    go(link.getAttribute('href'));
+});
+
 /* ---------- choosing a puzzle ---------- */
 
 function showMessage(sign, text) {
     stopTimer();
     round = null;
+    loading = null;
     setSign(sign, { label: 'Movie Guesser', note: '' });
     $('round').hidden = true;
     $('message').hidden = false;
@@ -691,12 +980,32 @@ function showMessage(sign, text) {
 function playDaily() {
     const day = today();
     const saved = read('movieGuesserDaily', null);
-    startRound(filmsById.get(schedule.ids[day % schedule.ids.length]), {
+    startRound(filmOfDay(day), {
         mode: 'daily',
         day,
         label: `Daily puzzle #${day + 1}`,
         resume: saved?.day === day ? saved : null,
     });
+}
+
+// Any daily puzzle by its number. An earlier one never touches the streak.
+function playDay(number) {
+    const day = Number(number) - 1;
+    if (day === today()) {
+        playDaily();
+    } else if (!/^\d{1,5}$/.test(number) || day < 0) {
+        showMessage('No such puzzle', "There's no daily puzzle with that number. Try today's.");
+    } else if (day > today()) {
+        showMessage('Not yet', `Daily puzzle #${day + 1} arrives on ${formatDate(dateOf(day), { month: 'long', day: 'numeric', year: 'numeric' })}.`);
+    } else {
+        const saved = read('movieGuesserDaily', null);
+        startRound(filmOfDay(day), {
+            mode: 'past',
+            day,
+            label: `Daily puzzle #${day + 1}, ${formatDate(dateOf(day), { month: 'long', day: 'numeric' })}`,
+            resume: read('movieGuesserDays', {})[day] ?? (saved?.day === day ? saved : null),
+        });
+    }
 }
 
 function playSeason() {
@@ -741,7 +1050,7 @@ function playRandom() {
         played = new Set([...played].filter((id) => !ids.has(id)));
         write('movieGuesserPlayed', [...played]);
     }
-    const daily = schedule.ids[today() % schedule.ids.length];
+    const daily = filmOfDay(today()).id;
     const fresh = inRange.filter((film) => !played.has(film.id) && film.id !== round?.film.id);
     const unspoiled = fresh.filter((film) => film.id !== daily); // keep today's puzzle a surprise
     const choices = [unspoiled, fresh, inRange].find((list) => list.length);
@@ -756,8 +1065,8 @@ function startFilm(film) {
 }
 
 // The address decides the puzzle: ?id=1234 is that film, ?random picks one,
-// ?nominees is the new nominees, and none of them is the daily. ?group plays
-// on a shared screen, and ?host=1234 is the host's answer.
+// ?nominees is the new nominees, ?day=12 is that daily puzzle, and none of them
+// is today's. ?group plays on a shared screen, and ?host=1234 is the host's answer.
 function playFromAddress() {
     const params = new URLSearchParams(location.search);
     const id = params.get('id');
@@ -777,7 +1086,8 @@ function playFromAddress() {
     } else if (mode === 'season') {
         playSeason();
     } else if (mode === 'daily') {
-        playDaily();
+        if (params.has('day')) playDay(params.get('day'));
+        else playDaily();
     } else if (id === null) {
         playRandom();
     } else if (filmsById.has(Number(id))) {
@@ -799,8 +1109,8 @@ $('seasonBtn').addEventListener('click', () => go('?nominees'));
 $('randomBtn').addEventListener('click', () => go('?random'));
 $('groupBtn').addEventListener('click', () => go('?group'));
 $('nextFilmBtn').addEventListener('click', () => {
-    if (round.mode === 'season' && seasonTally().left) playSeason();
-    else go(anotherFilm());
+    const [, play] = nextUp();
+    play();
 });
 for (const id of ['pool', 'minYear', 'maxYear']) {
     $(id).addEventListener('change', () => go(anotherFilm(), { replace: true }));

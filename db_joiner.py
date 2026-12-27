@@ -1,4 +1,4 @@
-"""Builds db.json, the films the site loads, from movie_data/ and
+"""Builds db.json, the list of films the site loads, from movie_data/ and
 obfuscated_movie_plot/, and tops up the daily puzzle schedule in daily.json."""
 import json
 import random
@@ -34,8 +34,8 @@ def load_films():
             "starring": movie["starring"],
             "puzzle": puzzle,
             "wiki": movie["wiki"],
-            # The full plot is most of the data, so the page loads it from
-            # movie_data/ only once the answer is revealed.
+            # The puzzles and full plots are nearly all of the data, so the
+            # page loads each one from its own file, only when it's needed.
             "file": movie_file.name,
             "languages": movie["languages"],
         })
@@ -82,6 +82,8 @@ def main():
     update_daily(films, date.today())
 
     # One film per line keeps the file small and its diffs readable.
+    for film in films:
+        del film["puzzle"]
     lines = ",\n".join(json.dumps(film, ensure_ascii=False) for film in films)
     Path("db.json").write_text(f"[\n{lines}\n]\n", encoding="utf-8")
     print(f"Wrote db.json with {len(films)} films")

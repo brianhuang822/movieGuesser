@@ -42,10 +42,15 @@
             <label for="maxYear">to</label>
             <input type="number" id="maxYear" inputmode="numeric" aria-label="To year">
         </div>
-        <div class="themes" role="group" aria-label="Theme">
-            <button class="theme-btn" data-theme="light" aria-label="Light" title="Light"></button>
-            <button class="theme-btn" data-theme="dark" aria-label="Dark" title="Dark"></button>
-            <button class="theme-btn" data-theme="movie" aria-label="Movie" title="Movie"></button>
+        <div class="tools">
+            <button id="statsBtn" aria-label="Stats and past puzzles" title="Stats and past puzzles">
+                <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M2 11h4v7H2zM8 2h4v16H8zM14 7h4v11h-4z"/></svg>
+            </button>
+            <div class="themes" role="group" aria-label="Theme">
+                <button class="theme-btn" data-theme="light" aria-label="Light" title="Light"></button>
+                <button class="theme-btn" data-theme="dark" aria-label="Dark" title="Dark"></button>
+                <button class="theme-btn" data-theme="movie" aria-label="Movie" title="Movie"></button>
+            </div>
         </div>
     </header>
 
@@ -66,10 +71,28 @@
         <p id="message" class="message">Loading films…</p>
 
         <article id="round" class="round" hidden>
+            <section id="teams" class="teams" aria-label="Team scores" hidden>
+                <p id="teamHint"></p>
+                <div id="teamButtons" class="team-buttons"></div>
+            </section>
+
             <div class="story">
                 <section id="ready" class="ready" hidden>
                     <p>Host: to see the answer on your phone, go to <strong id="hostAddress"></strong> and enter the film number.</p>
                     <button id="startBtn" class="primary">Start</button>
+                    <div class="team-setup">
+                        <label for="teamCount">Keep score for</label>
+                        <select id="teamCount">
+                            <option value="0">nobody</option>
+                            <option value="2">2 teams</option>
+                            <option value="3">3 teams</option>
+                            <option value="4">4 teams</option>
+                            <option value="5">5 teams</option>
+                            <option value="6">6 teams</option>
+                        </select>
+                        <button id="resetScores" hidden>Reset scores</button>
+                        <ul id="teamNames"></ul>
+                    </div>
                 </section>
 
                 <div id="plot" class="plot"></div>
@@ -84,6 +107,7 @@
                         by <a id="historyLink" target="_blank" rel="noopener">its contributors</a>,
                         used under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
                         The puzzle is a shortened rewrite with the names removed, shared under the same licence.
+                        <span id="sources" hidden>It also uses details from <span id="sourceLinks"></span>.</span>
                     </p>
                 </section>
             </div>
@@ -97,6 +121,7 @@
                     <div class="answer-actions">
                         <button id="shareBtn" class="primary">Share result</button>
                         <button id="nextFilmBtn">Play a random film</button>
+                        <button id="pastBtn">Past puzzles</button>
                     </div>
                 </section>
 
@@ -141,6 +166,29 @@
         under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
         Each film's article is linked with its answer. Not affiliated with the Academy.
     </footer>
+
+    <dialog id="stats" class="stats" aria-labelledby="statsTitle">
+        <form method="dialog" class="stats-head">
+            <h2 id="statsTitle">Your stats</h2>
+            <button aria-label="Close">✕</button>
+        </form>
+        <dl class="numbers">
+            <div><dt>Played</dt><dd id="statPlayed"></dd></div>
+            <div><dt>Solved</dt><dd id="statSolved"></dd></div>
+            <div><dt>Streak</dt><dd id="statStreak"></dd></div>
+            <div><dt>Best</dt><dd id="statBest"></dd></div>
+        </dl>
+
+        <h3>Clues you need</h3>
+        <p id="usualClue"></p>
+        <table class="bars">
+            <tbody id="clueBars"></tbody>
+        </table>
+
+        <h3 id="calendarTitle">Daily puzzles</h3>
+        <p>Pick any day to play it. Past puzzles don't change your streak.</p>
+        <div id="calendar" class="calendar"></div>
+    </dialog>
 
     <script src="index.js"></script>
 </body>
