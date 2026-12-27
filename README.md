@@ -8,7 +8,16 @@ Play it at https://brianhuang822.github.io/movieGuesser
 - From the nominations in January to the ceremony in March, **New nominees** takes you through that year's films.
 - You get seven clues: the plot in three parts, then the year, director, cast and the shape of the title.
 - You have three hearts. A wrong guess costs one, gives you the next clue and tells you whether the answer is earlier or later.
-- You can also skip the guessing and just use **Next clue** and **Reveal**, which suits playing in a group.
+
+## Playing in a group
+
+**Group mode** is for a TV or shared screen, with everyone calling out guesses.
+
+- Each film waits on a start screen that shows its number. The host can open https://brianhuang822.github.io/movieGuesser/?host on their phone and enter the number to see the answer.
+- `→` or `Space` starts the film and gives the next clue, and `R` reveals the answer.
+- An optional timer moves to the next clue by itself.
+- To play only this year's nominees, set both years to the year the films came out.
+- Nothing here touches your daily puzzle or streak.
 
 ## Running it locally
 

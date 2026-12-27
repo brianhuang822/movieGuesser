@@ -480,6 +480,144 @@ main {
     color: var(--button-text);
 }
 
+/* ---------- group mode ---------- */
+
+#exitGroupBtn,
+.host,
+.timer {
+    display: none;
+}
+
+.small {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+[data-view="group"] :is(.site-head, footer, .guess, .lives, #dailyBtn, #seasonBtn) {
+    display: none;
+}
+
+[data-view="group"] > * {
+    max-width: 100rem;
+}
+
+[data-view="group"] #exitGroupBtn {
+    display: block;
+    margin-left: auto;
+}
+
+[data-view="group"] main {
+    padding-bottom: 1rem;
+}
+
+[data-view="group"] .facts {
+    font-size: 1.4rem;
+}
+
+[data-view="group"] .dock :is(button, select) {
+    font-size: 1.15rem;
+}
+
+[data-view="group"] .timer {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+#countdown {
+    font-size: 1.6rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.ready {
+    padding: 12vh 1rem;
+    text-align: center;
+    font-size: 1.25rem;
+}
+
+.ready h2 {
+    font-family: var(--serif);
+    font-size: clamp(3rem, 12vw, 8rem);
+    line-height: 1.1;
+}
+
+.ready p {
+    max-width: 38rem;
+    margin: 1rem auto 2rem;
+    color: var(--dim);
+}
+
+.ready strong {
+    display: inline-block;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.ready button {
+    font-size: 1.4rem;
+    padding: 0.7rem 2.5rem;
+}
+
+[data-view="host"] :is(.modes, .tagline, #groupBtn, .dock, .answer-actions, .status) {
+    display: none;
+}
+
+[data-view="host"] .host {
+    display: block;
+    margin-top: 1.5rem;
+}
+
+.host div {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 0.4rem;
+}
+
+.host input {
+    width: 7rem;
+    font-size: 1.25rem;
+    letter-spacing: 0.1em;
+}
+
+/* A shared screen shows only the newest part of the plot. All of it at once
+   would be too small to read from across a room. */
+@media (min-width: 900px) {
+    [data-view="group"] .plot {
+        font-size: var(--plot-size, 1.5rem);
+        line-height: 1.5;
+    }
+
+    [data-view="group"] #answer:not([hidden]) ~ .plot {
+        font-size: 1.4rem;
+    }
+
+    [data-view="group"] #plot :is(span:not(.new), p:not(:has(.new))) {
+        display: none;
+    }
+
+    [data-view="group"] #answer:not([hidden]) ~ #plot p {
+        display: block;
+    }
+
+    [data-view="group"] #plot p + p {
+        margin-top: 0.6em;
+    }
+
+    [data-view="group"] .facts {
+        grid-template-columns: max-content 1fr max-content 1fr;
+    }
+
+    [data-view="group"] .answer {
+        font-size: 1.5rem;
+    }
+
+    [data-view="group"] .answer h2 {
+        font-size: 5rem;
+    }
+}
+
 footer {
     padding-block: 1rem 1.5rem;
     font-size: 0.85rem;
@@ -492,6 +630,7 @@ footer {
     #round { padding: 1rem 1.1rem 1.25rem; }
     .from { display: none; }
     .dock-row { flex-direction: column; }
+    .dock-actions { flex-wrap: wrap; }
     .dock-actions button { flex: 1; }
 }
 

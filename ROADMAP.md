@@ -9,5 +9,4 @@ Delete items as they ship. The site has to stay on free static hosting, so nothi
 
 ## Ideas
 
-1. **Group mode.** The host sees the answer while everyone else guesses.
-2. **More categories,** such as Best Animated Feature or Best International Feature. Each one needs hundreds of new puzzles, so do this last.
+1. **More categories,** such as Best Animated Feature or Best International Feature. Each one needs hundreds of new puzzles.

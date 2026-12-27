@@ -26,6 +26,7 @@
             <h1><a href="./">Movie Guesser</a></h1>
             <p class="tagline">Name the Best Picture nominee from its plot, minus the names.</p>
         </div>
+        <button id="groupBtn" class="small">Group mode</button>
         <div class="theme-toggle" role="group" aria-label="Theme">
             <button class="theme-btn" data-theme="light">Light</button>
             <button class="theme-btn" data-theme="dark">Dark</button>
@@ -48,7 +49,16 @@
             <span>to</span>
             <input type="number" id="maxYear" inputmode="numeric" aria-label="To year">
         </span>
+        <button id="exitGroupBtn">Exit group mode</button>
     </nav>
+
+    <form id="hostForm" class="host" autocomplete="off">
+        <label for="filmNumber">Film number on the shared screen</label>
+        <div>
+            <input id="filmNumber" type="text" inputmode="numeric" maxlength="4">
+            <button class="primary">Show answer</button>
+        </div>
+    </form>
 
     <main>
         <p id="message" class="message">Loading films…</p>
@@ -60,6 +70,12 @@
                 <span id="clueLabel"></span>
                 <span id="lives" class="lives"></span>
             </div>
+
+            <section id="ready" class="ready" hidden>
+                <h2 id="readyTitle"></h2>
+                <p>Host: to see the answer on your phone, go to <strong id="hostAddress"></strong> and enter the number above.</p>
+                <button id="startBtn" class="primary">Start</button>
+            </section>
 
             <section id="answer" class="answer" tabindex="-1" hidden>
                 <p id="banner" class="banner"></p>
@@ -104,6 +120,15 @@
             <div class="dock-actions">
                 <button id="nextClueBtn">Next clue</button>
                 <button id="revealBtn">Reveal</button>
+                <span class="timer">
+                    <select id="timer" aria-label="Time per clue">
+                        <option value="0">No timer</option>
+                        <option value="30">30 seconds</option>
+                        <option value="60">60 seconds</option>
+                        <option value="90">90 seconds</option>
+                    </select>
+                    <span id="countdown" role="timer"></span>
+                </span>
             </div>
         </div>
     </div>
