@@ -9,4 +9,6 @@ Delete items as they ship. The site has to stay on free static hosting, so nothi
 
 ## Ideas
 
-1. **More categories,** such as Best Animated Feature or Best International Feature. Each one needs hundreds of new puzzles.
+1. **The BFI's 100 greatest British films.** The list needs 69 new puzzles.
+2. **More lists.** Best Animated Feature winners would need about 23 new puzzles, and AFI's 100 thrillers about 50.
+3. **A fresh box office list.** The one in `lists/boxoffice.json` is from December 2026.

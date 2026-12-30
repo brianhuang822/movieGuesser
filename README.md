@@ -1,11 +1,12 @@
 # Movie Guesser
 
-Read the plot of a Best Picture nominee with the names taken out, and guess the film.
+Read the plot of a film with the names taken out, and guess what it is.
 
 Play it at https://brianhuang822.github.io/movieGuesser
 
-- There is one daily puzzle for everyone, which changes at midnight. You can go back and play any day you missed, without touching your streak.
-- Or play random films from any range of years. You can stick to well-known films or winners.
+- There is one daily puzzle for everyone, always a Best Picture nominee, which changes at midnight. You can go back and play any day you missed, without touching your streak.
+- Or pick your lists on the home page and play random films from them: every Best Picture nominee, AFI's 100 Greatest and the 50 biggest films at the box office.
+- You can narrow the nominees to a range of years, well-known films or winners.
 - From the nominations in January to the ceremony in March, **New nominees** takes you through that year's films.
 - You get seven clues: the plot in three parts, then the year, director, cast and the shape of the title.
 - You have three hearts. A wrong guess costs one, gives you the next clue and tells you whether the answer is earlier or later.
@@ -19,7 +20,7 @@ Play it at https://brianhuang822.github.io/movieGuesser
 - `→` or `Space` starts the film and gives the next clue, and `R` reveals the answer.
 - An optional timer moves to the next clue by itself.
 - To keep score, choose up to six teams on the start screen. Tap a team when it gets the film, or press its number: 7 points on the first clue, down to 1 on the last. If you tap the wrong team, tap the right one.
-- To play only this year's nominees, set both years to the year the films came out.
+- It uses the lists you've picked on the home page. To play only this year's nominees, pick Best Picture and set both years to the year the films came out.
 - Nothing here touches your daily puzzle, streak or stats.
 
 ## Running it locally
@@ -52,6 +53,14 @@ Every step only does what's missing, so running it twice is safe. `db_joiner.py`
 `db.json` is only the list of films. The site loads each puzzle from `obfuscated_movie_plot/` when it's played, so keep that folder and `movie_data/` online.
 
 `daily.json` is the daily puzzle schedule. Don't delete it, or everyone's puzzle numbers and streaks will start over.
+
+## Changing the lists
+
+Every list except Best Picture is a file in `lists/`, with each film's title, year and Wikipedia article. A film can be on several lists and still has only one puzzle.
+
+To change a list, edit its file and run the same three scripts. To add one, you also need a card for it in `index.html` and a line in `LISTS` at the top of `index.js`, both using the file's name. The box office list changes all the time, so its file says when it was copied.
+
+The daily puzzle only uses Best Picture nominees, whatever else is in `lists/`.
 
 ## Licence
 

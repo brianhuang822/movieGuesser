@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-    <title>Movie Guesser: name the Best Picture nominee from its plot</title>
-    <meta name="description" content="A daily puzzle for film fans. Read the plot with the names taken out and guess the Best Picture nominee in as few clues as you can.">
+    <title>Movie Guesser: name the film from its plot</title>
+    <meta name="description" content="A daily puzzle for film fans. Read the plot with the names taken out and guess the film in as few clues as you can.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Movie Guesser">
-    <meta property="og:description" content="Read the plot with the names taken out. Guess the Best Picture nominee.">
+    <meta property="og:description" content="Read the plot with the names taken out. Guess the film.">
     <meta property="og:image" content="https://brianhuang822.github.io/movieGuesser/preview.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -31,17 +31,7 @@
             <button id="randomBtn">Random</button>
             <button id="groupBtn">Group</button>
         </nav>
-        <div class="filters" role="group" aria-label="Films to pick from">
-            <select id="pool" aria-label="Which films">
-                <option value="all">All films</option>
-                <option value="famous">Well-known</option>
-                <option value="winners">Winners</option>
-            </select>
-            <label for="minYear">from</label>
-            <input type="number" id="minYear" inputmode="numeric" aria-label="From year">
-            <label for="maxYear">to</label>
-            <input type="number" id="maxYear" inputmode="numeric" aria-label="To year">
-        </div>
+        <p class="picked"><span id="pickedNames"></span> <a href="./">Change lists</a></p>
         <div class="tools">
             <button id="statsBtn" aria-label="Stats and past puzzles" title="Stats and past puzzles">
                 <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M2 11h4v7H2zM8 2h4v16H8zM14 7h4v11h-4z"/></svg>
@@ -69,6 +59,62 @@
         </div>
 
         <p id="message" class="message">Loading films…</p>
+
+        <section id="home" class="home" aria-label="Choose what to play" hidden>
+            <div class="today">
+                <h2>Today's puzzle</h2>
+                <p id="todayText"></p>
+                <button id="todayBtn" class="primary">Play</button>
+            </div>
+
+            <form id="listForm" autocomplete="off">
+                <h2>Or pick your lists</h2>
+                <div class="lists">
+                    <div class="list">
+                        <label>
+                            <input type="checkbox" name="list" value="oscars">
+                            <b>Best Picture nominees</b>
+                            <span>Every film up for the top Oscar since 1927</span>
+                            <span class="solved"></span>
+                        </label>
+                        <div class="filters" role="group" aria-label="Which Best Picture nominees">
+                            <select id="pool" aria-label="Which nominees">
+                                <option value="all">All nominees</option>
+                                <option value="famous">Well-known</option>
+                                <option value="winners">Winners</option>
+                            </select>
+                            <div class="years">
+                                <label for="minYear">from</label>
+                                <input type="number" id="minYear" inputmode="numeric" aria-label="From year">
+                                <label for="maxYear">to</label>
+                                <input type="number" id="maxYear" inputmode="numeric" aria-label="To year">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="list">
+                        <label>
+                            <input type="checkbox" name="list" value="afi">
+                            <b>AFI's 100 Greatest</b>
+                            <span>The American Film Institute's top American films</span>
+                            <span class="solved"></span>
+                        </label>
+                    </div>
+                    <div class="list">
+                        <label>
+                            <input type="checkbox" name="list" value="boxoffice">
+                            <b>Biggest box office</b>
+                            <span>The 50 highest-grossing films worldwide</span>
+                            <span class="solved"></span>
+                        </label>
+                    </div>
+                </div>
+                <div class="play">
+                    <button id="playBtn" class="primary">Play</button>
+                    <button id="playGroupBtn" type="button">Play as a group</button>
+                    <p id="pickedCount" role="status"></p>
+                </div>
+            </form>
+        </section>
 
         <article id="round" class="round" hidden>
             <section id="teams" class="teams" aria-label="Team scores" hidden>
@@ -162,9 +208,9 @@
     </main>
 
     <footer>
-        Plots adapted from <a href="https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture" target="_blank" rel="noopener">Wikipedia</a>
+        Plots adapted from <a href="https://en.wikipedia.org/" target="_blank" rel="noopener">Wikipedia</a>
         under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
-        Each film's article is linked with its answer. Not affiliated with the Academy.
+        Each film's article is linked with its answer. Not affiliated with the Academy or the AFI.
     </footer>
 
     <dialog id="stats" class="stats" aria-labelledby="statsTitle">

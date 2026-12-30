@@ -8,15 +8,29 @@ from pathlib import Path
 from title_leak import leaks_title
 
 DAILY_FILE = Path("daily.json")
+NOMINEES = "oscars"        # the list that isn't a file in lists/
 FAMOUS_LANGUAGES = 40      # Wikipedia editions that cover a well-known film
 DAILY_MIN_PUZZLE = 800     # characters; shorter ones are too vague
 DAILY_DAYS_AHEAD = 60
 
 
+def load_lists():
+    """The other lists each film is on, by its Wikipedia article."""
+    lists = {}
+    for list_file in sorted(Path("lists").glob("*.json")):
+        for film in json.loads(list_file.read_text(encoding="utf-8"))["films"]:
+            lists.setdefault(film["wiki"], []).append(list_file.stem)
+    return lists
+
+
 def load_films():
     films, problems = [], []
+    lists = load_lists()
     for movie_file in sorted(Path("movie_data").glob("*.json")):
         movie = json.loads(movie_file.read_text(encoding="utf-8"))
+        on_lists = lists.pop(movie["wiki"], [])
+        if movie.get("nominee", True):
+            on_lists = [NOMINEES, *on_lists]
         puzzle_file = Path("obfuscated_movie_plot") / movie_file.name
         if not puzzle_file.exists():
             problems.append(f"{movie_file.name}: no puzzle yet, run obfuscate_plots.py")
@@ -37,24 +51,26 @@ def load_films():
             # The puzzles and full plots are nearly all of the data, so the
             # page loads each one from its own file, only when it's needed.
             "file": movie_file.name,
+            "lists": on_lists,
             "languages": movie["languages"],
         })
+    problems += [f"{wiki}: on a list but not in movie_data/, run scrapper.py" for wiki in lists]
     return films, problems
 
 
 def mark_famous(films):
-    # New films have few translations at first, so the latest year always counts.
-    latest = max(film["year"] for film in films)
+    # New nominees have few translations at first, so the latest year always counts.
+    latest = max(film["year"] for film in films if NOMINEES in film["lists"])
     for film in films:
         film["famous"] = film.pop("languages") >= FAMOUS_LANGUAGES or film["year"] == latest
 
 
 def update_daily(films, today):
-    """One film id per day. Past days never change; new films are shuffled
+    """One nominee's id per day. Past days never change; new films are shuffled
     into the days ahead, and nothing repeats until every film has been used."""
     pool = {
         film["id"] for film in films
-        if film["famous"] and len(film["puzzle"]) >= DAILY_MIN_PUZZLE
+        if NOMINEES in film["lists"] and film["famous"] and len(film["puzzle"]) >= DAILY_MIN_PUZZLE
     }
 
     if DAILY_FILE.exists():

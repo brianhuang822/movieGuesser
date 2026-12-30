@@ -3,6 +3,13 @@ const PLOT_CLUES = 3;
 const TOTAL_CLUES = PLOT_CLUES + 4; // then the year, director, stars and title
 const SUGGESTION_LIMIT = 8;
 
+// The lists a film can be on, and what the marquee calls one of its films.
+const LISTS = {
+    oscars: 'Best Picture nominee',
+    afi: "One of AFI's 100",
+    boxoffice: 'Box office top 50',
+};
+
 const $ = (id) => document.getElementById(id);
 
 let films = [];
@@ -153,12 +160,14 @@ function updateStreak() {
 function checkNewDay({ returning = false } = {}) {
     if (round?.mode !== 'daily' || round.day === today()) return;
     const untouched = round.stage === 0 && !round.misses.length && !$('guessInput').value;
-    if (round.outcome ? returning : untouched) go(location.pathname, { replace: true });
+    if (round.outcome ? returning : untouched) go('?daily', { replace: true });
     else if (round.outcome) renderNext();
 }
 
 document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) checkNewDay({ returning: true });
+    if (document.hidden) return;
+    checkNewDay({ returning: true });
+    if (!$('home').hidden) renderHome();
 });
 setInterval(checkNewDay, 30000);
 
@@ -167,8 +176,9 @@ setInterval(checkNewDay, 30000);
 // Open while the latest year has nominees but no winner, so it starts when
 // January's films are added and ends when the winner is marked in March.
 function findSeason() {
-    const year = String(Math.max(...films.map((film) => Number(film.year))));
-    const nominees = films.filter((film) => film.year === year);
+    const oscars = films.filter((film) => film.lists.includes('oscars'));
+    const year = String(Math.max(...oscars.map((film) => Number(film.year))));
+    const nominees = oscars.filter((film) => film.year === year);
     if (nominees.some((film) => film.won)) return null;
     // Ids are arbitrary, so this is a shuffled order that is the same for everyone.
     return { year, films: nominees.sort((a, b) => a.id - b.id) };
@@ -231,9 +241,10 @@ async function startRound(film, options) {
     showRound(film, options);
 }
 
-function showRound(film, { mode = 'random', day = null, label = 'Random film', resume = null } = {}) {
+function showRound(film, { mode = 'random', day = null, label = 'Random film', lists = ['oscars'], resume = null } = {}) {
     round = {
         film,
+        lists, // guesses have to be on one of these
         mode,
         day,
         clues: cluesFor(film),
@@ -256,7 +267,7 @@ function showRound(film, { mode = 'random', day = null, label = 'Random film', r
     $('guessInput').value = '';
     closeSuggestions();
     say('');
-    setSign('Name this film', { label, note: 'Best Picture nominee' });
+    setSign('Name this film', { label, note: lists.length > 1 ? `From ${lists.length} lists` : LISTS[lists[0]] });
     renderMisses();
     renderFacts();
     $('progress').replaceChildren(...round.clues.map(() => document.createElement('span')));
@@ -391,13 +402,14 @@ function tallyText() {
         const streak = round.outcome === 'won' ? `Daily streak: ${count}. Best: ${best}. ` : '';
         return streak + (round.day === today() ? 'The next puzzle arrives at midnight.' : "Today's puzzle is ready.");
     }
-    return round.mode === 'past' ? "Past puzzles don't change your streak." : '';
+    if (round.mode === 'past') return "Past puzzles don't change your streak.";
+    return `On ${listNames(round.film.lists)}.`;
 }
 
 function nextUp() {
     if (round.mode === 'group') return ['Next film', () => go('?group')];
     if (round.mode === 'season' && seasonTally().left) return ['Next nominee', playSeason];
-    if (round.mode === 'daily' && round.day !== today()) return ["Play today's puzzle", () => go(location.pathname)];
+    if (round.mode === 'daily' && round.day !== today()) return ["Play today's puzzle", () => go('?daily')];
     return ['Play a random film', () => go('?random')];
 }
 
@@ -430,7 +442,8 @@ function finish(outcome, { replay = false } = {}) {
     if (view === 'solo') recordResult();
 
     renderBanner();
-    setSign(film.name, { note: `${film.year} ${film.won ? 'winner' : 'nominee'}`, drop: !replay });
+    const oscar = film.lists.includes('oscars') ? (film.won ? ' winner' : ' nominee') : '';
+    setSign(film.name, { note: film.year + oscar, drop: !replay });
     $('marquee').classList.toggle('chase', outcome === 'won' && !replay);
     renderNext();
     renderTeams();
@@ -689,16 +702,18 @@ function search(text) {
         return film.key.includes(` ${query}`) ? 2 : 3;
     };
     return films
-        .filter((film) => film.key.includes(query))
+        .filter((film) => inPlay(film) && film.key.includes(query))
         .sort((a, b) => rank(a) - rank(b) || a.key.localeCompare(b.key) || a.year - b.year);
 }
 
-// A guess has to be a real nominee: an exact title, or text that only one matches.
+const inPlay = (film) => film.lists.some((list) => round.lists.includes(list));
+
+// A guess has to be on the lists in play: an exact title, or text that only one matches.
 function resolveGuess(text) {
     const withYear = text.trim().match(/^(.*)\((\d{4})\)$/);
     if (withYear) {
         const key = normalize(withYear[1]);
-        return films.filter((film) => film.key === key && film.year === withYear[2]);
+        return films.filter((film) => inPlay(film) && film.key === key && film.year === withYear[2]);
     }
     const matches = search(text);
     const exact = matches.filter((film) => film.key === normalize(text));
@@ -747,7 +762,7 @@ function submitGuess() {
         guess(matches[0]);
     } else if (matches.length === 0) {
         shake();
-        say('That title is not in the game. No heart lost.');
+        say(`That title isn't on ${round.lists.length > 1 ? 'these lists' : 'this list'}. No heart lost.`);
     } else {
         renderSuggestions();
         say('More than one film matches. Pick one from the list.');
@@ -835,7 +850,7 @@ function shareText() {
         return i < stage ? '🟨' : '⬜';
     }).join('');
     const hearts = '❤️'.repeat(lives) + '🖤'.repeat(MAX_LIVES - lives);
-    const url = home + { daily: '', past: `?day=${day + 1}`, random: `?id=${film.id}` }[mode];
+    const url = home + { daily: '?daily', past: `?day=${day + 1}`, random: `?id=${film.id}` }[mode];
     return `${name}: ${result}\n${squares} ${hearts}\n${url}`;
 }
 
@@ -1024,24 +1039,85 @@ function playSeason() {
     });
 }
 
-// The filter next to the Random film button.
-function inPool(film, pool) {
-    if (pool === 'winners') return film.won;
-    return pool === 'famous' ? film.famous : true;
+const listBoxes = [...document.querySelectorAll('[name="list"]')];
+const pickedLists = () => listBoxes.filter((box) => box.checked).map((box) => box.value);
+
+function listNames(lists) {
+    const names = listBoxes
+        .filter((box) => lists.includes(box.value))
+        .map((box) => box.parentElement.querySelector('b').textContent);
+    return names.join(', ').replace(/, ([^,]*)$/, ' and $1');
+}
+
+// Best Picture is long enough to need its own filters. The other lists are short.
+function passesFilters(film) {
+    const pool = $('pool').value;
+    return film.year >= $('minYear').valueAsNumber && film.year <= $('maxYear').valueAsNumber
+        && (pool === 'all' || (pool === 'winners' ? film.won : film.famous));
+}
+
+function pickedFilms() {
+    const lists = pickedLists();
+    return films.filter((film) => film.lists.some((list) =>
+        lists.includes(list) && (list !== 'oscars' || passesFilters(film))));
+}
+
+function savePicks() {
+    const max = $('maxYear').valueAsNumber;
+    write('movieGuesserLists', pickedLists());
+    write('movieGuesserPool', $('pool').value);
+    // No upper limit is saved as null, so next year's films are included too.
+    write('movieGuesserYears', [$('minYear').valueAsNumber, max >= Number($('maxYear').max) ? null : max]);
+}
+
+function renderPicks() {
+    const count = pickedFilms().length;
+    $('pickedNames').textContent = `Playing from ${listNames(pickedLists())}.`;
+    $('pickedCount').textContent = count ? `${count} ${count === 1 ? 'film' : 'films'} to play from`
+        : pickedLists().length ? 'No nominees match. Try a wider range of years.' : 'Pick at least one list.';
+    $('playBtn').disabled = $('playGroupBtn').disabled = !count;
+    $('pool').closest('.filters').hidden = !pickedLists().includes('oscars');
+}
+
+function renderHome() {
+    const day = today();
+    const saved = read('movieGuesserDaily', null);
+    const { outcome, stage = 0 } = saved?.day === day ? saved : {};
+    const { count, day: last } = read('movieGuesserStreak', { count: 0, day: -1 });
+    const streak = count && last >= day - 1 ? ` Your streak is ${count}.` : '';
+    $('todayText').textContent = `#${day + 1}. ${{
+        won: `You solved it on clue ${stage + 1}.`,
+        lost: "You didn't get this one.",
+        revealed: 'You looked at the answer.',
+    }[outcome] ?? 'Everyone gets the same Best Picture nominee.'}${streak}`;
+    $('todayBtn').textContent = outcome ? 'See the answer' : stage ? 'Keep playing' : 'Play';
+
+    const results = read('movieGuesserResults', {});
+    for (const box of listBoxes) {
+        const onList = films.filter((film) => film.lists.includes(box.value));
+        const solved = onList.filter((film) => results[film.id]?.outcome === 'won').length;
+        box.parentElement.querySelector('.solved').textContent = `${solved} of ${onList.length} solved`;
+    }
+    renderPicks();
+}
+
+function showHome() {
+    round = null;
+    loading = null;
+    renderHome();
+    $('round').hidden = true;
+    $('message').hidden = true;
+    $('home').hidden = false;
+    setSign("What's playing?", { label: 'Movie Guesser', note: `${films.length} films` });
+    window.scrollTo(0, 0);
 }
 
 function playRandom() {
-    const min = $('minYear').valueAsNumber;
-    const max = $('maxYear').valueAsNumber;
-    const pool = $('pool').value;
-    const inRange = films.filter((film) => film.year >= min && film.year <= max && inPool(film, pool));
+    const inRange = pickedFilms();
     if (!inRange.length) {
-        showMessage('No films match', 'Try a wider range of years, or all films.');
+        showMessage('No films match', 'Go to the home page and pick another list or a wider range of years.');
         return;
     }
-    // No upper limit is saved as null, so next year's films are included too.
-    write('movieGuesserYears', [min, max >= Number($('maxYear').max) ? null : max]);
-    write('movieGuesserPool', pool);
 
     // Don't repeat a film until everything in the range has been played.
     let played = new Set(read('movieGuesserPlayed', []));
@@ -1060,19 +1136,27 @@ function playRandom() {
     startFilm(film);
 }
 
+// A shared link can be to a film that isn't on the lists you've picked.
 function startFilm(film) {
-    startRound(film, view === 'group' ? { mode: 'group', label: `Film ${film.id}` } : {});
+    const picked = pickedLists();
+    const lists = film.lists.some((list) => picked.includes(list)) ? picked : film.lists;
+    startRound(film, view === 'group' ? { mode: 'group', label: `Film ${film.id}`, lists } : { lists });
 }
 
-// The address decides the puzzle: ?id=1234 is that film, ?random picks one,
-// ?nominees is the new nominees, ?day=12 is that daily puzzle, and none of them
-// is today's. ?group plays on a shared screen, and ?host=1234 is the host's answer.
+// The address decides the puzzle: ?daily is today's, ?day=12 is that daily puzzle,
+// ?id=1234 is that film, ?random picks one, ?nominees is the new nominees, and none
+// of them is the home page. ?group plays on a shared screen, and ?host=1234 is the
+// host's answer.
 function playFromAddress() {
     const params = new URLSearchParams(location.search);
     const id = params.get('id');
     view = ['group', 'host'].find((name) => params.has(name)) ?? 'solo';
     let mode = view;
-    if (view === 'solo') mode = params.has('nominees') ? 'season' : id !== null || params.has('random') ? 'random' : 'daily';
+    if (view === 'solo') {
+        if (params.has('nominees')) mode = 'season';
+        else if (params.has('id') || params.has('random')) mode = 'random';
+        else mode = params.has('daily') || params.has('day') ? 'daily' : 'home';
+    }
 
     document.body.dataset.view = view;
     document.body.dataset.mode = mode;
@@ -1080,8 +1164,11 @@ function playFromAddress() {
         $(`${name}Btn`).setAttribute('aria-current', name === mode);
     }
     stopTimer();
+    $('home').hidden = true;
 
-    if (mode === 'host') {
+    if (mode === 'home') {
+        showHome();
+    } else if (mode === 'host') {
         showHostAnswer(params.get('host'));
     } else if (mode === 'season') {
         playSeason();
@@ -1102,19 +1189,22 @@ function go(address, { replace = false } = {}) {
     playFromAddress();
 }
 
-const anotherFilm = () => (view === 'group' ? '?group' : '?random');
-
-$('dailyBtn').addEventListener('click', () => go(location.pathname));
+for (const id of ['dailyBtn', 'todayBtn']) $(id).addEventListener('click', () => go('?daily'));
 $('seasonBtn').addEventListener('click', () => go('?nominees'));
 $('randomBtn').addEventListener('click', () => go('?random'));
-$('groupBtn').addEventListener('click', () => go('?group'));
+for (const id of ['groupBtn', 'playGroupBtn']) $(id).addEventListener('click', () => go('?group'));
 $('nextFilmBtn').addEventListener('click', () => {
     const [, play] = nextUp();
     play();
 });
-for (const id of ['pool', 'minYear', 'maxYear']) {
-    $(id).addEventListener('change', () => go(anotherFilm(), { replace: true }));
-}
+$('listForm').addEventListener('input', () => {
+    savePicks();
+    renderPicks();
+});
+$('listForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    go('?random');
+});
 window.addEventListener('popstate', playFromAddress);
 
 async function loadJson(path) {
@@ -1135,7 +1225,7 @@ async function init() {
     films.forEach((film) => (film.key = normalize(film.name)));
     filmsById = new Map(films.map((film) => [film.id, film]));
 
-    const years = films.map((film) => Number(film.year));
+    const years = films.filter((film) => film.lists.includes('oscars')).map((film) => Number(film.year));
     const first = Math.min(...years);
     const last = Math.max(...years);
     const [min, max] = read('movieGuesserYears', [2000, null]);
@@ -1145,6 +1235,9 @@ async function init() {
         input.value = value;
     }
     $('pool').value = read('movieGuesserPool', 'all');
+    const lists = read('movieGuesserLists', ['oscars']);
+    listBoxes.forEach((box) => (box.checked = lists.includes(box.value)));
+    renderPicks();
     $('timer').value = read('movieGuesserTimer', '0');
 
     season = findSeason();

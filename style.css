@@ -255,9 +255,21 @@ h1 a {
     .theme-btn { width: 2.75rem; }
 }
 
-.filters,
+.picked,
 .host {
     display: none;
+}
+
+.picked {
+    color: var(--dim);
+    font-size: 0.95rem;
+}
+
+.picked a {
+    white-space: nowrap;
+}
+
+.host {
     flex-wrap: wrap;
     align-items: center;
     gap: 0.5rem;
@@ -267,18 +279,12 @@ h1 a {
     margin-bottom: 1rem;
 }
 
-:is([data-mode="random"], [data-mode="group"]) .filters,
+:is([data-mode="random"], [data-mode="group"]) .picked {
+    display: block;
+}
+
 [data-mode="host"] .host {
     display: flex;
-}
-
-.filters label {
-    color: var(--dim);
-}
-
-.filters input {
-    width: 5.2rem;
-    padding-inline: 0.6rem 0.3rem;
 }
 
 .host label {
@@ -404,6 +410,151 @@ main {
 
 @keyframes hang {
     from { opacity: 0; transform: translateY(-0.6em) rotate(-8deg); }
+}
+
+/* ---------- home page ---------- */
+
+.home {
+    margin-top: 1.5rem;
+}
+
+.home h2 {
+    font: 400 1.9rem/1.2 var(--sign);
+    letter-spacing: 0.02em;
+}
+
+.today {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 1rem;
+    padding-bottom: 1.5rem;
+}
+
+.today button {
+    grid-area: 1 / 2 / 3;
+}
+
+.today p,
+.play p {
+    color: var(--dim);
+}
+
+.lists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+.list {
+    flex: 1 1 15rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+.list:first-child {
+    flex-basis: 100%;
+}
+
+.list:hover {
+    border-color: var(--accent);
+}
+
+.list:has(:checked) {
+    border-color: var(--accent);
+    box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.list > label {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 0.9rem;
+    padding: 0.9rem 1rem;
+    cursor: pointer;
+}
+
+.list label > :not(input) {
+    grid-column: 2;
+}
+
+.list b {
+    font: 400 1.6rem/1.15 var(--sign);
+    letter-spacing: 0.02em;
+}
+
+.list .solved {
+    color: var(--dim);
+    font-size: 0.9rem;
+}
+
+.list [type="checkbox"] {
+    width: 1.4rem;
+    height: 1.4rem;
+    min-height: 0;
+    margin-top: 0.2rem;
+    accent-color: var(--button);
+}
+
+.filters,
+.years {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.filters {
+    flex-wrap: wrap;
+    padding: 0 1rem 1rem;
+}
+
+.filters label {
+    color: var(--dim);
+}
+
+.filters select {
+    flex: 1 1 9rem;
+    padding-inline: 0.6rem 0.2rem;
+}
+
+.filters input {
+    width: 4.1rem;
+    padding-inline: 0.5rem;
+    appearance: textfield; /* no spinner, which would cover the year */
+}
+
+.filters input::-webkit-inner-spin-button {
+    appearance: none;
+}
+
+.play {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.play button {
+    min-width: 7rem;
+}
+
+.play p {
+    margin-left: 0.4rem;
+}
+
+@media (min-width: 40em) {
+    .list:first-child {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .list:first-child .filters {
+        flex-wrap: nowrap;
+        padding-block: 1rem;
+    }
 }
 
 /* ---------- round ---------- */
@@ -856,32 +1007,9 @@ footer {
 /* Phones and upright tablets: the guess bar stays in reach while you read. */
 @media (max-width: 55.99em) {
     .modes,
-    .filters {
+    .picked {
         order: 1;
         width: 100%;
-    }
-
-    .filters {
-        flex-wrap: nowrap;
-        gap: 0.4rem;
-    }
-
-    .filters select {
-        flex: 1;
-        min-width: 0;
-    }
-
-    .filters select {
-        padding-inline: 0.6rem 0.2rem;
-    }
-
-    .filters input {
-        width: 4rem;
-        appearance: textfield; /* no spinner, which would cover the year */
-    }
-
-    .filters input::-webkit-inner-spin-button {
-        appearance: none;
     }
 
     /* Four tabs only fit on one row if they're tighter. */
@@ -895,10 +1023,6 @@ footer {
         padding-inline: clamp(0.4rem, 2.2vw, 0.9rem);
         font-size: clamp(0.875rem, 4.1vw, 1rem);
         white-space: nowrap;
-    }
-
-    .filters label:first-of-type {
-        display: none;
     }
 
     /* Fill the screen, so the guess bar is at the bottom even when the text is short. */
@@ -943,10 +1067,6 @@ footer {
     .modes {
         order: 0;
         width: auto;
-    }
-
-    .filters select {
-        flex: none;
     }
 
     .dock {

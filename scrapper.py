@@ -1,5 +1,7 @@
-"""Scrapes Best Picture nominees, their plots and clue details from Wikipedia
-into movie_data/. Safe to re-run: films already saved are only topped up."""
+"""Scrapes Best Picture nominees and the films in lists/, with their plots and
+clue details, from Wikipedia into movie_data/. Safe to re-run: films already
+saved are only topped up."""
+import glob
 import hashlib
 import json
 import os
@@ -56,6 +58,7 @@ def parse_nominees(html):
                 "title": link.get_text(" ", strip=True),
                 "url": urljoin("https://en.wikipedia.org", link["href"]),
                 "won": WINNER_ROW_COLOUR in row.get("style", "").lower(),
+                "nominee": True,
             })
 
     return movies
@@ -72,15 +75,15 @@ def tidy(text):
 
 
 def parse_plot(soup):
-    for wanted in ("plot", "synopsis"):
+    for wanted in ("plot", "synopsis", "storyline", "scenario"):
         for heading in soup.find_all("h2"):
             if wanted not in heading.get_text().lower():
                 continue
             paragraphs = []
-            for element in heading.find_all_next(["h2", "p"]):
+            for element in heading.find_all_next(["h2", "p", "li"]):
                 if element.name == "h2":
                     break
-                if element.find_parent(["table", "blockquote", "figure", "aside"]) or \
+                if element.find_parent(["table", "blockquote", "figure", "aside", "li"]) or \
                         element.find_parent(class_=re.compile("quotebox")):
                     continue
                 for junk in element.select("sup, style"):
@@ -142,10 +145,21 @@ def new_id(filepath, taken):
 
 
 def load(filepath):
-    if not os.path.exists(filepath):
-        return None
     with open(filepath, encoding="utf-8") as f:
         return json.load(f)
+
+
+def listed_films(nominees):
+    """Films from the lists in lists/ that were never nominated."""
+    seen = {unquote(movie["url"]) for movie in nominees}
+    films = []
+    for path in sorted(glob.glob("lists/*.json")):
+        for film in load(path)["films"]:
+            if film["wiki"] not in seen:
+                seen.add(film["wiki"])
+                films.append({"year": film["year"], "title": film["title"],
+                              "url": film["wiki"], "won": False, "nominee": False})
+    return films
 
 
 def main():
@@ -154,11 +168,17 @@ def main():
     if len(movies) < 621:
         raise SystemExit("Fewer nominees than there were in 2026: the page layout has probably changed.")
 
+    movies += listed_films(movies)
+
+    # A listed film can be nominated later, so look for it by its article.
     os.makedirs("movie_data", exist_ok=True)
+    saved_films = {path: load(path) for path in glob.glob("movie_data/*.json")}
+    paths = {film["wiki"]: path for path, film in saved_films.items() if "wiki" in film}
     for movie in movies:
-        movie["path"] = get_movie_filepath(movie["title"], movie["year"])
-        movie["saved"] = load(movie["path"])
-    taken = {m["saved"]["id"] for m in movies if m["saved"] and "id" in m["saved"]}
+        movie["path"] = paths.get(unquote(movie["url"])) or \
+            get_movie_filepath(movie["title"], movie["year"])
+        movie["saved"] = saved_films.get(movie["path"])
+    taken = {film["id"] for film in saved_films.values() if "id" in film}
 
     added, no_plot = [], []
     for movie in movies:
@@ -176,6 +196,9 @@ def main():
 
         data["wiki"] = unquote(movie["url"])
         data["won"] = movie["won"]
+        data.pop("nominee", None)
+        if not movie["nominee"]:
+            data["nominee"] = False
         if "id" not in data:
             data["id"] = new_id(movie["path"], taken)
 
