@@ -12,5 +12,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 5790
+  "id": 5790,
+  "poster": {
+    "file": "Maestro_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/Maestro_poster.png",
+    "width": 259,
+    "height": 384
+  }
 }

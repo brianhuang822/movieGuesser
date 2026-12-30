@@ -12,5 +12,11 @@
   ],
   "languages": 57,
   "won": true,
-  "id": 6815
+  "id": 6815,
+  "poster": {
+    "file": "All_Quiet_on_the_Western_Front_(1930_film)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/All_Quiet_on_the_Western_Front_%281930_film%29_poster.jpg/330px-All_Quiet_on_the_Western_Front_%281930_film%29_poster.jpg",
+    "width": 330,
+    "height": 517
+  }
 }

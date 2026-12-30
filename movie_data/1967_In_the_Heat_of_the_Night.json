@@ -14,5 +14,11 @@
   ],
   "languages": 50,
   "won": true,
-  "id": 9917
+  "id": 9917,
+  "poster": {
+    "file": "In_the_Heat_of_the_Night_(film).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d5/In_the_Heat_of_the_Night_%28film%29.jpg/330px-In_the_Heat_of_the_Night_%28film%29.jpg",
+    "width": 330,
+    "height": 265
+  }
 }

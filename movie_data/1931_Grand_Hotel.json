@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": true,
-  "id": 9435
+  "id": 9435,
+  "poster": {
+    "file": "GrandHotelFilmPoster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/GrandHotelFilmPoster.jpg/330px-GrandHotelFilmPoster.jpg",
+    "width": 330,
+    "height": 493
+  }
 }

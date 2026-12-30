@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 2364
+  "id": 2364,
+  "poster": {
+    "file": "The_Banshees_of_Inisherin.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6e/The_Banshees_of_Inisherin.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 7661
+  "id": 7661,
+  "poster": {
+    "file": "Chermoonstruck.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7d/Chermoonstruck.jpg",
+    "width": 250,
+    "height": 367
+  }
 }

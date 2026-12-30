@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 5606
+  "id": 5606,
+  "poster": {
+    "file": "Anatomy_of_a_Fall_(2023)_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Anatomy_of_a_Fall_%282023%29_film_poster.jpg",
+    "width": 250,
+    "height": 341
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 5969
+  "id": 5969,
+  "poster": {
+    "file": "The_Ox-Bow_Incident_(1942_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/The_Ox-Bow_Incident_%281942_poster%29.jpg/330px-The_Ox-Bow_Incident_%281942_poster%29.jpg",
+    "width": 330,
+    "height": 488
+  }
 }

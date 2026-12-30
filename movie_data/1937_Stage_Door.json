@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 9606
+  "id": 9606,
+  "poster": {
+    "file": "Stage_Door_(1937).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/Stage_Door_%281937%29.jpg",
+    "width": 259,
+    "height": 382
+  }
 }

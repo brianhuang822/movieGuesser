@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 3720
+  "id": 3720,
+  "poster": {
+    "file": "Howards_end_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/Howards_end_poster.jpg",
+    "width": 220,
+    "height": 338
+  }
 }

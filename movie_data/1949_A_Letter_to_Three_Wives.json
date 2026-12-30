@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 6860
+  "id": 6860,
+  "poster": {
+    "file": "A_letter_to_three_wives_movie_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/98/A_letter_to_three_wives_movie_poster.jpg",
+    "width": 260,
+    "height": 395
+  }
 }

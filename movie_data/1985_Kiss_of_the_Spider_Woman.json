@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 2294
+  "id": 2294,
+  "poster": {
+    "file": "Kiss_Of_The_Spiderwoman.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Kiss_Of_The_Spiderwoman.jpg",
+    "width": 250,
+    "height": 389
+  }
 }

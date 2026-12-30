@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 3785
+  "id": 3785,
+  "poster": {
+    "file": "Wilson-1944.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Wilson-1944.jpg",
+    "width": 255,
+    "height": 392
+  }
 }

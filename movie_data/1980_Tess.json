@@ -13,5 +13,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 2425
+  "id": 2425,
+  "poster": {
+    "file": "TessPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4f/TessPoster.jpg",
+    "width": 252,
+    "height": 395
+  }
 }

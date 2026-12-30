@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": true,
-  "id": 7517
+  "id": 7517,
+  "poster": {
+    "file": "Rebecca_(1939_poster).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rebecca_%281939_poster%29.jpeg/330px-Rebecca_%281939_poster%29.jpeg",
+    "width": 330,
+    "height": 492
+  }
 }

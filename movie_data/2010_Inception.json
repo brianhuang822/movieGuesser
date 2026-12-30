@@ -14,5 +14,11 @@
   ],
   "languages": 83,
   "won": false,
-  "id": 9210
+  "id": 9210,
+  "poster": {
+    "file": "Inception_(2010)_theatrical_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 20,
   "won": false,
-  "id": 6002
+  "id": 6002,
+  "poster": {
+    "file": "All_this_heaven_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/61/All_this_heaven_movieposter.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Servant_(1963_film)",
   "won": false,
   "nominee": false,
-  "id": 3869
+  "id": 3869,
+  "poster": {
+    "file": "The_Servant_(film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/The_Servant_%28film%29.jpg",
+    "width": 325,
+    "height": 256
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 59,
   "won": false,
-  "id": 6201
+  "id": 6201,
+  "poster": {
+    "file": "Dunkirk_Film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/15/Dunkirk_Film_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

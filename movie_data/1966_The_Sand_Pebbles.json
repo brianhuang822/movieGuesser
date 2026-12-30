@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 1322
+  "id": 1322,
+  "poster": {
+    "file": "The_Sand_Pebbles_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/98/The_Sand_Pebbles_film_poster.jpg",
+    "width": 258,
+    "height": 385
+  }
 }

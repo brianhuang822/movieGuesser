@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": true,
-  "id": 4145
+  "id": 4145,
+  "poster": {
+    "file": "Amadeusmov.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Amadeusmov.jpg",
+    "width": 232,
+    "height": 350
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 7199
+  "id": 7199,
+  "poster": {
+    "file": "Ghost_(1990_movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/41/Ghost_%281990_movie_poster%29.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

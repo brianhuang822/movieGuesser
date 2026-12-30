@@ -14,5 +14,11 @@
   "languages": 36,
   "wiki": "https://en.wikipedia.org/wiki/Frankenstein_(2025_film)",
   "won": false,
-  "id": 8229
+  "id": 8229,
+  "poster": {
+    "file": "Frankenstein_2025_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Frankenstein_2025_film_poster.jpg",
+    "width": 250,
+    "height": 375
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 5365
+  "id": 5365,
+  "poster": {
+    "file": "The_Turning_Point_(1977_film)_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Turning_Point_%281977_film%29_poster.jpeg",
+    "width": 258,
+    "height": 385
+  }
 }

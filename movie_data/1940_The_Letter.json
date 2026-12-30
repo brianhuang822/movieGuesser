@@ -13,5 +13,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 6529
+  "id": 6529,
+  "poster": {
+    "file": "The_Letter_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/78/The_Letter_poster.jpg",
+    "width": 254,
+    "height": 392
+  }
 }

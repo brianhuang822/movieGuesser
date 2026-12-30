@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 2866
+  "id": 2866,
+  "poster": {
+    "file": "Towering_inferno_movie_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/Towering_inferno_movie_poster.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

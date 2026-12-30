@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 3450
+  "id": 3450,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_The_Long_Voyage_Home.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Original_movie_poster_for_the_film_The_Long_Voyage_Home.jpg",
+    "width": 255,
+    "height": 389
+  }
 }

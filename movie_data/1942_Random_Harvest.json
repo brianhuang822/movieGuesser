@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 1474
+  "id": 1474,
+  "poster": {
+    "file": "Random_Harvest_(1942)_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Random_Harvest_%281942%29_Poster.jpg/330px-Random_Harvest_%281942%29_Poster.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

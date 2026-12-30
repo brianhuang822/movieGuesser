@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 2995
+  "id": 2995,
+  "poster": {
+    "file": "The_Grapes_of_Wrath_(1940_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Grapes_of_Wrath_%281940_poster%29.jpg/330px-The_Grapes_of_Wrath_%281940_poster%29.jpg",
+    "width": 330,
+    "height": 490
+  }
 }

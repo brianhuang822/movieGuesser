@@ -14,5 +14,11 @@
   ],
   "languages": 87,
   "won": true,
-  "id": 9037
+  "id": 9037,
+  "poster": {
+    "file": "Schindler's_List_movie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg",
+    "width": 220,
+    "height": 330
+  }
 }

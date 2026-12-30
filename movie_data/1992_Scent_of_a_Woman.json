@@ -12,5 +12,11 @@
   ],
   "languages": 52,
   "won": false,
-  "id": 8099
+  "id": 8099,
+  "poster": {
+    "file": "Scent_of_a_Woman.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/91/Scent_of_a_Woman.jpg",
+    "width": 248,
+    "height": 372
+  }
 }

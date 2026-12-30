@@ -13,5 +13,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 5949
+  "id": 5949,
+  "poster": {
+    "file": "Roma_theatrical_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Roma_theatrical_poster.png",
+    "width": 260,
+    "height": 380
+  }
 }

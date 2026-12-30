@@ -14,5 +14,11 @@
   ],
   "languages": 59,
   "won": false,
-  "id": 8199
+  "id": 8199,
+  "poster": {
+    "file": "Lost_in_Translation_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Lost_in_Translation_poster.jpg",
+    "width": 220,
+    "height": 330
+  }
 }

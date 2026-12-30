@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": false,
-  "id": 9619
+  "id": 9619,
+  "poster": {
+    "file": "CallMeByYourName2017.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/CallMeByYourName2017.png",
+    "width": 220,
+    "height": 326
+  }
 }

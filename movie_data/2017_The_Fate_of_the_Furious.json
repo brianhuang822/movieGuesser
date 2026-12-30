@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Fate_of_the_Furious",
   "won": false,
   "nominee": false,
-  "id": 5988
+  "id": 5988,
+  "poster": {
+    "file": "The_Fate_of_The_Furious_Theatrical_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/The_Fate_of_The_Furious_Theatrical_Poster.jpg",
+    "width": 257,
+    "height": 387
+  }
 }

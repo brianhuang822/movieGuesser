@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 5081
+  "id": 5081,
+  "poster": {
+    "file": "Dark_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Dark_movieposter.jpg",
+    "width": 254,
+    "height": 390
+  }
 }

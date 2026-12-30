@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 4057
+  "id": 4057,
+  "poster": {
+    "file": "The_Queen_movie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/The_Queen_movie.jpg",
+    "width": 250,
+    "height": 366
+  }
 }

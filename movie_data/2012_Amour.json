@@ -13,5 +13,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 1672
+  "id": 1672,
+  "poster": {
+    "file": "Amour-poster-french.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/95/Amour-poster-french.jpg",
+    "width": 250,
+    "height": 346
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 61,
   "won": false,
-  "id": 2805
+  "id": 2805,
+  "poster": {
+    "file": "E_t_the_extra_terrestrial_ver3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/66/E_t_the_extra_terrestrial_ver3.jpg",
+    "width": 253,
+    "height": 394
+  }
 }

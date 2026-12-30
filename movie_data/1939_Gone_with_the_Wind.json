@@ -14,5 +14,11 @@
   ],
   "languages": 79,
   "won": true,
-  "id": 2960
+  "id": 2960,
+  "poster": {
+    "file": "Poster_-_Gone_With_the_Wind_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/330px-Poster_-_Gone_With_the_Wind_01.jpg",
+    "width": 330,
+    "height": 508
+  }
 }

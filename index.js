@@ -263,6 +263,7 @@ function showRound(film, { mode = 'random', day = null, label = 'Random film', l
     $('teams').hidden = true;
     $('answer').hidden = true;
     $('source').hidden = true;
+    hidePoster();
     $('fullPlot').open = false;
     $('plot').replaceChildren();
     $('guessInput').value = '';
@@ -469,7 +470,7 @@ function finish(outcome, { replay = false } = {}) {
         return i ? [', ', link] : [link];
     }));
     $('fullPlotText').textContent = 'Loading…';
-    $('fullPlotText').dataset.file = film.file;
+    showPoster(film);
 
     $('answer').hidden = false;
     $('source').hidden = false;
@@ -481,20 +482,47 @@ function finish(outcome, { replay = false } = {}) {
     }
 }
 
-// The full plots are most of the data, so each one loads only when opened.
+// The poster and full plot give the film away, so they load only once it's over.
+function loadDetails(film) {
+    film.details ??= loadJson(`movie_data/${encodeURIComponent(film.file)}`).catch((error) => {
+        film.details = null; // so the next try asks again
+        throw error;
+    });
+    return film.details;
+}
+
+function hidePoster() {
+    $('poster').hidden = true;
+    $('poster').replaceChildren();
+    $('posterCredit').hidden = true;
+}
+
+// Wikipedia serves the image. If it has gone, the answer does without one.
+async function showPoster(film) {
+    hidePoster();
+    const { poster } = await loadDetails(film).catch(() => ({}));
+    if (!poster || round.film !== film || !round.outcome) return;
+    const image = new Image(poster.width, poster.height);
+    image.alt = `Poster for ${film.name}`;
+    image.onerror = () => image.isConnected && hidePoster();
+    image.src = poster.url;
+    $('poster').replaceChildren(image);
+    const page = `https://en.wikipedia.org/wiki/File:${encodeURIComponent(poster.file)}`;
+    $('poster').href = page;
+    $('posterLink').href = page;
+    $('poster').hidden = false;
+    $('posterCredit').hidden = false;
+}
+
 $('fullPlot').addEventListener('toggle', async () => {
+    const { film } = round;
     const box = $('fullPlotText');
-    const file = box.dataset.file;
-    if (!$('fullPlot').open || box.dataset.loaded === file) return;
+    if (!$('fullPlot').open) return;
     try {
-        const response = await fetch(`movie_data/${encodeURIComponent(file)}`);
-        if (!response.ok) throw new Error(response.status);
-        const { plot } = await response.json();
-        if (box.dataset.file !== file) return; // a new round started meanwhile
-        box.replaceChildren(...plot.split(/\n+/).map(paragraph));
-        box.dataset.loaded = file;
+        const { plot } = await loadDetails(film);
+        if (round.film === film) box.replaceChildren(...plot.split(/\n+/).map(paragraph));
     } catch {
-        box.textContent = "The full plot didn't load. Close this and open it again to retry.";
+        if (round.film === film) box.textContent = "The full plot didn't load. Close this and open it again to retry.";
     }
 });
 

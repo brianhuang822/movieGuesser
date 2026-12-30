@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": false,
-  "id": 2702
+  "id": 2702,
+  "poster": {
+    "file": "Babel_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Babel_poster.png",
+    "width": 220,
+    "height": 330
+  }
 }

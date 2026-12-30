@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 8427
+  "id": 8427,
+  "poster": {
+    "file": "American_fiction_xxlg.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/American_fiction_xxlg.jpg",
+    "width": 255,
+    "height": 378
+  }
 }

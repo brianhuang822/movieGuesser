@@ -14,5 +14,11 @@
   ],
   "languages": 55,
   "won": true,
-  "id": 4073
+  "id": 4073,
+  "poster": {
+    "file": "Anniehallposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Anniehallposter.jpg",
+    "width": 250,
+    "height": 383
+  }
 }

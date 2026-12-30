@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
   "won": false,
   "nominee": false,
-  "id": 9052
+  "id": 9052,
+  "poster": {
+    "file": "Avengers_Doomsday_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
+    "width": 260,
+    "height": 375
+  }
 }

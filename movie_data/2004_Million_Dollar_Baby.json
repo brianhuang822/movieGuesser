@@ -13,5 +13,11 @@
   ],
   "languages": 60,
   "won": true,
-  "id": 7588
+  "id": 7588,
+  "poster": {
+    "file": "Million_Dollar_Baby_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d3/Million_Dollar_Baby_poster.jpg",
+    "width": 220,
+    "height": 325
+  }
 }

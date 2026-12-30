@@ -13,5 +13,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 7908
+  "id": 7908,
+  "poster": {
+    "file": "Blossoms_dust_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f3/Blossoms_dust_movieposter.jpg",
+    "width": 231,
+    "height": 350
+  }
 }

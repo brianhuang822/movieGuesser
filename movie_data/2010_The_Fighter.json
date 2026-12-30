@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": false,
-  "id": 2856
+  "id": 2856,
+  "poster": {
+    "file": "The_Fighter_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/93/The_Fighter_Poster.jpg",
+    "width": 250,
+    "height": 390
+  }
 }

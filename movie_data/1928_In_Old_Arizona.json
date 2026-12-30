@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 1372
+  "id": 1372,
+  "poster": {
+    "file": "In_Old_Arizona_1928_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/In_Old_Arizona_1928_poster.jpg/330px-In_Old_Arizona_1928_poster.jpg",
+    "width": 330,
+    "height": 480
+  }
 }

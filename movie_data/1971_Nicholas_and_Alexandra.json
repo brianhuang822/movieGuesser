@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 4077
+  "id": 4077,
+  "poster": {
+    "file": "Nicholas_and_alexandra.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Nicholas_and_alexandra.jpg",
+    "width": 256,
+    "height": 388
+  }
 }

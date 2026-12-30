@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 8813
+  "id": 8813,
+  "poster": {
+    "file": "The_Magnificent_Ambersons_(1942_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/The_Magnificent_Ambersons_%281942_film_poster%29.jpg/330px-The_Magnificent_Ambersons_%281942_film_poster%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

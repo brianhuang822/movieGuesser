@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": false,
-  "id": 3678
+  "id": 3678,
+  "poster": {
+    "file": "Goodfellas.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Goodfellas.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 73,
   "won": true,
-  "id": 2571
+  "id": 2571,
+  "poster": {
+    "file": "Oppenheimer_(film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

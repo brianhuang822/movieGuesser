@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 2256
+  "id": 2256,
+  "poster": {
+    "file": "Yankee_Doodle_Dandy_(1942_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yankee_Doodle_Dandy_%281942_poster%29.jpg/330px-Yankee_Doodle_Dandy_%281942_poster%29.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

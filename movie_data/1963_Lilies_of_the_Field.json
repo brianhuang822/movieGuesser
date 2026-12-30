@@ -13,5 +13,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 8245
+  "id": 8245,
+  "poster": {
+    "file": "Lilies_of_the_Field_(1963_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lilies_of_the_Field_%281963_film_poster%29.jpg/330px-Lilies_of_the_Field_%281963_film_poster%29.jpg",
+    "width": 330,
+    "height": 506
+  }
 }

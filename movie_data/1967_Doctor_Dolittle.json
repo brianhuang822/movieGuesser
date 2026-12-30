@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 8901
+  "id": 8901,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Doctor_Dolittle.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a7/Original_movie_poster_for_the_film_Doctor_Dolittle.jpg",
+    "width": 220,
+    "height": 336
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 4843
+  "id": 4843,
+  "poster": {
+    "file": "Drive_My_Car_movie_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3d/Drive_My_Car_movie_poster.jpeg",
+    "width": 265,
+    "height": 376
+  }
 }

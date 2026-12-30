@@ -13,5 +13,11 @@
   ],
   "languages": 16,
   "won": false,
-  "id": 4356
+  "id": 4356,
+  "poster": {
+    "file": "Five_Star_Final_1931_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/64/Five_Star_Final_1931_poster.jpg",
+    "width": 268,
+    "height": 371
+  }
 }

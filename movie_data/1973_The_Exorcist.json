@@ -14,5 +14,11 @@
   ],
   "languages": 55,
   "won": false,
-  "id": 9419
+  "id": 9419,
+  "poster": {
+    "file": "Exorcist_ver2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7b/Exorcist_ver2.jpg",
+    "width": 252,
+    "height": 378
+  }
 }

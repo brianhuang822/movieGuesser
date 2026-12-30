@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 1072
+  "id": 1072,
+  "poster": {
+    "file": "The_Robe_(1953_movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d3/The_Robe_%281953_movie_poster%29.jpg",
+    "width": 255,
+    "height": 390
+  }
 }

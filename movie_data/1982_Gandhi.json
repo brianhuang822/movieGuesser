@@ -14,5 +14,11 @@
   ],
   "languages": 61,
   "won": true,
-  "id": 2671
+  "id": 2671,
+  "poster": {
+    "file": "Gandhi-poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/10/Gandhi-poster.png",
+    "width": 220,
+    "height": 344
+  }
 }

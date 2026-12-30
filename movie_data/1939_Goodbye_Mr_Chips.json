@@ -12,5 +12,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 6620
+  "id": 6620,
+  "poster": {
+    "file": "Goodbye,_Mr._Chips_(1939_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Goodbye%2C_Mr._Chips_%281939_film%29_poster.jpg",
+    "width": 251,
+    "height": 397
+  }
 }

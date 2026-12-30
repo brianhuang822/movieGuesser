@@ -13,5 +13,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 9060
+  "id": 9060,
+  "poster": {
+    "file": "The_More_the_Merrier_-_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c3/The_More_the_Merrier_-_poster.jpg",
+    "width": 220,
+    "height": 342
+  }
 }

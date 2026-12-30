@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Toy_Story_4",
   "won": false,
   "nominee": false,
-  "id": 4667
+  "id": 4667,
+  "poster": {
+    "file": "Toy_Story_4_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Toy_Story_4_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

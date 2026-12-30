@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 4816
+  "id": 4816,
+  "poster": {
+    "file": "Elvis_2022_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/79/Elvis_2022_poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 71,
   "won": false,
-  "id": 1696
+  "id": 1696,
+  "poster": {
+    "file": "Vitaebella.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Vitaebella.jpg",
+    "width": 262,
+    "height": 379
+  }
 }

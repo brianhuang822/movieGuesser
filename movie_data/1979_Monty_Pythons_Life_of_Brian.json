@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Monty_Python's_Life_of_Brian",
   "won": false,
   "nominee": false,
-  "id": 3498
+  "id": 3498,
+  "poster": {
+    "file": "Lifeofbrianfilmposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Lifeofbrianfilmposter.jpg",
+    "width": 261,
+    "height": 383
+  }
 }

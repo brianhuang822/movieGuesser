@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Intolerance_(film)",
   "won": false,
   "nominee": false,
-  "id": 1962
+  "id": 1962,
+  "poster": {
+    "file": "Intolerance_(film).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Intolerance_%28film%29.jpg/330px-Intolerance_%28film%29.jpg",
+    "width": 330,
+    "height": 490
+  }
 }

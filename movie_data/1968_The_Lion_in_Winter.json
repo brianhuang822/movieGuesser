@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 7932
+  "id": 7932,
+  "poster": {
+    "file": "Lion_In_Winter1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Lion_In_Winter1.jpg/330px-Lion_In_Winter1.jpg",
+    "width": 330,
+    "height": 244
+  }
 }

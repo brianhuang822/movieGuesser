@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 9681
+  "id": 9681,
+  "poster": {
+    "file": "A_Complete_Unknown_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/A_Complete_Unknown_poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

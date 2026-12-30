@@ -11,5 +11,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 8186
+  "id": 8186,
+  "poster": {
+    "file": "Raging_Bull_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5f/Raging_Bull_poster.jpg",
+    "width": 220,
+    "height": 329
+  }
 }

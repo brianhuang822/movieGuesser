@@ -13,5 +13,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 2272
+  "id": 2272,
+  "poster": {
+    "file": "Dallas_Buyers_Club_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/Dallas_Buyers_Club_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

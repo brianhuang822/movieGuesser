@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 3169
+  "id": 3169,
+  "poster": {
+    "file": "A_Serious_Man_(2009).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/75/A_Serious_Man_%282009%29.png",
+    "width": 220,
+    "height": 339
+  }
 }

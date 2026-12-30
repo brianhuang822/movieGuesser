@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Third_Man",
   "won": false,
   "nominee": false,
-  "id": 1538
+  "id": 1538,
+  "poster": {
+    "file": "The_Third_Man_(1949_American_theatrical_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_Third_Man_%281949_American_theatrical_poster%29.jpg/330px-The_Third_Man_%281949_American_theatrical_poster%29.jpg",
+    "width": 330,
+    "height": 501
+  }
 }

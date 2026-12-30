@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Do_the_Right_Thing",
   "won": false,
   "nominee": false,
-  "id": 1825
+  "id": 1825,
+  "poster": {
+    "file": "Do_the_Right_Thing_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/03/Do_the_Right_Thing_poster.png",
+    "width": 260,
+    "height": 384
+  }
 }

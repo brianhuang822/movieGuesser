@@ -14,5 +14,11 @@
   ],
   "languages": 100,
   "won": true,
-  "id": 2684
+  "id": 2684,
+  "poster": {
+    "file": "Forrest_Gump_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg",
+    "width": 248,
+    "height": 359
+  }
 }

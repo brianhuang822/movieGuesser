@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 6188
+  "id": 6188,
+  "poster": {
+    "file": "TheElephantManposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/27/TheElephantManposter.jpg",
+    "width": 220,
+    "height": 333
+  }
 }

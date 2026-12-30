@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 7408
+  "id": 7408,
+  "poster": {
+    "file": "Cider_house_rules.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/54/Cider_house_rules.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

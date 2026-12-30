@@ -15,5 +15,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 7155
+  "id": 7155,
+  "poster": {
+    "file": "In_Which_We_Serve_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/In_Which_We_Serve_poster.jpg",
+    "width": 259,
+    "height": 400
+  }
 }

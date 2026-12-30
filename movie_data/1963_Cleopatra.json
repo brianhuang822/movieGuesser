@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 5777
+  "id": 5777,
+  "poster": {
+    "file": "Cleopatra_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cleopatra_poster.jpg/330px-Cleopatra_poster.jpg",
+    "width": 330,
+    "height": 503
+  }
 }

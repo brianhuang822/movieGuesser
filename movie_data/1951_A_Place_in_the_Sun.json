@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 9418
+  "id": 9418,
+  "poster": {
+    "file": "A_Place_in_the_Sun_(1951_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/A_Place_in_the_Sun_%281951_poster%29.jpg/330px-A_Place_in_the_Sun_%281951_poster%29.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

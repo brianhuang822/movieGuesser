@@ -13,5 +13,11 @@
   ],
   "languages": 17,
   "won": false,
-  "id": 7103
+  "id": 7103,
+  "poster": {
+    "file": "Trader_Horn_(1931_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Trader_Horn_%281931_film%29_poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

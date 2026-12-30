@@ -13,5 +13,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 3519
+  "id": 3519,
+  "poster": {
+    "file": "The_Little_Foxes_(1941_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/The_Little_Foxes_%281941_poster%29.jpg/330px-The_Little_Foxes_%281941_poster%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 9516
+  "id": 9516,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Our_Town_(1940_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Original_movie_poster_for_the_film_Our_Town_%281940_film%29.jpg",
+    "width": 200,
+    "height": 308
+  }
 }

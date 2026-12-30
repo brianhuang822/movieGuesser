@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/A_Matter_of_Life_and_Death_(1946_film)",
   "won": false,
   "nominee": false,
-  "id": 2265
+  "id": 2265,
+  "poster": {
+    "file": "A_Matter_of_Life_and_Death_Cinema_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3f/A_Matter_of_Life_and_Death_Cinema_Poster.jpg/330px-A_Matter_of_Life_and_Death_Cinema_Poster.jpg",
+    "width": 330,
+    "height": 251
+  }
 }

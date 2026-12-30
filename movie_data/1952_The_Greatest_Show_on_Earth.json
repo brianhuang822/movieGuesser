@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": true,
-  "id": 8407
+  "id": 8407,
+  "poster": {
+    "file": "Thegreatestshowonearthposter.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Thegreatestshowonearthposter.jpg/330px-Thegreatestshowonearthposter.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 9271
+  "id": 9271,
+  "poster": {
+    "file": "Atlantic_City_(1980_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a4/Atlantic_City_%281980_film%29.jpg",
+    "width": 220,
+    "height": 333
+  }
 }

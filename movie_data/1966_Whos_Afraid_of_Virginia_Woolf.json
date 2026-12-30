@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 3458
+  "id": 3458,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Who's_Afraid_of_Virginia_Woolf?.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Original_movie_poster_for_the_film_Who%27s_Afraid_of_Virginia_Woolf%3F.jpg",
+    "width": 250,
+    "height": 384
+  }
 }

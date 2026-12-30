@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Performance_(film)",
   "won": false,
   "nominee": false,
-  "id": 5785
+  "id": 5785,
+  "poster": {
+    "file": "Performance_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Performance_poster.jpg",
+    "width": 300,
+    "height": 226
+  }
 }

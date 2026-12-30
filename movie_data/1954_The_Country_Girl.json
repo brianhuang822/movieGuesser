@@ -13,5 +13,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 9875
+  "id": 9875,
+  "poster": {
+    "file": "The_country_girl.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e8/The_country_girl.jpg",
+    "width": 251,
+    "height": 398
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 14,
   "won": false,
-  "id": 6161
+  "id": 6161,
+  "poster": {
+    "file": "Thewhiteparade1934.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Thewhiteparade1934.jpg",
+    "width": 248,
+    "height": 353
+  }
 }

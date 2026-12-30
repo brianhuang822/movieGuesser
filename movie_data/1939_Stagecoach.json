@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 6023
+  "id": 6023,
+  "poster": {
+    "file": "Stagecoach_(1939_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Stagecoach_%281939_poster%29.jpg/330px-Stagecoach_%281939_poster%29.jpg",
+    "width": 330,
+    "height": 492
+  }
 }

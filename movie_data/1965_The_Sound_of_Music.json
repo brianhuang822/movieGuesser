@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": true,
-  "id": 2919
+  "id": 2919,
+  "poster": {
+    "file": "Sound_of_music.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sound_of_music.jpg/330px-Sound_of_music.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 7024
+  "id": 7024,
+  "poster": {
+    "file": "Poster_for_Mutiny_on_the_Bounty.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Poster_for_Mutiny_on_the_Bounty.jpg/330px-Poster_for_Mutiny_on_the_Bounty.jpg",
+    "width": 330,
+    "height": 501
+  }
 }

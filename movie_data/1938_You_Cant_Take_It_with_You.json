@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": true,
-  "id": 7783
+  "id": 7783,
+  "poster": {
+    "file": "You_Can't_Take_it_With_You_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/You_Can%27t_Take_it_With_You_film_poster.jpg/330px-You_Can%27t_Take_it_With_You_film_poster.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 2019
+  "id": 2019,
+  "poster": {
+    "file": "The_Patriot_(1928)_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/The_Patriot_%281928%29_Poster.jpg/330px-The_Patriot_%281928%29_Poster.jpg",
+    "width": 330,
+    "height": 493
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 8291
+  "id": 8291,
+  "poster": {
+    "file": "Michael_clayton.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/Michael_clayton.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

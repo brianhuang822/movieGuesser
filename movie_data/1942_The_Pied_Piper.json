@@ -13,5 +13,11 @@
   ],
   "languages": 14,
   "won": false,
-  "id": 8705
+  "id": 8705,
+  "poster": {
+    "file": "Pied_piper_2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/81/Pied_piper_2.jpg",
+    "width": 235,
+    "height": 355
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 8522
+  "id": 8522,
+  "poster": {
+    "file": "The_Champ_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/The_Champ_poster.jpg",
+    "width": 198,
+    "height": 300
+  }
 }

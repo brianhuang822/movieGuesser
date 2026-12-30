@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Furious_7",
   "won": false,
   "nominee": false,
-  "id": 4659
+  "id": 4659,
+  "poster": {
+    "file": "Furious_7_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/Furious_7_poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

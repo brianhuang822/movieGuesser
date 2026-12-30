@@ -14,5 +14,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 4466
+  "id": 4466,
+  "poster": {
+    "file": "Get_Out_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Get_Out_poster.png",
+    "width": 258,
+    "height": 387
+  }
 }

@@ -13,5 +13,11 @@
   "languages": 40,
   "wiki": "https://en.wikipedia.org/wiki/Il_Postino:_The_Postman",
   "won": false,
-  "id": 6720
+  "id": 6720,
+  "poster": {
+    "file": "Il_Postino_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/28/Il_Postino_poster.jpg",
+    "width": 245,
+    "height": 406
+  }
 }

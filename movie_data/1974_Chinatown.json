@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 3159
+  "id": 3159,
+  "poster": {
+    "file": "Chinatownposter1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/38/Chinatownposter1.jpg",
+    "width": 255,
+    "height": 389
+  }
 }

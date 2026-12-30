@@ -13,5 +13,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 4727
+  "id": 4727,
+  "poster": {
+    "file": "127_Hours_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b3/127_Hours_Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

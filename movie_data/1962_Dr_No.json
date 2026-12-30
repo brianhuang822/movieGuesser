@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Dr._No_(film)",
   "won": false,
   "nominee": false,
-  "id": 6388
+  "id": 6388,
+  "poster": {
+    "file": "Dr._No_-_UK_cinema_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/Dr._No_-_UK_cinema_poster.jpg/330px-Dr._No_-_UK_cinema_poster.jpg",
+    "width": 330,
+    "height": 248
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Mona_Lisa_(film)",
   "won": false,
   "nominee": false,
-  "id": 4600
+  "id": 4600,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Mona_Lisa.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Original_movie_poster_for_the_film_Mona_Lisa.jpg",
+    "width": 200,
+    "height": 302
+  }
 }

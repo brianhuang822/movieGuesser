@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 5938
+  "id": 5938,
+  "poster": {
+    "file": "Great_expectations.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Great_expectations.jpg",
+    "width": 250,
+    "height": 399
+  }
 }

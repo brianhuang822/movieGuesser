@@ -14,5 +14,11 @@
   ],
   "languages": 56,
   "won": false,
-  "id": 5423
+  "id": 5423,
+  "poster": {
+    "file": "DrZhivago_Asheet.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/64/DrZhivago_Asheet.jpg",
+    "width": 220,
+    "height": 327
+  }
 }

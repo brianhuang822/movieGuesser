@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Genevieve_(film)",
   "won": false,
   "nominee": false,
-  "id": 8949
+  "id": 8949,
+  "poster": {
+    "file": "Genevieve_original_1953_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Genevieve_original_1953_film_poster.jpg/330px-Genevieve_original_1953_film_poster.jpg",
+    "width": 330,
+    "height": 249
+  }
 }

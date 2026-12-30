@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
   "won": false,
   "nominee": false,
-  "id": 6435
+  "id": 6435,
+  "poster": {
+    "file": "The_Avengers_(2012_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

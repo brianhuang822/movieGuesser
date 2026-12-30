@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 9843
+  "id": 9843,
+  "poster": {
+    "file": "Gaslight_(1944_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gaslight_%281944_poster%29.jpg/330px-Gaslight_%281944_poster%29.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

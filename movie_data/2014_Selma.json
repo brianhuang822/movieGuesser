@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 6107
+  "id": 6107,
+  "poster": {
+    "file": "Selma_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Selma_poster.jpg",
+    "width": 260,
+    "height": 385
+  }
 }

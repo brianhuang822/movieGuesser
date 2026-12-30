@@ -15,5 +15,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 9685
+  "id": 9685,
+  "poster": {
+    "file": "Viva_Villa_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Viva_Villa_poster.jpg/330px-Viva_Villa_poster.jpg",
+    "width": 330,
+    "height": 494
+  }
 }

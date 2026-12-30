@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 9810
+  "id": 9810,
+  "poster": {
+    "file": "LicoricePizzaPoster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/LicoricePizzaPoster.jpeg",
+    "width": 250,
+    "height": 313
+  }
 }

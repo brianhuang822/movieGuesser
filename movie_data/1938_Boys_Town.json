@@ -12,5 +12,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 9051
+  "id": 9051,
+  "poster": {
+    "file": "Boys_town.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/44/Boys_town.jpg",
+    "width": 268,
+    "height": 371
+  }
 }

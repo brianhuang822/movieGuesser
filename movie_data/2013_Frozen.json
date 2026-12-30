@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
   "won": false,
   "nominee": false,
-  "id": 8631
+  "id": 8631,
+  "poster": {
+    "file": "Frozen_(2013_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Frozen_%282013_film%29_poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

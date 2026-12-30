@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 5602
+  "id": 5602,
+  "poster": {
+    "file": "The_Song_of_Bernadette_(1946_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Song_of_Bernadette_%281946_poster%29.jpg/330px-The_Song_of_Bernadette_%281946_poster%29.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

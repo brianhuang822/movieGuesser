@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 9778
+  "id": 9778,
+  "poster": {
+    "file": "Children_of_a_Lesser_God_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/96/Children_of_a_Lesser_God_film_poster.jpg",
+    "width": 255,
+    "height": 390
+  }
 }

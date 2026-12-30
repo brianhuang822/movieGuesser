@@ -14,5 +14,11 @@
   ],
   "languages": 64,
   "won": false,
-  "id": 4166
+  "id": 4166,
+  "poster": {
+    "file": "The_Martian_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg",
+    "width": 250,
+    "height": 375
+  }
 }

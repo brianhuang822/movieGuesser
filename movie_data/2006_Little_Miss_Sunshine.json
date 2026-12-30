@@ -15,5 +15,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 9948
+  "id": 9948,
+  "poster": {
+    "file": "Little_miss_sunshine_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/16/Little_miss_sunshine_poster.jpg",
+    "width": 220,
+    "height": 318
+  }
 }

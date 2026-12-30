@@ -14,5 +14,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 2440
+  "id": 2440,
+  "poster": {
+    "file": "The_Divorcee_-_Rotogravure_One_Sheet_27_X_41.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/The_Divorcee_-_Rotogravure_One_Sheet_27_X_41.jpg/330px-The_Divorcee_-_Rotogravure_One_Sheet_27_X_41.jpg",
+    "width": 330,
+    "height": 507
+  }
 }

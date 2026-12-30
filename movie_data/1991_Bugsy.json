@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 3657
+  "id": 3657,
+  "poster": {
+    "file": "Bugsy_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Bugsy_poster.jpg",
+    "width": 248,
+    "height": 352
+  }
 }

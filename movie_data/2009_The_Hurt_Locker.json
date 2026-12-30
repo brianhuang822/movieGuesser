@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": true,
-  "id": 4639
+  "id": 4639,
+  "poster": {
+    "file": "HLposterUSA2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/HLposterUSA2.jpg",
+    "width": 250,
+    "height": 389
+  }
 }

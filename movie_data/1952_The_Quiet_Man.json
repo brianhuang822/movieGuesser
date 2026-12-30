@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 1623
+  "id": 1623,
+  "poster": {
+    "file": "Poster_-_Quiet_Man,_The_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Poster_-_Quiet_Man%2C_The_01.jpg/330px-Poster_-_Quiet_Man%2C_The_01.jpg",
+    "width": 330,
+    "height": 515
+  }
 }

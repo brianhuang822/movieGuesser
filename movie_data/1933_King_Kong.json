@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
   "won": false,
   "nominee": false,
-  "id": 6865
+  "id": 6865,
+  "poster": {
+    "file": "Kingkongposter.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Kingkongposter.jpg/330px-Kingkongposter.jpg",
+    "width": 330,
+    "height": 678
+  }
 }

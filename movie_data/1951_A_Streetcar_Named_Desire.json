@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": false,
-  "id": 7267
+  "id": 7267,
+  "poster": {
+    "file": "A_Streetcar_Named_Desire_(1951).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/A_Streetcar_Named_Desire_%281951%29.jpg/330px-A_Streetcar_Named_Desire_%281951%29.jpg",
+    "width": 330,
+    "height": 501
+  }
 }

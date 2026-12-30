@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Sullivan's_Travels",
   "won": false,
   "nominee": false,
-  "id": 9220
+  "id": 9220,
+  "poster": {
+    "file": "Sullivan's_Travels_(1941_film)_–_Style_B_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sullivan%27s_Travels_%281941_film%29_%E2%80%93_Style_B_poster.jpg/330px-Sullivan%27s_Travels_%281941_film%29_%E2%80%93_Style_B_poster.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_General_(1926_film)",
   "won": false,
   "nominee": false,
-  "id": 2442
+  "id": 2442,
+  "poster": {
+    "file": "The_General_(1926)_-_Movie_Poster_2.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/330px-The_General_%281926%29_-_Movie_Poster_2.png",
+    "width": 330,
+    "height": 483
+  }
 }

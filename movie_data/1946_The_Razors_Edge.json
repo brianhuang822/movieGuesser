@@ -14,5 +14,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 2988
+  "id": 2988,
+  "poster": {
+    "file": "The_Razor's_Edge_(1946_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/The_Razor%27s_Edge_%281946_poster%29.jpg/330px-The_Razor%27s_Edge_%281946_poster%29.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

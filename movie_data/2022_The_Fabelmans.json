@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 8042
+  "id": 8042,
+  "poster": {
+    "file": "Fabelmansposter.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Fabelmansposter.jpeg",
+    "width": 251,
+    "height": 397
+  }
 }

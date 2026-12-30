@@ -13,5 +13,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 5123
+  "id": 5123,
+  "poster": {
+    "file": "The_Favourite.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cc/The_Favourite.png/330px-The_Favourite.png",
+    "width": 330,
+    "height": 248
+  }
 }

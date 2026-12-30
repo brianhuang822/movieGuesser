@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 3100
+  "id": 3100,
+  "poster": {
+    "file": "CostaGavrasZ.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/80/CostaGavrasZ.jpg",
+    "width": 217,
+    "height": 300
+  }
 }

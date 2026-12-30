@@ -14,5 +14,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 8486
+  "id": 8486,
+  "poster": {
+    "file": "Bound_for_glory_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Bound_for_glory_Poster.jpg",
+    "width": 259,
+    "height": 385
+  }
 }

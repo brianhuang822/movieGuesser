@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/My_Name_Is_Joe",
   "won": false,
   "nominee": false,
-  "id": 8699
+  "id": 8699,
+  "poster": {
+    "file": "My_name_is_Joe.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/af/My_name_is_Joe.png",
+    "width": 266,
+    "height": 373
+  }
 }

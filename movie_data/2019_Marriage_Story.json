@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 8694
+  "id": 8694,
+  "poster": {
+    "file": "MarriageStoryPoster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/55/MarriageStoryPoster.png",
+    "width": 220,
+    "height": 326
+  }
 }

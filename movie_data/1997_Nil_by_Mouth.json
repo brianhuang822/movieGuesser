@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Nil_by_Mouth_(film)",
   "won": false,
   "nominee": false,
-  "id": 4049
+  "id": 4049,
+  "poster": {
+    "file": "Nil_by_mouth_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Nil_by_mouth_poster.jpg/330px-Nil_by_mouth_poster.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

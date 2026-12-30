@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 6584
+  "id": 6584,
+  "poster": {
+    "file": "Tender_mercies.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/10/Tender_mercies.jpg",
+    "width": 216,
+    "height": 346
+  }
 }

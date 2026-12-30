@@ -14,5 +14,11 @@
   ],
   "languages": 79,
   "won": false,
-  "id": 6769
+  "id": 6769,
+  "poster": {
+    "file": "Up_(2009_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Up_%282009_film%29.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

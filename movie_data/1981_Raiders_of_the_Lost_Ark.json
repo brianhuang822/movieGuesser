@@ -14,5 +14,11 @@
   ],
   "languages": 67,
   "won": false,
-  "id": 2201
+  "id": 2201,
+  "poster": {
+    "file": "Raiders_of_the_Lost_Ark.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Raiders_of_the_Lost_Ark.jpg",
+    "width": 257,
+    "height": 388
+  }
 }

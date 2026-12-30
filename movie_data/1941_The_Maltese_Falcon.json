@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 7177
+  "id": 7177,
+  "poster": {
+    "file": "The_Maltese_Falcon_(1941_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/The_Maltese_Falcon_%281941_film_poster%29.jpg/330px-The_Maltese_Falcon_%281941_film_poster%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

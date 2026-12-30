@@ -14,5 +14,11 @@
   ],
   "languages": 52,
   "won": true,
-  "id": 7477
+  "id": 7477,
+  "poster": {
+    "file": "How_Green_Was_My_Valley_(1941_poster_-_Style_A).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/How_Green_Was_My_Valley_%281941_poster_-_Style_A%29.jpg/330px-How_Green_Was_My_Valley_%281941_poster_-_Style_A%29.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

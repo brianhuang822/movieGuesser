@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Vertigo_(film)",
   "won": false,
   "nominee": false,
-  "id": 1761
+  "id": 1761,
+  "poster": {
+    "file": "Vertigomovie_restoration.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vertigomovie_restoration.jpg/330px-Vertigomovie_restoration.jpg",
+    "width": 330,
+    "height": 511
+  }
 }

@@ -698,7 +698,23 @@ main {
 /* ---------- answer ---------- */
 
 .answer {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
     outline: none;
+}
+
+.poster {
+    flex: 0 0 min(33%, 11rem);
+}
+
+.poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    background: var(--line);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.35);
 }
 
 .banner {
@@ -1303,6 +1319,10 @@ footer {
 
     [data-view="group"] .round:has(#answer:not([hidden])) #plot {
         font-size: 1.3rem;
+    }
+
+    [data-view="group"] .poster {
+        flex-basis: 45%;
     }
 
     [data-view="group"] .ready {

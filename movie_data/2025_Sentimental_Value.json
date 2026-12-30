@@ -14,5 +14,11 @@
   "languages": 38,
   "wiki": "https://en.wikipedia.org/wiki/Sentimental_Value",
   "won": false,
-  "id": 1636
+  "id": 1636,
+  "poster": {
+    "file": "Sentimental_Value_2025.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/Sentimental_Value_2025.jpeg",
+    "width": 264,
+    "height": 377
+  }
 }

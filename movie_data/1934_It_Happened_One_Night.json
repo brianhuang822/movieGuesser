@@ -12,5 +12,11 @@
   ],
   "languages": 53,
   "won": true,
-  "id": 5733
+  "id": 5733,
+  "poster": {
+    "file": "It-happened-one-night-poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/It-happened-one-night-poster.jpg/330px-It-happened-one-night-poster.jpg",
+    "width": 330,
+    "height": 503
+  }
 }

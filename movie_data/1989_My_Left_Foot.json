@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 3355
+  "id": 3355,
+  "poster": {
+    "file": "My_Left_Foot.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0a/My_Left_Foot.jpg",
+    "width": 253,
+    "height": 395
+  }
 }

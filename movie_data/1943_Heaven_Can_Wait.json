@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 4136
+  "id": 4136,
+  "poster": {
+    "file": "Heaven_Can_Wait_(1943)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Heaven_Can_Wait_%281943%29_poster.jpg/330px-Heaven_Can_Wait_%281943%29_poster.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Bringing_Up_Baby",
   "won": false,
   "nominee": false,
-  "id": 9827
+  "id": 9827,
+  "poster": {
+    "file": "Bringing_Up_Baby_(1938_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bringing_Up_Baby_%281938_poster%29.jpg/330px-Bringing_Up_Baby_%281938_poster%29.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

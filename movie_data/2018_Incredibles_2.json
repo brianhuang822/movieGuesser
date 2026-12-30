@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Incredibles_2",
   "won": false,
   "nominee": false,
-  "id": 1459
+  "id": 1459,
+  "poster": {
+    "file": "Incredibles_2_(2018_animated_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/Incredibles_2_%282018_animated_film%29.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

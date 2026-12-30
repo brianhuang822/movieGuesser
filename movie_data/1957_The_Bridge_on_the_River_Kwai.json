@@ -14,5 +14,11 @@
   ],
   "languages": 65,
   "won": true,
-  "id": 4616
+  "id": 4616,
+  "poster": {
+    "file": "The_Bridge_on_the_River_Kwai_(1958_US_poster_-_Style_A).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Bridge_on_the_River_Kwai_%281958_US_poster_-_Style_A%29.jpg/330px-The_Bridge_on_the_River_Kwai_%281958_US_poster_-_Style_A%29.jpg",
+    "width": 330,
+    "height": 511
+  }
 }

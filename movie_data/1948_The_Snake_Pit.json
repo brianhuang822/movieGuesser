@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 3802
+  "id": 3802,
+  "poster": {
+    "file": "Snakepit1948_62862n.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Snakepit1948_62862n.jpg",
+    "width": 257,
+    "height": 388
+  }
 }

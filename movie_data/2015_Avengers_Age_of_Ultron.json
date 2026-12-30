@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron",
   "won": false,
   "nominee": false,
-  "id": 4058
+  "id": 4058,
+  "poster": {
+    "file": "Avengers_Age_of_Ultron_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_Age_of_Ultron_poster.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

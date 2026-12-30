@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Easy_Rider",
   "won": false,
   "nominee": false,
-  "id": 4625
+  "id": 4625,
+  "poster": {
+    "file": "EasyRider.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/32/EasyRider.jpg",
+    "width": 253,
+    "height": 392
+  }
 }

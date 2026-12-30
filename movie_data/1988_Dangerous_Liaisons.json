@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 7822
+  "id": 7822,
+  "poster": {
+    "file": "DangerousLiaisonsPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/DangerousLiaisonsPoster.jpg",
+    "width": 250,
+    "height": 373
+  }
 }

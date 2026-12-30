@@ -14,5 +14,11 @@
   ],
   "languages": 65,
   "won": true,
-  "id": 7238
+  "id": 7238,
+  "poster": {
+    "file": "Shakespeare_in_Love_1998_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e8/Shakespeare_in_Love_1998_Poster.jpg",
+    "width": 250,
+    "height": 358
+  }
 }

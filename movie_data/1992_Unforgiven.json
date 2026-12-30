@@ -14,5 +14,11 @@
   ],
   "languages": 59,
   "won": true,
-  "id": 9845
+  "id": 9845,
+  "poster": {
+    "file": "Unforgiven_2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Unforgiven_2.jpg",
+    "width": 259,
+    "height": 389
+  }
 }

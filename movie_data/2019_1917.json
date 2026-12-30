@@ -14,5 +14,11 @@
   "languages": 55,
   "wiki": "https://en.wikipedia.org/wiki/1917_(2019_film)",
   "won": false,
-  "id": 6120
+  "id": 6120,
+  "poster": {
+    "file": "1917_(2019)_Film_Poster.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fe/1917_%282019%29_Film_Poster.jpeg/330px-1917_%282019%29_Film_Poster.jpeg",
+    "width": 330,
+    "height": 248
+  }
 }

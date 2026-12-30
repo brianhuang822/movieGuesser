@@ -14,5 +14,11 @@
   ],
   "languages": 22,
   "won": false,
-  "id": 6368
+  "id": 6368,
+  "poster": {
+    "file": "Alice-Adams-Poster-1935.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/24/Alice-Adams-Poster-1935.jpg",
+    "width": 225,
+    "height": 442
+  }
 }

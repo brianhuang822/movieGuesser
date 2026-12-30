@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 7929
+  "id": 7929,
+  "poster": {
+    "file": "Norma_rae_ver2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/78/Norma_rae_ver2.jpg",
+    "width": 252,
+    "height": 396
+  }
 }

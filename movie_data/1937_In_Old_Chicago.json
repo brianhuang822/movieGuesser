@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 1350
+  "id": 1350,
+  "poster": {
+    "file": "Poster_-_In_Old_Chicago_05.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Poster_-_In_Old_Chicago_05.jpg/330px-Poster_-_In_Old_Chicago_05.jpg",
+    "width": 330,
+    "height": 493
+  }
 }

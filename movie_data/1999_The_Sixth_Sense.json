@@ -14,5 +14,11 @@
   ],
   "languages": 59,
   "won": false,
-  "id": 4158
+  "id": 4158,
+  "poster": {
+    "file": "The_Sixth_Sense_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a4/The_Sixth_Sense_poster.png",
+    "width": 220,
+    "height": 330
+  }
 }

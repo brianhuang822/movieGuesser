@@ -13,5 +13,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 7909
+  "id": 7909,
+  "poster": {
+    "file": "FatheroftheBride1950.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/FatheroftheBride1950.jpg",
+    "width": 260,
+    "height": 383
+  }
 }

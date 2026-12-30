@@ -13,5 +13,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 3428
+  "id": 3428,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_The_Yearling.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/54/Original_movie_poster_for_the_film_The_Yearling.jpg",
+    "width": 280,
+    "height": 355
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": false,
-  "id": 8148
+  "id": 8148,
+  "poster": {
+    "file": "Life_of_Pi_2012_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/57/Life_of_Pi_2012_Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

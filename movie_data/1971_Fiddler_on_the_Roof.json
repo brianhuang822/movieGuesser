@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 6374
+  "id": 6374,
+  "poster": {
+    "file": "Fiddler_on_the_roof.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Fiddler_on_the_roof.jpg",
+    "width": 254,
+    "height": 393
+  }
 }

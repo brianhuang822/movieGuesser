@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Duck_Soup",
   "won": false,
   "nominee": false,
-  "id": 6184
+  "id": 6184,
+  "poster": {
+    "file": "Duck_Soup_(1933_poster,_Style_B_half_sheet).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Duck_Soup_%281933_poster%2C_Style_B_half_sheet%29.jpeg/330px-Duck_Soup_%281933_poster%2C_Style_B_half_sheet%29.jpeg",
+    "width": 330,
+    "height": 259
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 65,
   "won": true,
-  "id": 6792
+  "id": 6792,
+  "poster": {
+    "file": "Green_Book_(2018_poster).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Green_Book_%282018_poster%29.png",
+    "width": 250,
+    "height": 375
+  }
 }

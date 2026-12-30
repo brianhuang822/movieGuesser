@@ -13,5 +13,11 @@
   ],
   "languages": 68,
   "won": true,
-  "id": 3631
+  "id": 3631,
+  "poster": {
+    "file": "One_Flew_Over_the_Cuckoo's_Nest_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/26/One_Flew_Over_the_Cuckoo%27s_Nest_poster.jpg/330px-One_Flew_Over_the_Cuckoo%27s_Nest_poster.jpg",
+    "width": 330,
+    "height": 248
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 7363
+  "id": 7363,
+  "poster": {
+    "file": "Poster_-_Friendly_Persuasion_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Poster_-_Friendly_Persuasion_01.jpg/330px-Poster_-_Friendly_Persuasion_01.jpg",
+    "width": 330,
+    "height": 523
+  }
 }

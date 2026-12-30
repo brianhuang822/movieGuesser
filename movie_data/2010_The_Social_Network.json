@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": false,
-  "id": 1628
+  "id": 1628,
+  "poster": {
+    "file": "The_Social_Network_film_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Social_Network_film_poster.png",
+    "width": 259,
+    "height": 384
+  }
 }

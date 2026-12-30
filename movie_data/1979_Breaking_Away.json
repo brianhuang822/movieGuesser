@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 1641
+  "id": 1641,
+  "poster": {
+    "file": "Breaking_away_(film_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Breaking_away_%28film_poster%29.jpg",
+    "width": 261,
+    "height": 392
+  }
 }

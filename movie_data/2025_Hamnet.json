@@ -14,5 +14,11 @@
   "languages": 35,
   "wiki": "https://en.wikipedia.org/wiki/Hamnet_(film)",
   "won": false,
-  "id": 4621
+  "id": 4621,
+  "poster": {
+    "file": "Hamnet_film_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/Hamnet_film_poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

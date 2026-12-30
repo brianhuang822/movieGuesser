@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 7382
+  "id": 7382,
+  "poster": {
+    "file": "Love_Story_(1970_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b7/Love_Story_%281970_film%29.jpg",
+    "width": 256,
+    "height": 388
+  }
 }

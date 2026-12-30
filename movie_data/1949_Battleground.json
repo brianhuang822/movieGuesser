@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 7855
+  "id": 7855,
+  "poster": {
+    "file": "BattlegroundPoster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/BattlegroundPoster.jpg/330px-BattlegroundPoster.jpg",
+    "width": 330,
+    "height": 521
+  }
 }

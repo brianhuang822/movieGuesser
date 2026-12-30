@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 3354
+  "id": 3354,
+  "poster": {
+    "file": "Chocolat_sheet.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/Chocolat_sheet.jpg",
+    "width": 250,
+    "height": 371
+  }
 }

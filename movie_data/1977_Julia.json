@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 6131
+  "id": 6131,
+  "poster": {
+    "file": "Julia_(1977_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Julia_%281977_film%29.jpg",
+    "width": 259,
+    "height": 385
+  }
 }

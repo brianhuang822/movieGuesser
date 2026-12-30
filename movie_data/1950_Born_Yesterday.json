@@ -13,5 +13,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 9245
+  "id": 9245,
+  "poster": {
+    "file": "Born_Yesterday_(1950_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Born_Yesterday_%281950_poster%29.jpg/330px-Born_Yesterday_%281950_poster%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

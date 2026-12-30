@@ -12,5 +12,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 3547
+  "id": 3547,
+  "poster": {
+    "file": "LennyOScheck.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/66/LennyOScheck.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

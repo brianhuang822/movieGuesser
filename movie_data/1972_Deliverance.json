@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 4725
+  "id": 4725,
+  "poster": {
+    "file": "Deliverance_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e5/Deliverance_poster.jpg",
+    "width": 257,
+    "height": 387
+  }
 }

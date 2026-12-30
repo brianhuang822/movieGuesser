@@ -1,5 +1,5 @@
-"""Scrapes Best Picture nominees and the films in lists/, with their plots and
-clue details, from Wikipedia into movie_data/. Safe to re-run: films already
+"""Scrapes Best Picture nominees and the films in lists/, with their plots,
+clue details and posters, from Wikipedia into movie_data/. Safe to re-run: films already
 saved are only topped up."""
 import glob
 import hashlib
@@ -13,19 +13,22 @@ import requests
 from bs4 import BeautifulSoup
 
 LIST_URL = "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture"
+API_URL = "https://en.wikipedia.org/w/api.php"
 # Wikimedia asks automated clients to say what they are. If you get blocked,
 # add a contact address or URL here:
 # https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy
 HEADERS = {"User-Agent": "MovieGuesserBot/1.0"}
 WINNER_ROW_COLOUR = "faeb86"
+# Wikimedia only serves certain widths: https://www.mediawiki.org/wiki/Common_thumbnail_sizes
+POSTER_WIDTH = 330
 
 
-def fetch(url):
-    for attempt in range(4):
-        response = requests.get(url, headers=HEADERS, timeout=40)
+def fetch(url, params=None):
+    for attempt in range(8):
+        response = requests.get(url, params=params, headers=HEADERS, timeout=40)
         if response.status_code != 429:
             break
-        time.sleep(int(response.headers.get("Retry-After", 5)) * (attempt + 1))
+        time.sleep(int(response.headers.get("Retry-After", 5)) + 10 * attempt)
     response.raise_for_status()
     return response.text
 
@@ -149,6 +152,49 @@ def load(filepath):
         return json.load(f)
 
 
+def save(filepath, data):
+    with open(filepath, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def find_posters(titles):
+    """The main image of up to 50 articles, which for a film is its poster."""
+    query = json.loads(fetch(API_URL, {
+        "action": "query", "format": "json", "formatversion": 2, "redirects": 1,
+        "prop": "pageimages", "piprop": "name|thumbnail", "pithumbsize": POSTER_WIDTH,
+        "pilimit": 50, "pilicense": "any",  # most posters are under copyright
+        "titles": "|".join(titles),
+    }))["query"]
+    asked_for = {title: title for title in titles}
+    for change in query.get("normalized", []) + query.get("redirects", []):
+        asked_for[change["to"]] = asked_for.get(change["from"], change["from"])
+    return {
+        asked_for[page["title"]]: {
+            "file": page["pageimage"],
+            "url": page["thumbnail"]["source"].split("?")[0],
+            "width": page["thumbnail"]["width"],
+            "height": page["thumbnail"]["height"],
+        }
+        for page in query["pages"] if "thumbnail" in page
+    }
+
+
+def add_posters():
+    """Top up every saved film that has no poster. Returns those still without."""
+    paths = {}
+    for path in sorted(glob.glob("movie_data/*.json")):
+        film = load(path)
+        if "poster" not in film:
+            paths[film["wiki"].split("/wiki/")[1].replace("_", " ")] = path
+    titles = list(paths)
+    for start in range(0, len(titles), 50):
+        for title, poster in find_posters(titles[start:start + 50]).items():
+            path = paths.pop(title)
+            save(path, {**load(path), "poster": poster})
+        time.sleep(1)
+    return list(paths)
+
+
 def listed_films(nominees):
     """Films from the lists in lists/ that were never nominated."""
     seen = {unquote(movie["url"]) for movie in nominees}
@@ -203,17 +249,20 @@ def main():
             data["id"] = new_id(movie["path"], taken)
 
         if data != saved:
-            with open(movie["path"], "w", encoding="utf-8") as f:
-                json.dump(data, f, indent=2, ensure_ascii=False)
+            save(movie["path"], data)
         if not saved:
             added.append(movie)
             print(f"  Added {movie['title']} ({movie['year']})")
+
+    no_poster = add_posters()
 
     print(f"\nDone: {len(added)} new films.")
     if no_plot:
         print(f"\nNo plot on Wikipedia for {len(no_plot)} films, so they can't be puzzles:")
         for movie in no_plot:
             print(f"  - {movie['title']} ({movie['year']}) {movie['url']}")
+    if no_poster:
+        print(f"\nNo poster on Wikipedia for {len(no_poster)} films: {', '.join(no_poster)}")
 
 
 if __name__ == "__main__":

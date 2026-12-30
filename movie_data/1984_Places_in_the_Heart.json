@@ -14,5 +14,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 2360
+  "id": 2360,
+  "poster": {
+    "file": "Places_in_the_Heart_(1984),_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Places_in_the_Heart_%281984%29%2C_poster.jpg",
+    "width": 256,
+    "height": 387
+  }
 }

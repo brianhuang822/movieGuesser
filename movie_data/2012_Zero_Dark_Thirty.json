@@ -13,5 +13,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 7801
+  "id": 7801,
+  "poster": {
+    "file": "ZeroDarkThirty2012Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/77/ZeroDarkThirty2012Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

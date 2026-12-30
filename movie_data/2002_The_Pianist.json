@@ -14,5 +14,11 @@
   ],
   "languages": 69,
   "won": false,
-  "id": 6136
+  "id": 6136,
+  "poster": {
+    "file": "The_Pianist_movie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/The_Pianist_movie.jpg",
+    "width": 254,
+    "height": 350
+  }
 }

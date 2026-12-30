@@ -14,5 +14,11 @@
   ],
   "languages": 61,
   "won": false,
-  "id": 7114
+  "id": 7114,
+  "poster": {
+    "file": "It's_a_Wonderful_Life_(1946_poster).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/It%27s_a_Wonderful_Life_%281946_poster%29.jpeg/330px-It%27s_a_Wonderful_Life_%281946_poster%29.jpeg",
+    "width": 330,
+    "height": 497
+  }
 }

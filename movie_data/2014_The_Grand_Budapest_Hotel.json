@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": false,
-  "id": 2548
+  "id": 2548,
+  "poster": {
+    "file": "The_Grand_Budapest_Hotel.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1c/The_Grand_Budapest_Hotel.png",
+    "width": 220,
+    "height": 344
+  }
 }

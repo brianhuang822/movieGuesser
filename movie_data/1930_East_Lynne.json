@@ -14,5 +14,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 1968
+  "id": 1968,
+  "poster": {
+    "file": "Eastlynne1931.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c1/Eastlynne1931.jpg",
+    "width": 104,
+    "height": 161
+  }
 }

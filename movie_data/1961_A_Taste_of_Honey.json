@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/A_Taste_of_Honey_(film)",
   "won": false,
   "nominee": false,
-  "id": 4197
+  "id": 4197,
+  "poster": {
+    "file": "Tasteofhoney1961.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/85/Tasteofhoney1961.jpg/330px-Tasteofhoney1961.jpg",
+    "width": 330,
+    "height": 260
+  }
 }

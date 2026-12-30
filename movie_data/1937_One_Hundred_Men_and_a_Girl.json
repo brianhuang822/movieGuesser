@@ -12,5 +12,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 3271
+  "id": 3271,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_One_Hundred_Men_and_a_Girl.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/75/Original_movie_poster_for_the_film_One_Hundred_Men_and_a_Girl.jpg",
+    "width": 221,
+    "height": 451
+  }
 }

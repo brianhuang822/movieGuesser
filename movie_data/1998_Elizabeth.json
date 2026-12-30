@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 5808
+  "id": 5808,
+  "poster": {
+    "file": "Elizabeth_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/Elizabeth_Poster.jpg",
+    "width": 300,
+    "height": 224
+  }
 }

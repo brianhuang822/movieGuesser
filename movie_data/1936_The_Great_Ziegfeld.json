@@ -13,5 +13,11 @@
   ],
   "languages": 47,
   "won": true,
-  "id": 4613
+  "id": 4613,
+  "poster": {
+    "file": "Great-Ziegfeld-1936-Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Great-Ziegfeld-1936-Poster.jpg/330px-Great-Ziegfeld-1936-Poster.jpg",
+    "width": 330,
+    "height": 489
+  }
 }

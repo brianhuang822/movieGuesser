@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 8525
+  "id": 8525,
+  "poster": {
+    "file": "Mildred_Pierce_(1945_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mildred_Pierce_%281945_poster%29.jpg/330px-Mildred_Pierce_%281945_poster%29.jpg",
+    "width": 330,
+    "height": 493
+  }
 }

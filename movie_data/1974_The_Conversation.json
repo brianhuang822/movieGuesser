@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 9969
+  "id": 9969,
+  "poster": {
+    "file": "Theconversation.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Theconversation.jpg",
+    "width": 260,
+    "height": 397
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 3434
+  "id": 3434,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Anne_of_the_Thousand_Days.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Original_movie_poster_for_the_film_Anne_of_the_Thousand_Days.jpg",
+    "width": 185,
+    "height": 273
+  }
 }

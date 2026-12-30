@@ -13,5 +13,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 6479
+  "id": 6479,
+  "poster": {
+    "file": "State_Fair_(1933_film_poster)_-_Restoration.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/State_Fair_%281933_film_poster%29_-_Restoration.jpg/330px-State_Fair_%281933_film_poster%29_-_Restoration.jpg",
+    "width": 330,
+    "height": 503
+  }
 }

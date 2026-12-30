@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/City_Lights",
   "won": false,
   "nominee": false,
-  "id": 6013
+  "id": 6013,
+  "poster": {
+    "file": "City_Lights_(1931_theatrical_poster_-_retouched).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/City_Lights_%281931_theatrical_poster_-_retouched%29.jpg/330px-City_Lights_%281931_theatrical_poster_-_retouched%29.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

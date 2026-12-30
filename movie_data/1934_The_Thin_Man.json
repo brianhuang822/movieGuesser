@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 1402
+  "id": 1402,
+  "poster": {
+    "file": "The_Thin_Man_1934_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/The_Thin_Man_1934_Poster.jpg/330px-The_Thin_Man_1934_Poster.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

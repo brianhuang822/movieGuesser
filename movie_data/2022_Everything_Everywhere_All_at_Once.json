@@ -15,5 +15,11 @@
   ],
   "languages": 57,
   "won": true,
-  "id": 8891
+  "id": 8891,
+  "poster": {
+    "file": "Everything_Everywhere_All_at_Once.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Everything_Everywhere_All_at_Once.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

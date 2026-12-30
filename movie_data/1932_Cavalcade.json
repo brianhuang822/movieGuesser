@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": true,
-  "id": 8066
+  "id": 8066,
+  "poster": {
+    "file": "Cavalcade_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Cavalcade_film_poster.jpg",
+    "width": 228,
+    "height": 348
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 52,
   "won": true,
-  "id": 2790
+  "id": 2790,
+  "poster": {
+    "file": "70_patton.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/70_patton.jpg",
+    "width": 250,
+    "height": 399
+  }
 }

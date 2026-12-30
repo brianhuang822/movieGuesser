@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 7704
+  "id": 7704,
+  "poster": {
+    "file": "The_Big_Short_(2015_film_poster).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/16/The_Big_Short_%282015_film_poster%29.png",
+    "width": 260,
+    "height": 385
+  }
 }

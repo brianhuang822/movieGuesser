@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 4448
+  "id": 4448,
+  "poster": {
+    "file": "For_whom_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/33/For_whom_movieposter.jpg",
+    "width": 258,
+    "height": 386
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 7023
+  "id": 7023,
+  "poster": {
+    "file": "The_Good_Earth_(MGM_1937)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Good_Earth_%28MGM_1937%29_poster.jpg/330px-The_Good_Earth_%28MGM_1937%29_poster.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

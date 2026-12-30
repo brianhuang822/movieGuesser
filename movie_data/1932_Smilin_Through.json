@@ -13,5 +13,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 1388
+  "id": 1388,
+  "poster": {
+    "file": "Smilin'_Through_1932_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Smilin%27_Through_1932_film_poster.jpg",
+    "width": 160,
+    "height": 243
+  }
 }

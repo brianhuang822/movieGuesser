@@ -14,5 +14,11 @@
   ],
   "languages": 62,
   "won": false,
-  "id": 5070
+  "id": 5070,
+  "poster": {
+    "file": "Dune_(2021_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

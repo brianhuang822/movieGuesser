@@ -13,5 +13,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 7558
+  "id": 7558,
+  "poster": {
+    "file": "TheFullMonty.UKtheatricalposter.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/TheFullMonty.UKtheatricalposter.jpg/330px-TheFullMonty.UKtheatricalposter.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

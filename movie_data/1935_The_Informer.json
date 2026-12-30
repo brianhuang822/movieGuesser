@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 3305
+  "id": 3305,
+  "poster": {
+    "file": "The_Informer_(1935_window_card).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/The_Informer_%281935_window_card%29.jpg/330px-The_Informer_%281935_window_card%29.jpg",
+    "width": 330,
+    "height": 432
+  }
 }

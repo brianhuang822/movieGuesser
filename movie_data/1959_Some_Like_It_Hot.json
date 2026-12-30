@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Some_Like_It_Hot",
   "won": false,
   "nominee": false,
-  "id": 8391
+  "id": 8391,
+  "poster": {
+    "file": "Some_Like_It_Hot_(1959_poster).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Some_Like_It_Hot_%281959_poster%29.png/330px-Some_Like_It_Hot_%281959_poster%29.png",
+    "width": 330,
+    "height": 518
+  }
 }

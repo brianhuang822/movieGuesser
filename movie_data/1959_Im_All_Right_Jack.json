@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/I'm_All_Right_Jack",
   "won": false,
   "nominee": false,
-  "id": 1555
+  "id": 1555,
+  "poster": {
+    "file": "I'm_All_Right_Jack_UK_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/14/I%27m_All_Right_Jack_UK_poster.jpg",
+    "width": 261,
+    "height": 383
+  }
 }

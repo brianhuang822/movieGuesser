@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 5963
+  "id": 5963,
+  "poster": {
+    "file": "There_Will_Be_Blood_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/da/There_Will_Be_Blood_Poster.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

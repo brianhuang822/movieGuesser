@@ -15,5 +15,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 6574
+  "id": 6574,
+  "poster": {
+    "file": "Heaven_can_wait_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/Heaven_can_wait_poster.jpg",
+    "width": 256,
+    "height": 390
+  }
 }

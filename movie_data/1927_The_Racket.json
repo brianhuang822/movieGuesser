@@ -13,5 +13,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 3883
+  "id": 3883,
+  "poster": {
+    "file": "The_Racket_(1928)_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/The_Racket_%281928%29_film_poster.jpg/330px-The_Racket_%281928%29_film_poster.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

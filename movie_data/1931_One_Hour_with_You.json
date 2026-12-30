@@ -14,5 +14,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 2978
+  "id": 2978,
+  "poster": {
+    "file": "One_Hour_With_You.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/One_Hour_With_You.jpg/330px-One_Hour_With_You.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

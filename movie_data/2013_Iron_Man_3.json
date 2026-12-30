@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Iron_Man_3",
   "won": false,
   "nominee": false,
-  "id": 5102
+  "id": 5102,
+  "poster": {
+    "file": "Iron_Man_3_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/19/Iron_Man_3_poster.jpg",
+    "width": 260,
+    "height": 385
+  }
 }

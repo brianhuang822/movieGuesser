@@ -14,5 +14,11 @@
   ],
   "languages": 56,
   "won": true,
-  "id": 3506
+  "id": 3506,
+  "poster": {
+    "file": "Chariots_of_fire.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b5/Chariots_of_fire.jpg/330px-Chariots_of_fire.jpg",
+    "width": 330,
+    "height": 236
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Day_of_the_Jackal_(film)",
   "won": false,
   "nominee": false,
-  "id": 2756
+  "id": 2756,
+  "poster": {
+    "file": "Day_of_the_Jackal_1973_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Day_of_the_Jackal_1973_Poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

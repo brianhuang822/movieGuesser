@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Lady_Vanishes",
   "won": false,
   "nominee": false,
-  "id": 8151
+  "id": 8151,
+  "poster": {
+    "file": "The_Lady_Vanishes_1938_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/The_Lady_Vanishes_1938_Poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

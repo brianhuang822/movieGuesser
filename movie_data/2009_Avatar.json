@@ -14,5 +14,11 @@
   ],
   "languages": 110,
   "won": false,
-  "id": 2295
+  "id": 2295,
+  "poster": {
+    "file": "Avatar_(2009_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

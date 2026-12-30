@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 1403
+  "id": 1403,
+  "poster": {
+    "file": "Mr._Smith_Goes_to_Washington_(1939_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Mr._Smith_Goes_to_Washington_%281939_poster%29.jpg/330px-Mr._Smith_Goes_to_Washington_%281939_poster%29.jpg",
+    "width": 330,
+    "height": 493
+  }
 }

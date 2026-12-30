@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 1858
+  "id": 1858,
+  "poster": {
+    "file": "Wicked_(2024_film)_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Wicked_%282024_film%29_poster.png",
+    "width": 259,
+    "height": 385
+  }
 }

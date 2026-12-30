@@ -14,5 +14,11 @@
   "languages": 82,
   "wiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
   "won": false,
-  "id": 3965
+  "id": 3965,
+  "poster": {
+    "file": "Lord_Rings_Fellowship_Ring.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fb/Lord_Rings_Fellowship_Ring.jpg",
+    "width": 218,
+    "height": 326
+  }
 }

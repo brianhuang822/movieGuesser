@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": true,
-  "id": 1318
+  "id": 1318,
+  "poster": {
+    "file": "Crash_ver2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Crash_ver2.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

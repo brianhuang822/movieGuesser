@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Distant_Voices,_Still_Lives",
   "won": false,
   "nominee": false,
-  "id": 6502
+  "id": 6502,
+  "poster": {
+    "file": "Distant_Voices_Still_Lives_theatrical_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Distant_Voices_Still_Lives_theatrical_poster.png",
+    "width": 300,
+    "height": 225
+  }
 }

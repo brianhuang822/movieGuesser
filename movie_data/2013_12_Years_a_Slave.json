@@ -14,5 +14,11 @@
   ],
   "languages": 72,
   "won": true,
-  "id": 7930
+  "id": 7930,
+  "poster": {
+    "file": "12_Years_a_Slave_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/12_Years_a_Slave_film_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

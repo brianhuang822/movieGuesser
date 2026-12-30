@@ -14,5 +14,11 @@
   ],
   "languages": 86,
   "won": true,
-  "id": 3524
+  "id": 3524,
+  "poster": {
+    "file": "The_Silence_of_the_Lambs_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Silence_of_the_Lambs_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

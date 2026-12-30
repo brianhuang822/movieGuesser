@@ -13,5 +13,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 5864
+  "id": 5864,
+  "poster": {
+    "file": "Ninotchka_(1939_poster_-_Style_D).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ninotchka_%281939_poster_-_Style_D%29.jpg/330px-Ninotchka_%281939_poster_-_Style_D%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

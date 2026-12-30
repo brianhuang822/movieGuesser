@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Moana_2",
   "won": false,
   "nominee": false,
-  "id": 5008
+  "id": 5008,
+  "poster": {
+    "file": "Moana_2_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/73/Moana_2_poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

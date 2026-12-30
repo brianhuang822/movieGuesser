@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 1496
+  "id": 1496,
+  "poster": {
+    "file": "Gosford_Park_movie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Gosford_Park_movie.jpg",
+    "width": 220,
+    "height": 343
+  }
 }

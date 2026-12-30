@@ -14,5 +14,11 @@
   ],
   "languages": 56,
   "won": false,
-  "id": 8119
+  "id": 8119,
+  "poster": {
+    "file": "Tootsie_imp.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Tootsie_imp.jpg",
+    "width": 250,
+    "height": 382
+  }
 }

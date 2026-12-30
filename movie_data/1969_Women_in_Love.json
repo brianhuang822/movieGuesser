@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Women_in_Love_(film)",
   "won": false,
   "nominee": false,
-  "id": 4384
+  "id": 4384,
+  "poster": {
+    "file": "Women_in_love_ver243.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/26/Women_in_love_ver243.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

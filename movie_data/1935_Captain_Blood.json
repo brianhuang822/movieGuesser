@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 7392
+  "id": 7392,
+  "poster": {
+    "file": "Captain_Blood.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Captain_Blood.jpeg",
+    "width": 246,
+    "height": 404
+  }
 }

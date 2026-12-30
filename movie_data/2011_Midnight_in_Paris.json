@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 9039
+  "id": 9039,
+  "poster": {
+    "file": "Midnight_in_Paris_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Midnight_in_Paris_Poster.jpg",
+    "width": 220,
+    "height": 325
+  }
 }

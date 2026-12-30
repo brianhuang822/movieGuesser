@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_39_Steps_(1935_film)",
   "won": false,
   "nominee": false,
-  "id": 8150
+  "id": 8150,
+  "poster": {
+    "file": "The_39_Steps_(1935)_-_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/The_39_Steps_%281935%29_-_poster.jpg/330px-The_39_Steps_%281935%29_-_poster.jpg",
+    "width": 330,
+    "height": 490
+  }
 }

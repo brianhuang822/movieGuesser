@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 4193
+  "id": 4193,
+  "poster": {
+    "file": "Wuthering_Heights_(1939_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Wuthering_Heights_%281939_poster%29.jpg/330px-Wuthering_Heights_%281939_poster%29.jpg",
+    "width": 330,
+    "height": 494
+  }
 }

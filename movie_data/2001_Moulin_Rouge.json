@@ -14,5 +14,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 1530
+  "id": 1530,
+  "poster": {
+    "file": "Moulin_rouge_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Moulin_rouge_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

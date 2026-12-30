@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": true,
-  "id": 5231
+  "id": 5231,
+  "poster": {
+    "file": "TheFrenchConnection.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/TheFrenchConnection.jpg",
+    "width": 250,
+    "height": 363
+  }
 }

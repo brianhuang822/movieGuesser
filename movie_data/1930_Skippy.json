@@ -14,5 +14,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 9498
+  "id": 9498,
+  "poster": {
+    "file": "Skippy_(1931)_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Skippy_%281931%29_film_poster.jpg/330px-Skippy_%281931%29_film_poster.jpg",
+    "width": 330,
+    "height": 518
+  }
 }

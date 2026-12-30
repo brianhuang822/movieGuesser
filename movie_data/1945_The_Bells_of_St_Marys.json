@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 4593
+  "id": 4593,
+  "poster": {
+    "file": "Bells_st_marys.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/66/Bells_st_marys.jpg",
+    "width": 254,
+    "height": 392
+  }
 }

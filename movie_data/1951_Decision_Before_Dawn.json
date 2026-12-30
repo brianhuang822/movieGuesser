@@ -14,5 +14,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 7647
+  "id": 7647,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Decision_Before_Dawn.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Original_movie_poster_for_the_film_Decision_Before_Dawn.jpg",
+    "width": 168,
+    "height": 325
+  }
 }

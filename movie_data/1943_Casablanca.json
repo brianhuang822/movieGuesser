@@ -14,5 +14,11 @@
   ],
   "languages": 84,
   "won": true,
-  "id": 8001
+  "id": 8001,
+  "poster": {
+    "file": "CasablancaPoster-Gold.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/CasablancaPoster-Gold.jpg/330px-CasablancaPoster-Gold.jpg",
+    "width": 330,
+    "height": 489
+  }
 }

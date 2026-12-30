@@ -14,5 +14,11 @@
   ],
   "languages": 74,
   "won": false,
-  "id": 8301
+  "id": 8301,
+  "poster": {
+    "file": "Saving_Private_Ryan_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ac/Saving_Private_Ryan_poster.jpg",
+    "width": 250,
+    "height": 368
+  }
 }

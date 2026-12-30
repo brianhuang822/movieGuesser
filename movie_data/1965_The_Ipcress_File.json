@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Ipcress_File_(film)",
   "won": false,
   "nominee": false,
-  "id": 8796
+  "id": 8796,
+  "poster": {
+    "file": "Ipcress_File_British_quad_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/49/Ipcress_File_British_quad_poster.jpg",
+    "width": 320,
+    "height": 240
+  }
 }

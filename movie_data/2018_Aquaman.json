@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Aquaman_(film)",
   "won": false,
   "nominee": false,
-  "id": 9032
+  "id": 9032,
+  "poster": {
+    "file": "Aquaman_(film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/Aquaman_%28film%29_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

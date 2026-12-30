@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Gold_Rush",
   "won": false,
   "nominee": false,
-  "id": 3924
+  "id": 3924,
+  "poster": {
+    "file": "Gold_rush_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gold_rush_poster.jpg/330px-Gold_rush_poster.jpg",
+    "width": 330,
+    "height": 434
+  }
 }

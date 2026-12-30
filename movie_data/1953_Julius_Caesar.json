@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 5803
+  "id": 5803,
+  "poster": {
+    "file": "Julius_caesar.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Julius_caesar.jpeg",
+    "width": 256,
+    "height": 387
+  }
 }

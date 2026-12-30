@@ -14,5 +14,11 @@
   "languages": 35,
   "wiki": "https://en.wikipedia.org/wiki/Train_Dreams_(film)",
   "won": false,
-  "id": 3586
+  "id": 3586,
+  "poster": {
+    "file": "Train_Dreams_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/58/Train_Dreams_poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

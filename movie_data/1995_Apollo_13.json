@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 7248
+  "id": 7248,
+  "poster": {
+    "file": "Apollo_thirteen_movie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Apollo_thirteen_movie.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

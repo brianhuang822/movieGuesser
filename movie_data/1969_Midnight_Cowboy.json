@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": true,
-  "id": 2496
+  "id": 2496,
+  "poster": {
+    "file": "Midnight_Cowboy-poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f2/Midnight_Cowboy-poster.jpg",
+    "width": 250,
+    "height": 400
+  }
 }

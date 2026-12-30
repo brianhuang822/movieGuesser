@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens",
   "won": false,
   "nominee": false,
-  "id": 6688
+  "id": 6688,
+  "poster": {
+    "file": "Star_Wars_The_Force_Awakens_Theatrical_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Star_Wars_The_Force_Awakens_Theatrical_Poster.jpg",
+    "width": 220,
+    "height": 322
+  }
 }

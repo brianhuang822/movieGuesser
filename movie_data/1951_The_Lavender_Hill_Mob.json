@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Lavender_Hill_Mob",
   "won": false,
   "nominee": false,
-  "id": 4168
+  "id": 4168,
+  "poster": {
+    "file": "The_Lavender_Hill_Mob.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/The_Lavender_Hill_Mob.jpg/330px-The_Lavender_Hill_Mob.jpg",
+    "width": 330,
+    "height": 252
+  }
 }

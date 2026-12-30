@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Blowup",
   "won": false,
   "nominee": false,
-  "id": 6090
+  "id": 6090,
+  "poster": {
+    "file": "Blowup_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/Blowup_poster.jpg",
+    "width": 269,
+    "height": 377
+  }
 }

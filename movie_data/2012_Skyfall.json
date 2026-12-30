@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Skyfall",
   "won": false,
   "nominee": false,
-  "id": 4009
+  "id": 4009,
+  "poster": {
+    "file": "Skyfall_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a7/Skyfall_poster.jpg/330px-Skyfall_poster.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

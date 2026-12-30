@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 8506
+  "id": 8506,
+  "poster": {
+    "file": "Poster_-_Quo_Vadis_(1951)_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Poster_-_Quo_Vadis_%281951%29_01.jpg/330px-Poster_-_Quo_Vadis_%281951%29_01.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

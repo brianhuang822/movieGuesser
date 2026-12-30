@@ -14,5 +14,11 @@
   ],
   "languages": 22,
   "won": false,
-  "id": 7320
+  "id": 7320,
+  "poster": {
+    "file": "Of_Mice_and_Men_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Of_Mice_and_Men_poster.jpg/330px-Of_Mice_and_Men_poster.jpg",
+    "width": 330,
+    "height": 493
+  }
 }

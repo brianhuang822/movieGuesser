@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 8618
+  "id": 8618,
+  "poster": {
+    "file": "Lincoln_2012_Teaser_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Lincoln_2012_Teaser_Poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 8934
+  "id": 8934,
+  "poster": {
+    "file": "Double_Indemnity_(1944_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Double_Indemnity_%281944_poster%29.jpg/330px-Double_Indemnity_%281944_poster%29.jpg",
+    "width": 330,
+    "height": 498
+  }
 }

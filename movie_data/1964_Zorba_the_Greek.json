@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 2611
+  "id": 2611,
+  "poster": {
+    "file": "Zorba_the_Greek_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Zorba_the_Greek_poster.jpg",
+    "width": 258,
+    "height": 386
+  }
 }

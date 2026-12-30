@@ -14,5 +14,11 @@
   ],
   "languages": 62,
   "won": false,
-  "id": 3469
+  "id": 3469,
+  "poster": {
+    "file": "Barbie_2023_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0b/Barbie_2023_poster.jpg",
+    "width": 250,
+    "height": 375
+  }
 }

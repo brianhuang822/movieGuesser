@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": true,
-  "id": 1508
+  "id": 1508,
+  "poster": {
+    "file": "The_Apartment_(1960_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/The_Apartment_%281960_poster%29.jpg/330px-The_Apartment_%281960_poster%29.jpg",
+    "width": 330,
+    "height": 509
+  }
 }

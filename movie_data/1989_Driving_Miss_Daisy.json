@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": true,
-  "id": 5970
+  "id": 5970,
+  "poster": {
+    "file": "Driving_Miss_Daisy_.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Driving_Miss_Daisy_.jpg",
+    "width": 256,
+    "height": 390
+  }
 }

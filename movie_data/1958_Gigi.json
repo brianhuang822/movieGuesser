@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": true,
-  "id": 7850
+  "id": 7850,
+  "poster": {
+    "file": "Gigi_(1958_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gigi_%281958_poster%29.jpg/330px-Gigi_%281958_poster%29.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

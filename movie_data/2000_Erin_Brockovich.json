@@ -13,5 +13,11 @@
   ],
   "languages": 48,
   "won": false,
-  "id": 6765
+  "id": 6765,
+  "poster": {
+    "file": "Erin_Brockovich_(film_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Erin_Brockovich_%28film_poster%29.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

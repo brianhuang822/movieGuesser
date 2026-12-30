@@ -12,5 +12,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 1674
+  "id": 1674,
+  "poster": {
+    "file": "AnthonyAdverse.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/AnthonyAdverse.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

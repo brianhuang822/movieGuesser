@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Belles_of_St._Trinian's",
   "won": false,
   "nominee": false,
-  "id": 6094
+  "id": 6094,
+  "poster": {
+    "file": "The-Belles-of-St-Trinians.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/25/The-Belles-of-St-Trinians.jpg",
+    "width": 250,
+    "height": 356
+  }
 }

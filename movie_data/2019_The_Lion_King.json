@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Lion_King_(2019_film)",
   "won": false,
   "nominee": false,
-  "id": 4950
+  "id": 4950,
+  "poster": {
+    "file": "Disney_The_Lion_King_2019.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/Disney_The_Lion_King_2019.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

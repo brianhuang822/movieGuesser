@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 5931
+  "id": 5931,
+  "poster": {
+    "file": "Princeoftides.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3a/Princeoftides.jpg",
+    "width": 248,
+    "height": 365
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 4842
+  "id": 4842,
+  "poster": {
+    "file": "Bridge_of_Spies_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fa/Bridge_of_Spies_poster.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

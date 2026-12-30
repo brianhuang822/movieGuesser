@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": false,
-  "id": 7239
+  "id": 7239,
+  "poster": {
+    "file": "Gangs_of_New_York_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ae/Gangs_of_New_York_Poster.jpg",
+    "width": 220,
+    "height": 332
+  }
 }

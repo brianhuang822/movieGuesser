@@ -12,5 +12,11 @@
   ],
   "languages": 68,
   "won": false,
-  "id": 3808
+  "id": 3808,
+  "poster": {
+    "file": "Gravity_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Gravity_Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

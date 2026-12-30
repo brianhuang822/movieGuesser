@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": true,
-  "id": 7515
+  "id": 7515,
+  "poster": {
+    "file": "Spotlight_(film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f3/Spotlight_%28film%29_poster.jpg",
+    "width": 220,
+    "height": 325
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 9151
+  "id": 9151,
+  "poster": {
+    "file": "BlacKkKlansman.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/BlacKkKlansman.png",
+    "width": 259,
+    "height": 384
+  }
 }

@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
   "won": false,
   "nominee": false,
-  "id": 4731
+  "id": 4731,
+  "poster": {
+    "file": "2001_A_Space_Odyssey_(1968).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/11/2001_A_Space_Odyssey_%281968%29.png",
+    "width": 261,
+    "height": 390
+  }
 }

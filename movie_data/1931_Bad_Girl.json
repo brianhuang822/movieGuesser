@@ -13,5 +13,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 8857
+  "id": 8857,
+  "poster": {
+    "file": "Badgirl_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/86/Badgirl_movieposter.jpg",
+    "width": 256,
+    "height": 390
+  }
 }

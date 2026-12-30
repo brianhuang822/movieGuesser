@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 5435
+  "id": 5435,
+  "poster": {
+    "file": "Hacksaw_Ridge_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Hacksaw_Ridge_poster.png",
+    "width": 254,
+    "height": 392
+  }
 }

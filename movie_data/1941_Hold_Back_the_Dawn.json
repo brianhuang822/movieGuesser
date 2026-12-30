@@ -13,5 +13,11 @@
   ],
   "languages": 20,
   "won": false,
-  "id": 4340
+  "id": 4340,
+  "poster": {
+    "file": "Hold_Back_The_Dawn_-_1941_-_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/30/Hold_Back_The_Dawn_-_1941_-_poster.png",
+    "width": 257,
+    "height": 387
+  }
 }

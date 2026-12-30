@@ -13,5 +13,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 7141
+  "id": 7141,
+  "poster": {
+    "file": "The_Barretts_of_Wimpole_Street.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_Barretts_of_Wimpole_Street.jpg/330px-The_Barretts_of_Wimpole_Street.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

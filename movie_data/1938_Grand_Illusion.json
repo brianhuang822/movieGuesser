@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 5375
+  "id": 5375,
+  "poster": {
+    "file": "GrandeIllusion.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/33/GrandeIllusion.jpg",
+    "width": 273,
+    "height": 365
+  }
 }

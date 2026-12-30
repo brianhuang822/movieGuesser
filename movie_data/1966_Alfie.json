@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 1793
+  "id": 1793,
+  "poster": {
+    "file": "Alfie_original.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Alfie_original.jpg",
+    "width": 250,
+    "height": 187
+  }
 }

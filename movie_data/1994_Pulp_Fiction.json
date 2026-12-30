@@ -14,5 +14,11 @@
   ],
   "languages": 85,
   "won": false,
-  "id": 1285
+  "id": 1285,
+  "poster": {
+    "file": "Pulp_Fiction_(1994)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg",
+    "width": 261,
+    "height": 385
+  }
 }

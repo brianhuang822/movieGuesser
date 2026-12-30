@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Sophie's_Choice_(film)",
   "won": false,
   "nominee": false,
-  "id": 6257
+  "id": 6257,
+  "poster": {
+    "file": "Sophie's_Choice1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Sophie%27s_Choice1.jpg",
+    "width": 253,
+    "height": 393
+  }
 }

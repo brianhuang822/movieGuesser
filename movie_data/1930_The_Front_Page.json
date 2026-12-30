@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 3859
+  "id": 3859,
+  "poster": {
+    "file": "The_Front_Page_(1931_film)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_Front_Page_%281931_film%29_poster.jpg/330px-The_Front_Page_%281931_film%29_poster.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

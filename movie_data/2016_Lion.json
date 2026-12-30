@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 7907
+  "id": 7907,
+  "poster": {
+    "file": "Lion_(2016_film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f0/Lion_%282016_film%29.png",
+    "width": 220,
+    "height": 314
+  }
 }

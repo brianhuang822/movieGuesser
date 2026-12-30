@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_African_Queen",
   "won": false,
   "nominee": false,
-  "id": 9971
+  "id": 9971,
+  "poster": {
+    "file": "The_African_Queen_(1952_US_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_African_Queen_%281952_US_poster%29.jpg/330px-The_African_Queen_%281952_US_poster%29.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

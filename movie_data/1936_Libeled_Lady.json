@@ -14,5 +14,11 @@
   ],
   "languages": 20,
   "won": false,
-  "id": 2341
+  "id": 2341,
+  "poster": {
+    "file": "Poster_-_Libeled_Lady_01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Poster_-_Libeled_Lady_01.jpg/330px-Poster_-_Libeled_Lady_01.jpg",
+    "width": 330,
+    "height": 461
+  }
 }

@@ -15,5 +15,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 7831
+  "id": 7831,
+  "poster": {
+    "file": "True_Grit_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/True_Grit_Poster.jpg",
+    "width": 220,
+    "height": 344
+  }
 }

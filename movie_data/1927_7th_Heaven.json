@@ -13,5 +13,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 5488
+  "id": 5488,
+  "poster": {
+    "file": "7th_Heaven_(1927_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/7th_Heaven_%281927_poster%29.jpg/330px-7th_Heaven_%281927_poster%29.jpg",
+    "width": 330,
+    "height": 437
+  }
 }

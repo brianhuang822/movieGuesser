@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 9777
+  "id": 9777,
+  "poster": {
+    "file": "The_Pride_Of_The_Yankees_1942.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/The_Pride_Of_The_Yankees_1942.jpg",
+    "width": 252,
+    "height": 377
+  }
 }

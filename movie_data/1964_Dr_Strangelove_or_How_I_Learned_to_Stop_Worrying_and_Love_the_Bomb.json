@@ -14,5 +14,11 @@
   ],
   "languages": 61,
   "won": false,
-  "id": 2462
+  "id": 2462,
+  "poster": {
+    "file": "Dr._Strangelove_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/Dr._Strangelove_poster.jpg",
+    "width": 250,
+    "height": 388
+  }
 }

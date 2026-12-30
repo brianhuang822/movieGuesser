@@ -14,5 +14,11 @@
   ],
   "languages": 69,
   "won": false,
-  "id": 4117
+  "id": 4117,
+  "poster": {
+    "file": "The_Great_Dictator_(1940)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_Great_Dictator_%281940%29_poster.jpg/330px-The_Great_Dictator_%281940%29_poster.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

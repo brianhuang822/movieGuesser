@@ -12,5 +12,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 7816
+  "id": 7816,
+  "poster": {
+    "file": "TopHatORGI.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/TopHatORGI.jpg/330px-TopHatORGI.jpg",
+    "width": 330,
+    "height": 528
+  }
 }

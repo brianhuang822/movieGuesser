@@ -12,5 +12,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 3706
+  "id": 3706,
+  "poster": {
+    "file": "The_Zone_of_Interest_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Zone_of_Interest_film_poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Dam_Busters_(film)",
   "won": false,
   "nominee": false,
-  "id": 3141
+  "id": 3141,
+  "poster": {
+    "file": "Dam_Busters_1954.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Dam_Busters_1954.jpg",
+    "width": 300,
+    "height": 221
+  }
 }

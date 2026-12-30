@@ -14,5 +14,11 @@
   ],
   "languages": 71,
   "won": true,
-  "id": 8919
+  "id": 8919,
+  "poster": {
+    "file": "Lawrence_of_arabia_ver3_xxlg.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lawrence_of_arabia_ver3_xxlg.jpg/330px-Lawrence_of_arabia_ver3_xxlg.jpg",
+    "width": 330,
+    "height": 503
+  }
 }

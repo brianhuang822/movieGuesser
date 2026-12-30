@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 5298
+  "id": 5298,
+  "poster": {
+    "file": "Jfk1991-xxlg.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2c/Jfk1991-xxlg.png",
+    "width": 257,
+    "height": 385
+  }
 }

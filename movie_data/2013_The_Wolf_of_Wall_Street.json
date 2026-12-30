@@ -14,5 +14,11 @@
   ],
   "languages": 67,
   "won": false,
-  "id": 8405
+  "id": 8405,
+  "poster": {
+    "file": "The_Wolf_of_Wall_Street_(2013).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/The_Wolf_of_Wall_Street_%282013%29.png",
+    "width": 265,
+    "height": 393
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 6918
+  "id": 6918,
+  "poster": {
+    "file": "ForeignCorrespondent.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/ForeignCorrespondent.jpg",
+    "width": 255,
+    "height": 391
+  }
 }

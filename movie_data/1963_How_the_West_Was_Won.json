@@ -16,5 +16,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 3596
+  "id": 3596,
+  "poster": {
+    "file": "Poster_-_How_the_West_Was_Won.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Poster_-_How_the_West_Was_Won.jpg/330px-Poster_-_How_the_West_Was_Won.jpg",
+    "width": 330,
+    "height": 498
+  }
 }

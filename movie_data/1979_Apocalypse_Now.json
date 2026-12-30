@@ -14,5 +14,11 @@
   "languages": 67,
   "wiki": "https://en.wikipedia.org/wiki/Apocalypse_Now",
   "won": false,
-  "id": 5585
+  "id": 5585,
+  "poster": {
+    "file": "Apocalypse_Now_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Apocalypse_Now_poster.jpg",
+    "width": 220,
+    "height": 333
+  }
 }

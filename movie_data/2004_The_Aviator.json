@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": false,
-  "id": 1669
+  "id": 1669,
+  "poster": {
+    "file": "The_Aviator_(2004).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fa/The_Aviator_%282004%29.png",
+    "width": 260,
+    "height": 387
+  }
 }

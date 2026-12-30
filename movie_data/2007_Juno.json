@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 2409
+  "id": 2409,
+  "poster": {
+    "file": "Junoposter2007.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/36/Junoposter2007.png",
+    "width": 220,
+    "height": 343
+  }
 }

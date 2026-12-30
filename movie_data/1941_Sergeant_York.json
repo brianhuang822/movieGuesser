@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 4453
+  "id": 4453,
+  "poster": {
+    "file": "Sergeant_York_(1941_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sergeant_York_%281941_poster%29.jpg/330px-Sergeant_York_%281941_poster%29.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

@@ -15,5 +15,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 9462
+  "id": 9462,
+  "poster": {
+    "file": "The_Adventures_of_Robin_Hood_(1938_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/The_Adventures_of_Robin_Hood_%281938_poster%29.jpg/330px-The_Adventures_of_Robin_Hood_%281938_poster%29.jpg",
+    "width": 330,
+    "height": 504
+  }
 }

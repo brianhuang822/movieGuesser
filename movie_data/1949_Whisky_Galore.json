@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Whisky_Galore!_(1949_film)",
   "won": false,
   "nominee": false,
-  "id": 5116
+  "id": 5116,
+  "poster": {
+    "file": "Whisky_Galore_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/67/Whisky_Galore_film_poster.jpg/330px-Whisky_Galore_film_poster.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

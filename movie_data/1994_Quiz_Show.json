@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 2189
+  "id": 2189,
+  "poster": {
+    "file": "QuizShowPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/22/QuizShowPoster.jpg",
+    "width": 248,
+    "height": 365
+  }
 }

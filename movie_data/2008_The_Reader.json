@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 1262
+  "id": 1262,
+  "poster": {
+    "file": "Reader_ver2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6c/Reader_ver2.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

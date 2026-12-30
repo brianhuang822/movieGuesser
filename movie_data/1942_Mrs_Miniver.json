@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": true,
-  "id": 1168
+  "id": 1168,
+  "poster": {
+    "file": "Mrs._Miniver_(1942_poster_-_Style_C).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mrs._Miniver_%281942_poster_-_Style_C%29.jpg/330px-Mrs._Miniver_%281942_poster_-_Style_C%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

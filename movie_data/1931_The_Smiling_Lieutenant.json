@@ -13,5 +13,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 6231
+  "id": 6231,
+  "poster": {
+    "file": "The_Smiling_Lieutenant_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c5/The_Smiling_Lieutenant_poster.jpg",
+    "width": 290,
+    "height": 225
+  }
 }

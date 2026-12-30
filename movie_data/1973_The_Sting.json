@@ -13,5 +13,11 @@
   ],
   "languages": 50,
   "won": true,
-  "id": 3463
+  "id": 3463,
+  "poster": {
+    "file": "The_Sting_(1973_alt_poster).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/The_Sting_%281973_alt_poster%29.jpeg/330px-The_Sting_%281973_alt_poster%29.jpeg",
+    "width": 330,
+    "height": 499
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": false,
-  "id": 3571
+  "id": 3571,
+  "poster": {
+    "file": "The_Theory_of_Everything_(2014).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/67/The_Theory_of_Everything_%282014%29.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

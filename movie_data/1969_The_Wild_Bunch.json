@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Wild_Bunch",
   "won": false,
   "nominee": false,
-  "id": 5411
+  "id": 5411,
+  "poster": {
+    "file": "The_Wild_Bunch.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/05/The_Wild_Bunch.JPG",
+    "width": 220,
+    "height": 336
+  }
 }

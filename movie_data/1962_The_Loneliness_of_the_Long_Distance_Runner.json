@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Loneliness_of_the_Long_Distance_Runner_(film)",
   "won": false,
   "nominee": false,
-  "id": 3892
+  "id": 3892,
+  "poster": {
+    "file": "The_Loneliness_of_the_Long_Distance_Runner_FilmPoster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Loneliness_of_the_Long_Distance_Runner_FilmPoster.jpeg",
+    "width": 248,
+    "height": 377
+  }
 }

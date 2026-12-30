@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 9013
+  "id": 9013,
+  "poster": {
+    "file": "The_Rose_Tattoo_(1955_film_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/The_Rose_Tattoo_%281955_film_poster%29.jpg",
+    "width": 200,
+    "height": 307
+  }
 }

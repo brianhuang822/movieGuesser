@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Life_and_Death_of_Colonel_Blimp",
   "won": false,
   "nominee": false,
-  "id": 7814
+  "id": 7814,
+  "poster": {
+    "file": "Colonel_Blimp_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Colonel_Blimp_poster.jpg",
+    "width": 259,
+    "height": 385
+  }
 }

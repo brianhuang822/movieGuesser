@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Go-Between_(1971_film)",
   "won": false,
   "nominee": false,
-  "id": 1467
+  "id": 1467,
+  "poster": {
+    "file": "The_Go-Between_UK_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d7/The_Go-Between_UK_poster.jpg/330px-The_Go-Between_UK_poster.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

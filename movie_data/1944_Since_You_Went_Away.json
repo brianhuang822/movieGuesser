@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 7261
+  "id": 7261,
+  "poster": {
+    "file": "Since_You_Went_Away.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Since_You_Went_Away.jpg",
+    "width": 252,
+    "height": 393
+  }
 }

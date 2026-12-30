@@ -14,5 +14,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 3058
+  "id": 3058,
+  "poster": {
+    "file": "Jojo_Rabbit_(2019)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a2/Jojo_Rabbit_%282019%29_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

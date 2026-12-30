@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 3740
+  "id": 3740,
+  "poster": {
+    "file": "The_Hours_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/The_Hours_poster.jpg",
+    "width": 220,
+    "height": 345
+  }
 }

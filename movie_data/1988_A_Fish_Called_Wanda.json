@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/A_Fish_Called_Wanda",
   "won": false,
   "nominee": false,
-  "id": 1827
+  "id": 1827,
+  "poster": {
+    "file": "A_Fish_Called_Wanda_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/A_Fish_Called_Wanda_poster.jpg",
+    "width": 220,
+    "height": 330
+  }
 }

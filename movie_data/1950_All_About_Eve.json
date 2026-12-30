@@ -14,5 +14,11 @@
   ],
   "languages": 61,
   "won": true,
-  "id": 1211
+  "id": 1211,
+  "poster": {
+    "file": "All_About_Eve_(1950_poster_-_retouch).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/All_About_Eve_%281950_poster_-_retouch%29.jpg/330px-All_About_Eve_%281950_poster_-_retouch%29.jpg",
+    "width": 330,
+    "height": 506
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 9103
+  "id": 9103,
+  "poster": {
+    "file": "Emilia_Pérez_film_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Emilia_P%C3%A9rez_film_poster.png",
+    "width": 271,
+    "height": 368
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 4183
+  "id": 4183,
+  "poster": {
+    "file": "Jezebel_(1938_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Jezebel_%281938_film_poster%29.jpg/330px-Jezebel_%281938_film_poster%29.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

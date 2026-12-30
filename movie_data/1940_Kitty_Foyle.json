@@ -13,5 +13,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 2771
+  "id": 2771,
+  "poster": {
+    "file": "Kitty_Foyle_original_cinema_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fc/Kitty_Foyle_original_cinema_poster.jpg",
+    "width": 259,
+    "height": 389
+  }
 }

@@ -14,5 +14,11 @@
   "languages": 45,
   "wiki": "https://en.wikipedia.org/wiki/Top_Gun:_Maverick",
   "won": false,
-  "id": 4829
+  "id": 4829,
+  "poster": {
+    "file": "Top_Gun_Maverick_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/13/Top_Gun_Maverick_Poster.jpg",
+    "width": 261,
+    "height": 381
+  }
 }

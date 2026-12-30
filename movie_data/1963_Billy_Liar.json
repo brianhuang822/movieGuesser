@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Billy_Liar_(film)",
   "won": false,
   "nominee": false,
-  "id": 6639
+  "id": 6639,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_Billy_Liar.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cd/Original_movie_poster_for_the_film_Billy_Liar.jpg",
+    "width": 250,
+    "height": 363
+  }
 }

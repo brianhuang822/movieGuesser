@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 6391
+  "id": 6391,
+  "poster": {
+    "file": "The_insider_movie_poster_1999.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/10/The_insider_movie_poster_1999.jpg",
+    "width": 260,
+    "height": 373
+  }
 }

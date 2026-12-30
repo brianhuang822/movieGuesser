@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 3679
+  "id": 3679,
+  "poster": {
+    "file": "Mank.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f8/Mank.png",
+    "width": 220,
+    "height": 326
+  }
 }

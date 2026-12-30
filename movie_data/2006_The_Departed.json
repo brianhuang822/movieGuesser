@@ -14,5 +14,11 @@
   ],
   "languages": 71,
   "won": true,
-  "id": 8246
+  "id": 8246,
+  "poster": {
+    "file": "Departed234.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/50/Departed234.jpg",
+    "width": 220,
+    "height": 325
+  }
 }

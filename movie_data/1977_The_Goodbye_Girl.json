@@ -13,5 +13,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 7068
+  "id": 7068,
+  "poster": {
+    "file": "Goodbye_Girl_movie_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Goodbye_Girl_movie_poster.jpg",
+    "width": 250,
+    "height": 379
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 3197
+  "id": 3197,
+  "poster": {
+    "file": "DeadEnd.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/22/DeadEnd.png",
+    "width": 254,
+    "height": 392
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 3363
+  "id": 3363,
+  "poster": {
+    "file": "The_Talk_of_the_Town_dvd_cover.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Talk_of_the_Town_dvd_cover.jpg",
+    "width": 259,
+    "height": 385
+  }
 }

@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Transformers:_Age_of_Extinction",
   "won": false,
   "nominee": false,
-  "id": 6902
+  "id": 6902,
+  "poster": {
+    "file": "Transformers_Age_of_Extinction_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Transformers_Age_of_Extinction_poster.jpg",
+    "width": 253,
+    "height": 395
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 6952
+  "id": 6952,
+  "poster": {
+    "file": "Captains_Courageous_(MGM_1937)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Captains_Courageous_%28MGM_1937%29_poster.jpg/330px-Captains_Courageous_%28MGM_1937%29_poster.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

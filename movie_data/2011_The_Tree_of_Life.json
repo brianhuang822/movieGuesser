@@ -13,5 +13,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 9991
+  "id": 9991,
+  "poster": {
+    "file": "Thetreeoflifeposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Thetreeoflifeposter.jpg",
+    "width": 252,
+    "height": 395
+  }
 }

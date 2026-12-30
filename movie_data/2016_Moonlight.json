@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": true,
-  "id": 8032
+  "id": 8032,
+  "poster": {
+    "file": "Moonlight_(2016_film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/84/Moonlight_%282016_film%29.png",
+    "width": 220,
+    "height": 319
+  }
 }

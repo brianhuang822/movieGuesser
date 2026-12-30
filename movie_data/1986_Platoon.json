@@ -13,5 +13,11 @@
   ],
   "languages": 62,
   "won": true,
-  "id": 3139
+  "id": 3139,
+  "poster": {
+    "file": "Platoon_posters_86.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a9/Platoon_posters_86.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

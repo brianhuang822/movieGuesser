@@ -13,5 +13,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 2251
+  "id": 2251,
+  "poster": {
+    "file": "Phantom_Thread.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Phantom_Thread.png",
+    "width": 220,
+    "height": 325
+  }
 }

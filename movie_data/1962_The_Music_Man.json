@@ -14,5 +14,11 @@
   ],
   "languages": 22,
   "won": false,
-  "id": 2190
+  "id": 2190,
+  "poster": {
+    "file": "The_Music_Man_(1962_film_poster_-_three-sheet).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/The_Music_Man_%281962_film_poster_-_three-sheet%29.jpg/330px-The_Music_Man_%281962_film_poster_-_three-sheet%29.jpg",
+    "width": 330,
+    "height": 634
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 75,
   "won": true,
-  "id": 5429
+  "id": 5429,
+  "poster": {
+    "file": "Parasite_(2019_film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png",
+    "width": 265,
+    "height": 378
+  }
 }

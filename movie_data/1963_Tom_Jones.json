@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": true,
-  "id": 1192
+  "id": 1192,
+  "poster": {
+    "file": "Poster_-_Tom_Jones_01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ca/Poster_-_Tom_Jones_01.jpg",
+    "width": 253,
+    "height": 394
+  }
 }

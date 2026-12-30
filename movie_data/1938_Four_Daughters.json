@@ -14,5 +14,11 @@
   ],
   "languages": 17,
   "won": false,
-  "id": 8542
+  "id": 8542,
+  "poster": {
+    "file": "Fourdaughters1938.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fourdaughters1938.JPG/330px-Fourdaughters1938.JPG",
+    "width": 330,
+    "height": 475
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 2930
+  "id": 2930,
+  "poster": {
+    "file": "The_Substance_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Substance_poster.jpg",
+    "width": 255,
+    "height": 378
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/North_by_Northwest",
   "won": false,
   "nominee": false,
-  "id": 7609
+  "id": 7609,
+  "poster": {
+    "file": "Northbynorthwest1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Northbynorthwest1.jpg/330px-Northbynorthwest1.jpg",
+    "width": 330,
+    "height": 577
+  }
 }

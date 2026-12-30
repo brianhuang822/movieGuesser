@@ -14,5 +14,11 @@
   ],
   "languages": 50,
   "won": true,
-  "id": 9375
+  "id": 9375,
+  "poster": {
+    "file": "The_Lost_Weekend_(1945_film).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/The_Lost_Weekend_%281945_film%29.jpg/330px-The_Lost_Weekend_%281945_film%29.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

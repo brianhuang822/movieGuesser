@@ -14,5 +14,11 @@
   ],
   "languages": 50,
   "won": false,
-  "id": 5208
+  "id": 5208,
+  "poster": {
+    "file": "Dog_Day_Afternoon_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/44/Dog_Day_Afternoon_film_poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

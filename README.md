@@ -41,7 +41,7 @@ Run this after the nominations come out each January:
 pip install requests beautifulsoup4 anthropic
 ant auth login              # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
 
-python scrapper.py          # gets new films from Wikipedia into movie_data/
+python scrapper.py          # gets new films and posters from Wikipedia into movie_data/
 python obfuscate_plots.py   # writes a puzzle for each one into obfuscated_movie_plot/
 python db_joiner.py         # builds db.json and tops up daily.json
 ```
@@ -51,6 +51,8 @@ Run `scrapper.py` and `db_joiner.py` again after the ceremony in March to mark t
 Every step only does what's missing, so running it twice is safe. `db_joiner.py` leaves out any film whose puzzle gives away its own title and tells you which. Fix the puzzle by hand, or delete its file and run `obfuscate_plots.py` again.
 
 `db.json` is only the list of films. The site loads each puzzle from `obfuscated_movie_plot/` when it's played, so keep that folder and `movie_data/` online.
+
+The posters load from Wikipedia once the answer is out, and a film whose poster has gone just shows without one. To look a poster up again, delete `poster` from the film's file in `movie_data/` and run `scrapper.py`. Its lookup skips very tall, narrow posters, so those need adding by hand.
 
 `daily.json` is the daily puzzle schedule. Don't delete it, or everyone's puzzle numbers and streaks will start over.
 
@@ -66,6 +68,7 @@ The daily puzzle only uses Best Picture nominees, whatever else is in `lists/`.
 
 - The code is under the [MIT licence](LICENSE).
 - The plots in `movie_data/` come from Wikipedia and are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each file's `wiki` field links to its article, whose history lists the authors.
+- The posters aren't in this repo or covered by its licences. Wikipedia hosts them, and most are under copyright and shown there as fair use. Each one links to its page there, which gives its source and copyright.
 - The fonts in `fonts/`, League Gothic and Libre Franklin, are under the SIL Open Font License, included next to them.
 - The puzzles in `obfuscated_movie_plot/` are shortened rewrites of those plots with the names removed, so they are under CC BY-SA 4.0 too. A few use details from other pages as well, listed in the file's `sources` and credited with the answer.
 

@@ -14,5 +14,11 @@
   ],
   "languages": 56,
   "won": true,
-  "id": 4496
+  "id": 4496,
+  "poster": {
+    "file": "On_the_Waterfront_(1954_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/On_the_Waterfront_%281954_poster%29.jpg/330px-On_the_Waterfront_%281954_poster%29.jpg",
+    "width": 330,
+    "height": 508
+  }
 }

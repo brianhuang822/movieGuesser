@@ -14,5 +14,11 @@
   "languages": 64,
   "wiki": "https://en.wikipedia.org/wiki/Avatar:_The_Way_of_Water",
   "won": false,
-  "id": 8128
+  "id": 8128,
+  "poster": {
+    "file": "Avatar_The_Way_of_Water_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/54/Avatar_The_Way_of_Water_poster.jpg",
+    "width": 250,
+    "height": 390
+  }
 }

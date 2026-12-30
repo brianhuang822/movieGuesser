@@ -14,5 +14,11 @@
   ],
   "languages": 59,
   "won": true,
-  "id": 4414
+  "id": 4414,
+  "poster": {
+    "file": "Chicago_(2002_film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Chicago_%282002_film%29.png",
+    "width": 260,
+    "height": 384
+  }
 }

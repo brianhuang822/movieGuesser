@@ -13,5 +13,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 3640
+  "id": 3640,
+  "poster": {
+    "file": "PosterCleopatra03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/PosterCleopatra03.jpg",
+    "width": 234,
+    "height": 350
+  }
 }

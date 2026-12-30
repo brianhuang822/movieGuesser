@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 2187
+  "id": 2187,
+  "poster": {
+    "file": "Ray_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2b/Ray_poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

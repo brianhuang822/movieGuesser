@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 6224
+  "id": 6224,
+  "poster": {
+    "file": "War-horse-poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/da/War-horse-poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

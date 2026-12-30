@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": false,
-  "id": 9438
+  "id": 9438,
+  "poster": {
+    "file": "Killers_of_the_Flower_Moon_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/Killers_of_the_Flower_Moon_film_poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

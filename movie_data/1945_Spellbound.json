@@ -12,5 +12,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 8911
+  "id": 8911,
+  "poster": {
+    "file": "Spellbound_(1945_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Spellbound_%281945_film_poster%29.jpg/330px-Spellbound_%281945_film_poster%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 7123
+  "id": 7123,
+  "poster": {
+    "file": "Judas_and_the_Black_Messiah_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/55/Judas_and_the_Black_Messiah_poster.png",
+    "width": 220,
+    "height": 326
+  }
 }

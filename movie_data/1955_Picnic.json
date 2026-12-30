@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 4301
+  "id": 4301,
+  "poster": {
+    "file": "Picnic_(1955_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Picnic_%281955_film%29_poster.jpg",
+    "width": 250,
+    "height": 382
+  }
 }

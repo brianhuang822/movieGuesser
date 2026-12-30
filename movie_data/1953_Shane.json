@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 7117
+  "id": 7117,
+  "poster": {
+    "file": "Shane_(1953_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Shane_%281953_poster%29.jpg/330px-Shane_%281953_poster%29.jpg",
+    "width": 330,
+    "height": 507
+  }
 }

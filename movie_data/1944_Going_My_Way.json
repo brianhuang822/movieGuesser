@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": true,
-  "id": 9336
+  "id": 9336,
+  "poster": {
+    "file": "Going_My_Way_(1944_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Going_My_Way_%281944_poster%29.jpg/330px-Going_My_Way_%281944_poster%29.jpg",
+    "width": 330,
+    "height": 489
+  }
 }

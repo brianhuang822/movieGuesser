@@ -12,5 +12,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 2860
+  "id": 2860,
+  "poster": {
+    "file": "Beasts_of_the_Southern_Wild_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f9/Beasts_of_the_Southern_Wild_poster.png",
+    "width": 220,
+    "height": 326
+  }
 }

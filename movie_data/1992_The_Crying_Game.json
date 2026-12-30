@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 2164
+  "id": 2164,
+  "poster": {
+    "file": "Crying_game_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Crying_game_poster.jpg/330px-Crying_game_poster.jpg",
+    "width": 330,
+    "height": 245
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Toy_Story_5",
   "won": false,
   "nominee": false,
-  "id": 3237
+  "id": 3237,
+  "poster": {
+    "file": "Toy_Story_5_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/Toy_Story_5_poster.jpg",
+    "width": 260,
+    "height": 385
+  }
 }

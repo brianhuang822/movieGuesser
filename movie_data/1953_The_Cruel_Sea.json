@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Cruel_Sea_(1953_film)",
   "won": false,
   "nominee": false,
-  "id": 6351
+  "id": 6351,
+  "poster": {
+    "file": "The_Cruel_Sea_Film_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/The_Cruel_Sea_Film_Poster.jpg/330px-The_Cruel_Sea_Film_Poster.jpg",
+    "width": 330,
+    "height": 245
+  }
 }

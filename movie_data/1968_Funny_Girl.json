@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 6508
+  "id": 6508,
+  "poster": {
+    "file": "FunnyGirlPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/FunnyGirlPoster.jpg",
+    "width": 220,
+    "height": 341
+  }
 }

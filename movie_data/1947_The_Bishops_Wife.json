@@ -13,5 +13,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 9953
+  "id": 9953,
+  "poster": {
+    "file": "The_Bishop's_Wife_(1948_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Bishop%27s_Wife_%281948_poster%29.jpg/330px-The_Bishop%27s_Wife_%281948_poster%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 70,
   "won": false,
-  "id": 6199
+  "id": 6199,
+  "poster": {
+    "file": "Citizen_Kane_poster,_1941_(Style_B,_unrestored).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/330px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

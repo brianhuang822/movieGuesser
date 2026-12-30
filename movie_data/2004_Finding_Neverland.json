@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 5145
+  "id": 5145,
+  "poster": {
+    "file": "Findingneverlandposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Findingneverlandposter.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

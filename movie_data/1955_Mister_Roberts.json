@@ -15,5 +15,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 5716
+  "id": 5716,
+  "poster": {
+    "file": "Mister_Roberts_(1955_movie_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mister_Roberts_%281955_movie_poster%29.jpg/330px-Mister_Roberts_%281955_movie_poster%29.jpg",
+    "width": 330,
+    "height": 504
+  }
 }

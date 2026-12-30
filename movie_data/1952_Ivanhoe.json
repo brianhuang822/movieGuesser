@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 7009
+  "id": 7009,
+  "poster": {
+    "file": "Ivanhoe_(1952_movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Ivanhoe_%281952_movie_poster%29.jpg",
+    "width": 256,
+    "height": 390
+  }
 }

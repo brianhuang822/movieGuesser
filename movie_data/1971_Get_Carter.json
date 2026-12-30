@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Get_Carter",
   "won": false,
   "nominee": false,
-  "id": 3108
+  "id": 3108,
+  "poster": {
+    "file": "Get_Carter_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Get_Carter_poster.jpg/330px-Get_Carter_poster.jpg",
+    "width": 330,
+    "height": 252
+  }
 }

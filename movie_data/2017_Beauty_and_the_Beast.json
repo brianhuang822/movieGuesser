@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(2017_film)",
   "won": false,
   "nominee": false,
-  "id": 2322
+  "id": 2322,
+  "poster": {
+    "file": "Beauty_and_the_Beast_2017_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d6/Beauty_and_the_Beast_2017_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

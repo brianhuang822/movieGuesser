@@ -12,5 +12,11 @@
   ],
   "languages": 19,
   "won": false,
-  "id": 2314
+  "id": 2314,
+  "poster": {
+    "file": "A_Tale_of_Two_Cities_1935_film.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/53/A_Tale_of_Two_Cities_1935_film.JPG",
+    "width": 288,
+    "height": 346
+  }
 }

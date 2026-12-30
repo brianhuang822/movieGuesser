@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 9270
+  "id": 9270,
+  "poster": {
+    "file": "Watch_on_the_Rhine_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/59/Watch_on_the_Rhine_poster.jpg",
+    "width": 255,
+    "height": 392
+  }
 }

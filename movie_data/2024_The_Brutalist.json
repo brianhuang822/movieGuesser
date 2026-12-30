@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 9425
+  "id": 9425,
+  "poster": {
+    "file": "TheBrutalist2024.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7c/TheBrutalist2024.png",
+    "width": 253,
+    "height": 395
+  }
 }

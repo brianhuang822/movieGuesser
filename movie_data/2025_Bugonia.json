@@ -14,5 +14,11 @@
   "languages": 36,
   "wiki": "https://en.wikipedia.org/wiki/Bugonia_(film)",
   "won": false,
-  "id": 6182
+  "id": 6182,
+  "poster": {
+    "file": "Bugonia_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/27/Bugonia_film_poster.jpg",
+    "width": 264,
+    "height": 377
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": true,
-  "id": 6473
+  "id": 6473,
+  "poster": {
+    "file": "Around_the_World_in_80_Days_(1956_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Around_the_World_in_80_Days_%281956_film%29_poster.jpg",
+    "width": 228,
+    "height": 348
+  }
 }

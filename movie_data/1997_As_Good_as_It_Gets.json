@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 4472
+  "id": 4472,
+  "poster": {
+    "file": "As_good_as_it_gets.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/As_good_as_it_gets.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

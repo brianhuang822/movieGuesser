@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 6968
+  "id": 6968,
+  "poster": {
+    "file": "Seven_Brides_for_Seven_Brothers_(1954_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Seven_Brides_for_Seven_Brothers_%281954_poster%29.jpg/330px-Seven_Brides_for_Seven_Brothers_%281954_poster%29.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

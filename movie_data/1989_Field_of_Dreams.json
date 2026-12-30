@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 4760
+  "id": 4760,
+  "poster": {
+    "file": "Field_of_Dreams_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6b/Field_of_Dreams_poster.jpg",
+    "width": 234,
+    "height": 350
+  }
 }

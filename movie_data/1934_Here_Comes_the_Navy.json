@@ -13,5 +13,11 @@
   ],
   "languages": 17,
   "won": false,
-  "id": 6924
+  "id": 6924,
+  "poster": {
+    "file": "Here_Comes_the_Navy_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/72/Here_Comes_the_Navy_poster.jpg",
+    "width": 260,
+    "height": 381
+  }
 }

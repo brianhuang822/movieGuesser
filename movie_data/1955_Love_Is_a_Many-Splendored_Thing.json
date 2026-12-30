@@ -12,5 +12,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 1983
+  "id": 1983,
+  "poster": {
+    "file": "Love_Is_a_Many-Splendored_Thing.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f5/Love_Is_a_Many-Splendored_Thing.jpg",
+    "width": 261,
+    "height": 380
+  }
 }

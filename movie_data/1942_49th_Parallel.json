@@ -14,5 +14,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 4194
+  "id": 4194,
+  "poster": {
+    "file": "Forty_ninth_parallel_(1941).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Forty_ninth_parallel_%281941%29.jpg",
+    "width": 257,
+    "height": 387
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 14,
   "won": false,
-  "id": 6139
+  "id": 6139,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_One_Foot_in_Heaven.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/14/Original_movie_poster_for_the_film_One_Foot_in_Heaven.jpg",
+    "width": 325,
+    "height": 244
+  }
 }

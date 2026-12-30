@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 5910
+  "id": 5910,
+  "poster": {
+    "file": "Auntie_Mame_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/Auntie_Mame_Poster.jpg",
+    "width": 250,
+    "height": 380
+  }
 }

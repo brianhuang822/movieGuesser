@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 4159
+  "id": 4159,
+  "poster": {
+    "file": "Nun_story.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6e/Nun_story.jpg",
+    "width": 265,
+    "height": 376
+  }
 }

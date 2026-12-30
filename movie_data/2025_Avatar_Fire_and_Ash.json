@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Avatar:_Fire_and_Ash",
   "won": false,
   "nominee": false,
-  "id": 9837
+  "id": 9837,
+  "poster": {
+    "file": "Avatar_Fire_and_Ash_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/95/Avatar_Fire_and_Ash_poster.jpeg",
+    "width": 259,
+    "height": 383
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 7005
+  "id": 7005,
+  "poster": {
+    "file": "Jerry_Maguire_movie_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Jerry_Maguire_movie_poster.jpg",
+    "width": 250,
+    "height": 371
+  }
 }

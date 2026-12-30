@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 6511
+  "id": 6511,
+  "poster": {
+    "file": "The_Thin_Red_Line_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ae/The_Thin_Red_Line_Poster.jpg",
+    "width": 273,
+    "height": 365
+  }
 }

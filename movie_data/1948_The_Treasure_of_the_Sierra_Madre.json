@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 4784
+  "id": 4784,
+  "poster": {
+    "file": "The_Treasure_of_the_Sierra_Madre_(1947_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/The_Treasure_of_the_Sierra_Madre_%281947_poster%29.jpg/330px-The_Treasure_of_the_Sierra_Madre_%281947_poster%29.jpg",
+    "width": 330,
+    "height": 504
+  }
 }

@@ -15,5 +15,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 3874
+  "id": 3874,
+  "poster": {
+    "file": "Nmidnight_1935.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/Nmidnight_1935.jpg",
+    "width": 249,
+    "height": 400
+  }
 }

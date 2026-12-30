@@ -13,5 +13,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 1697
+  "id": 1697,
+  "poster": {
+    "file": "The_accidental_tourist.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_accidental_tourist.jpg",
+    "width": 235,
+    "height": 350
+  }
 }

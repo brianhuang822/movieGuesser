@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 3690
+  "id": 3690,
+  "poster": {
+    "file": "The_official_poster_for_the_film_Hidden_Figures,_2016.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_official_poster_for_the_film_Hidden_Figures%2C_2016.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

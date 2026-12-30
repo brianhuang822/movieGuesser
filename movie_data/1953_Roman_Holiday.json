@@ -13,5 +13,11 @@
   ],
   "languages": 62,
   "won": false,
-  "id": 4401
+  "id": 4401,
+  "poster": {
+    "file": "Roman_Holiday_(1953_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Roman_Holiday_%281953_poster%29.jpg/330px-Roman_Holiday_%281953_poster%29.jpg",
+    "width": 330,
+    "height": 499
+  }
 }

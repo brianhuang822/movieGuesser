@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man's_Chest",
   "won": false,
   "nominee": false,
-  "id": 3558
+  "id": 3558,
+  "poster": {
+    "file": "Pirates_of_the_caribbean_2_poster_b.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Pirates_of_the_caribbean_2_poster_b.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

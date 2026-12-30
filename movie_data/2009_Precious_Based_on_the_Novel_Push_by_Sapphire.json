@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 7573
+  "id": 7573,
+  "poster": {
+    "file": "Precious2009poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Precious2009poster.jpg",
+    "width": 220,
+    "height": 324
+  }
 }

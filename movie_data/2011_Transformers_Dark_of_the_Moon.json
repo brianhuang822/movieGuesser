@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Transformers:_Dark_of_the_Moon",
   "won": false,
   "nominee": false,
-  "id": 7976
+  "id": 7976,
+  "poster": {
+    "file": "Transformers_dark_of_the_moon_ver5.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Transformers_dark_of_the_moon_ver5.jpg",
+    "width": 259,
+    "height": 385
+  }
 }

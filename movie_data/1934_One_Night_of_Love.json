@@ -13,5 +13,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 3396
+  "id": 3396,
+  "poster": {
+    "file": "Onenightoflove.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/75/Onenightoflove.JPG",
+    "width": 276,
+    "height": 359
+  }
 }

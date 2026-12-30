@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": false,
-  "id": 4965
+  "id": 4965,
+  "poster": {
+    "file": "Don't_Look_Up_2021_film.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5c/Don%27t_Look_Up_2021_film.jpg",
+    "width": 250,
+    "height": 313
+  }
 }

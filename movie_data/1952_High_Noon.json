@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 5638
+  "id": 5638,
+  "poster": {
+    "file": "High_Noon_(1952_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/High_Noon_%281952_poster%29.jpg/330px-High_Noon_%281952_poster%29.jpg",
+    "width": 330,
+    "height": 511
+  }
 }

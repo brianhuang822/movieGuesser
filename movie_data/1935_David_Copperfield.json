@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 6220
+  "id": 6220,
+  "poster": {
+    "file": "David_Copperfield_(1935_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e9/David_Copperfield_%281935_film%29_poster.jpg",
+    "width": 191,
+    "height": 300
+  }
 }

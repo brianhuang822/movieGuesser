@@ -14,5 +14,11 @@
   ],
   "languages": 56,
   "won": false,
-  "id": 4432
+  "id": 4432,
+  "poster": {
+    "file": "Crouching_Tiger,_Hidden_Dragon_(Chinese_poster).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/27/Crouching_Tiger%2C_Hidden_Dragon_%28Chinese_poster%29.png",
+    "width": 260,
+    "height": 385
+  }
 }

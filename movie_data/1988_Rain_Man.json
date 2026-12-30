@@ -13,5 +13,11 @@
   ],
   "languages": 69,
   "won": true,
-  "id": 9975
+  "id": 9975,
+  "poster": {
+    "file": "Rain_Man_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/Rain_Man_poster.jpg",
+    "width": 220,
+    "height": 346
+  }
 }

@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Singin'_in_the_Rain",
   "won": false,
   "nominee": false,
-  "id": 3125
+  "id": 3125,
+  "poster": {
+    "file": "Singin'_in_the_Rain_(1952_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Singin%27_in_the_Rain_%281952_poster%29.jpg/330px-Singin%27_in_the_Rain_%281952_poster%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

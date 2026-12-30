@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 4043
+  "id": 4043,
+  "poster": {
+    "file": "Frost_nixon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Frost_nixon.jpg",
+    "width": 250,
+    "height": 366
+  }
 }

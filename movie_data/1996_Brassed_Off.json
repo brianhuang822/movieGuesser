@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Brassed_Off",
   "won": false,
   "nominee": false,
-  "id": 6372
+  "id": 6372,
+  "poster": {
+    "file": "BrassedOff_G1_C234.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/BrassedOff_G1_C234.jpg/330px-BrassedOff_G1_C234.jpg",
+    "width": 330,
+    "height": 248
+  }
 }

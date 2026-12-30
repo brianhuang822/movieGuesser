@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 9993
+  "id": 9993,
+  "poster": {
+    "file": "Giant_(1956)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Giant_%281956%29_poster.jpg/330px-Giant_%281956%29_poster.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

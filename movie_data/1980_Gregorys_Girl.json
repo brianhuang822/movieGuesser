@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Gregory's_Girl",
   "won": false,
   "nominee": false,
-  "id": 5690
+  "id": 5690,
+  "poster": {
+    "file": "Gregorygirlcover.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Gregorygirlcover.jpg/330px-Gregorygirlcover.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

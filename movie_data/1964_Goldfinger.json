@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Goldfinger_(film)",
   "won": false,
   "nominee": false,
-  "id": 4354
+  "id": 4354,
+  "poster": {
+    "file": "Goldfinger_-_UK_cinema_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Goldfinger_-_UK_cinema_poster.jpg/330px-Goldfinger_-_UK_cinema_poster.jpg",
+    "width": 330,
+    "height": 250
+  }
 }

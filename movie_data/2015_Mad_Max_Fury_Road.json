@@ -14,5 +14,11 @@
   "languages": 56,
   "wiki": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
   "won": false,
-  "id": 6512
+  "id": 6512,
+  "poster": {
+    "file": "Mad_Max_Fury_Road.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6e/Mad_Max_Fury_Road.jpg",
+    "width": 264,
+    "height": 378
+  }
 }

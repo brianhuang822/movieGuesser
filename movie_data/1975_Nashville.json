@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 5642
+  "id": 5642,
+  "poster": {
+    "file": "Nashville_(movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/75/Nashville_%28movie_poster%29.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

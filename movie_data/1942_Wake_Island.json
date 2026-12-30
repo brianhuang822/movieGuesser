@@ -14,5 +14,11 @@
   ],
   "languages": 16,
   "won": false,
-  "id": 5261
+  "id": 5261,
+  "poster": {
+    "file": "WakeIsland_(1942_movie)_cover.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/WakeIsland_%281942_movie%29_cover.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

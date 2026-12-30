@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 5574
+  "id": 5574,
+  "poster": {
+    "file": "The_Alamo_1960_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Alamo_1960_poster.jpg/330px-The_Alamo_1960_poster.jpg",
+    "width": 330,
+    "height": 512
+  }
 }

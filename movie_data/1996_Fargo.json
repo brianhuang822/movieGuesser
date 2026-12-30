@@ -14,5 +14,11 @@
   ],
   "languages": 55,
   "won": false,
-  "id": 2725
+  "id": 2725,
+  "poster": {
+    "file": "Fargo_(1996_movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/33/Fargo_%281996_movie_poster%29.jpg",
+    "width": 220,
+    "height": 330
+  }
 }

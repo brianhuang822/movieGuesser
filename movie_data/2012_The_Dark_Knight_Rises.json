@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Dark_Knight_Rises",
   "won": false,
   "nominee": false,
-  "id": 1698
+  "id": 1698,
+  "poster": {
+    "file": "Dark_knight_rises_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/83/Dark_knight_rises_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

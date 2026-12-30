@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": true,
-  "id": 7824
+  "id": 7824,
+  "poster": {
+    "file": "The_Best_Years_of_Our_Lives_(1946_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/The_Best_Years_of_Our_Lives_%281946_poster%29.jpg/330px-The_Best_Years_of_Our_Lives_%281946_poster%29.jpg",
+    "width": 330,
+    "height": 503
+  }
 }

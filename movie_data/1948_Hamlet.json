@@ -11,5 +11,11 @@
   ],
   "languages": 44,
   "won": true,
-  "id": 8753
+  "id": 8753,
+  "poster": {
+    "file": "Amleto48-01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d3/Amleto48-01.jpg",
+    "width": 271,
+    "height": 368
+  }
 }

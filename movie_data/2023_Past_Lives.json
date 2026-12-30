@@ -13,5 +13,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 1584
+  "id": 1584,
+  "poster": {
+    "file": "Past_Lives_film_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/da/Past_Lives_film_poster.png",
+    "width": 255,
+    "height": 378
+  }
 }

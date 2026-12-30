@@ -13,5 +13,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 6676
+  "id": 6676,
+  "poster": {
+    "file": "Fatal_Attraction_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Fatal_Attraction_poster.png",
+    "width": 260,
+    "height": 390
+  }
 }

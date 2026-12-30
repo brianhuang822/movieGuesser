@@ -12,5 +12,11 @@
   ],
   "languages": 52,
   "won": false,
-  "id": 8926
+  "id": 8926,
+  "poster": {
+    "file": "American_Sniper_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/10/American_Sniper_poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

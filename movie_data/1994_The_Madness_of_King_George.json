@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Madness_of_King_George",
   "won": false,
   "nominee": false,
-  "id": 6982
+  "id": 6982,
+  "poster": {
+    "file": "Madness_of_king_george-715444.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/52/Madness_of_king_george-715444.jpeg",
+    "width": 248,
+    "height": 363
+  }
 }

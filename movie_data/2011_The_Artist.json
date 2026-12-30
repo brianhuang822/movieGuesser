@@ -14,5 +14,11 @@
   ],
   "languages": 69,
   "won": true,
-  "id": 5409
+  "id": 5409,
+  "poster": {
+    "file": "The_Artist_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a4/The_Artist_Poster.jpg",
+    "width": 270,
+    "height": 367
+  }
 }

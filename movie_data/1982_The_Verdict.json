@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 6669
+  "id": 6669,
+  "poster": {
+    "file": "Verdict1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Verdict1.jpg",
+    "width": 254,
+    "height": 393
+  }
 }

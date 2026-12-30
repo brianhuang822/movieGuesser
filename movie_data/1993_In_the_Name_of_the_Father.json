@@ -13,5 +13,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 9320
+  "id": 9320,
+  "poster": {
+    "file": "In_the_name_of_the_father_ver1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f3/In_the_name_of_the_father_ver1.jpg",
+    "width": 259,
+    "height": 385
+  }
 }

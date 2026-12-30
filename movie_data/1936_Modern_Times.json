@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
   "won": false,
   "nominee": false,
-  "id": 6304
+  "id": 6304,
+  "poster": {
+    "file": "Modern_Times_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Modern_Times_poster.jpg/330px-Modern_Times_poster.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Railway_Children_(1970_film)",
   "won": false,
   "nominee": false,
-  "id": 1062
+  "id": 1062,
+  "poster": {
+    "file": "The_Railway_Children_1970_poster.webp",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/The_Railway_Children_1970_poster.webp",
+    "width": 261,
+    "height": 382
+  }
 }

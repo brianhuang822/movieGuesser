@@ -14,5 +14,11 @@
   "languages": 31,
   "wiki": "https://en.wikipedia.org/wiki/Marty_Supreme",
   "won": false,
-  "id": 4597
+  "id": 4597,
+  "poster": {
+    "file": "Marty_Supreme_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/ba/Marty_Supreme_poster.jpg",
+    "width": 255,
+    "height": 400
+  }
 }

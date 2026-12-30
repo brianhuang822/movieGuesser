@@ -13,5 +13,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 1630
+  "id": 1630,
+  "poster": {
+    "file": "Working_Girl_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/84/Working_Girl_film_poster.jpg",
+    "width": 250,
+    "height": 379
+  }
 }

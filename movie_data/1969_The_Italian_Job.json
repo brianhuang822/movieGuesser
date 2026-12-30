@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Italian_Job",
   "won": false,
   "nominee": false,
-  "id": 3763
+  "id": 3763,
+  "poster": {
+    "file": "The_Italian_Job_1969_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b3/The_Italian_Job_1969_poster.jpg/330px-The_Italian_Job_1969_poster.jpg",
+    "width": 330,
+    "height": 241
+  }
 }

@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Educating_Rita_(film)",
   "won": false,
   "nominee": false,
-  "id": 9411
+  "id": 9411,
+  "poster": {
+    "file": "Educating_rita_uk.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e5/Educating_rita_uk.jpg/330px-Educating_rita_uk.jpg",
+    "width": 330,
+    "height": 243
+  }
 }

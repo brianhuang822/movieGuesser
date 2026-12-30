@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 8955
+  "id": 8955,
+  "poster": {
+    "file": "The_Gay_Divorcee_movie_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/98/The_Gay_Divorcee_movie_poster.jpg",
+    "width": 250,
+    "height": 385
+  }
 }

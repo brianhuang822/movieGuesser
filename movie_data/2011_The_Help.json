@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 1130
+  "id": 1130,
+  "poster": {
+    "file": "The_Help_(2011_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d3/The_Help_%282011_film%29.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

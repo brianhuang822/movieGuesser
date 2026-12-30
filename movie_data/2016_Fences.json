@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 2040
+  "id": 2040,
+  "poster": {
+    "file": "Fences_(film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Fences_%28film%29.png",
+    "width": 253,
+    "height": 395
+  }
 }

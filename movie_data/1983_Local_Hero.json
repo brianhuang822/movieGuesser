@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Local_Hero_(film)",
   "won": false,
   "nominee": false,
-  "id": 9491
+  "id": 9491,
+  "poster": {
+    "file": "Local_Hero_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Local_Hero_Poster.jpg",
+    "width": 255,
+    "height": 390
+  }
 }

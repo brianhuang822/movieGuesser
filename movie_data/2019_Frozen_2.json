@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Frozen_2",
   "won": false,
   "nominee": false,
-  "id": 3331
+  "id": 3331,
+  "poster": {
+    "file": "Frozen_II_(2019_animated_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Frozen_II_%282019_animated_film%29.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

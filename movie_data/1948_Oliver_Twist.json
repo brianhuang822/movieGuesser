@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Oliver_Twist_(1948_film)",
   "won": false,
   "nominee": false,
-  "id": 1828
+  "id": 1828,
+  "poster": {
+    "file": "Oliver_Twist1948.movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e0/Oliver_Twist1948.movieposter.jpg",
+    "width": 257,
+    "height": 387
+  }
 }

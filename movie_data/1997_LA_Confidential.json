@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 4256
+  "id": 4256,
+  "poster": {
+    "file": "La_confidential.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/La_confidential.jpg",
+    "width": 220,
+    "height": 324
+  }
 }

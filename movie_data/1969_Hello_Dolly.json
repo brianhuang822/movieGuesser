@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 9912
+  "id": 9912,
+  "poster": {
+    "file": "HelloDollyFilmPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/30/HelloDollyFilmPoster.jpg",
+    "width": 250,
+    "height": 379
+  }
 }

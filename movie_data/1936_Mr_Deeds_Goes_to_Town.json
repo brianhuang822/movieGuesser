@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 7027
+  "id": 7027,
+  "poster": {
+    "file": "Mr._Deeds_Goes_to_Town_(1936)_Window_Card_Poster_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mr._Deeds_Goes_to_Town_%281936%29_Window_Card_Poster_%28cropped%29.jpg/330px-Mr._Deeds_Goes_to_Town_%281936%29_Window_Card_Poster_%28cropped%29.jpg",
+    "width": 330,
+    "height": 426
+  }
 }

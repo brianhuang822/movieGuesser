@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 8241
+  "id": 8241,
+  "poster": {
+    "file": "Shine_ver1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Shine_ver1.jpg",
+    "width": 220,
+    "height": 324
+  }
 }

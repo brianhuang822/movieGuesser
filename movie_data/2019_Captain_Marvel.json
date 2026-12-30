@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)",
   "won": false,
   "nominee": false,
-  "id": 3129
+  "id": 3129,
+  "poster": {
+    "file": "Captain_Marvel_(film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 17,
   "won": false,
-  "id": 8825
+  "id": 8825,
+  "poster": {
+    "file": "PosterBroadwayMelody1936_01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1a/PosterBroadwayMelody1936_01.jpg",
+    "width": 254,
+    "height": 400
+  }
 }

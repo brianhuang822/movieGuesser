@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 3534
+  "id": 3534,
+  "poster": {
+    "file": "Cat_roof.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Cat_roof.jpg/330px-Cat_roof.jpg",
+    "width": 330,
+    "height": 506
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 7644
+  "id": 7644,
+  "poster": {
+    "file": "Kids_are_all_right_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/74/Kids_are_all_right_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

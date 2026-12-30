@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 9290
+  "id": 9290,
+  "poster": {
+    "file": "Hannah_and_her_sisters.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/af/Hannah_and_her_sisters.jpg",
+    "width": 250,
+    "height": 380
+  }
 }

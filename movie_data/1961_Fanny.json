@@ -14,5 +14,11 @@
   ],
   "languages": 20,
   "won": false,
-  "id": 8082
+  "id": 8082,
+  "poster": {
+    "file": "FannyPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/FannyPoster.jpg",
+    "width": 220,
+    "height": 329
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Carry_On_Up_the_Khyber",
   "won": false,
   "nominee": false,
-  "id": 3038
+  "id": 3038,
+  "poster": {
+    "file": "Carry_On_up_the_Khyber.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4d/Carry_On_up_the_Khyber.jpg/330px-Carry_On_up_the_Khyber.jpg",
+    "width": 330,
+    "height": 237
+  }
 }

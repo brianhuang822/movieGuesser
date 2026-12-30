@@ -14,5 +14,11 @@
   ],
   "languages": 75,
   "won": true,
-  "id": 2545
+  "id": 2545,
+  "poster": {
+    "file": "A_Beautiful_Mind_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/A_Beautiful_Mind_Poster.jpg",
+    "width": 256,
+    "height": 380
+  }
 }

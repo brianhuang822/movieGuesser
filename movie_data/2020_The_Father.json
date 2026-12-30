@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 8390
+  "id": 8390,
+  "poster": {
+    "file": "The_Father_2020_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/The_Father_2020_poster.jpg/330px-The_Father_2020_poster.jpg",
+    "width": 330,
+    "height": 245
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Fires_Were_Started",
   "won": false,
   "nominee": false,
-  "id": 1444
+  "id": 1444,
+  "poster": {
+    "file": "Still_from_the_documentary_\"Fires_Were_Started\".jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Still_from_the_documentary_%22Fires_Were_Started%22.jpg/330px-Still_from_the_documentary_%22Fires_Were_Started%22.jpg",
+    "width": 330,
+    "height": 262
+  }
 }

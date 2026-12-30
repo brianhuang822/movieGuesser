@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 9610
+  "id": 9610,
+  "poster": {
+    "file": "GunsofNavarone.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/GunsofNavarone.jpg/330px-GunsofNavarone.jpg",
+    "width": 330,
+    "height": 517
+  }
 }

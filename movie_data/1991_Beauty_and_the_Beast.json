@@ -15,5 +15,11 @@
   ],
   "languages": 89,
   "won": false,
-  "id": 5394
+  "id": 5394,
+  "poster": {
+    "file": "Beauty_and_the_Beast_(1991_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Beauty_and_the_Beast_%281991_film%29_poster.jpg",
+    "width": 248,
+    "height": 367
+  }
 }

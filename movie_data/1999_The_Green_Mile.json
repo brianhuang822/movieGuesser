@@ -14,5 +14,11 @@
   ],
   "languages": 66,
   "won": false,
-  "id": 7415
+  "id": 7415,
+  "poster": {
+    "file": "The_Green_Mile_(movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e2/The_Green_Mile_%28movie_poster%29.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

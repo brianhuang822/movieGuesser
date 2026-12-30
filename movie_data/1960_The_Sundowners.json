@@ -13,5 +13,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 5650
+  "id": 5650,
+  "poster": {
+    "file": "The_Sundowners_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/The_Sundowners_poster.jpg",
+    "width": 136,
+    "height": 350
+  }
 }

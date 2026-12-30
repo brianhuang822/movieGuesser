@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Passport_to_Pimlico",
   "won": false,
   "nominee": false,
-  "id": 9611
+  "id": 9611,
+  "poster": {
+    "file": "Passport_to_Pimlico_film.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7e/Passport_to_Pimlico_film.jpg",
+    "width": 254,
+    "height": 391
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 4390
+  "id": 4390,
+  "poster": {
+    "file": "The_Killing_Fields_film.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/32/The_Killing_Fields_film.jpg",
+    "width": 258,
+    "height": 385
+  }
 }

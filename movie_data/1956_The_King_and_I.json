@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 9350
+  "id": 9350,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_The_King_and_I.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/17/Original_movie_poster_for_the_film_The_King_and_I.jpg",
+    "width": 259,
+    "height": 400
+  }
 }

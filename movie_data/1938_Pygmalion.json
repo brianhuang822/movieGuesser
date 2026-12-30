@@ -15,5 +15,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 9762
+  "id": 9762,
+  "poster": {
+    "file": "Pygmalion_(1938)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/cd/Pygmalion_%281938%29_poster.jpg/330px-Pygmalion_%281938%29_poster.jpg",
+    "width": 330,
+    "height": 252
+  }
 }

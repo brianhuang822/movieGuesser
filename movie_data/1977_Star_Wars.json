@@ -14,5 +14,11 @@
   ],
   "languages": 80,
   "won": false,
-  "id": 8061
+  "id": 8061,
+  "poster": {
+    "file": "StarWarsMoviePoster1977.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/87/StarWarsMoviePoster1977.jpg",
+    "width": 252,
+    "height": 385
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 9862
+  "id": 9862,
+  "poster": {
+    "file": "The_Big_House_(1930)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_Big_House_%281930%29_poster.jpg/330px-The_Big_House_%281930%29_poster.jpg",
+    "width": 330,
+    "height": 498
+  }
 }

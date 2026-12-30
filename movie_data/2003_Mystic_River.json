@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 3444
+  "id": 3444,
+  "poster": {
+    "file": "Mystic_River_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/93/Mystic_River_poster.jpg",
+    "width": 250,
+    "height": 373
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 7384
+  "id": 7384,
+  "poster": {
+    "file": "FlirtationWalk.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/FlirtationWalk.jpg",
+    "width": 200,
+    "height": 367
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Life_Is_Sweet_(film)",
   "won": false,
   "nominee": false,
-  "id": 6480
+  "id": 6480,
+  "poster": {
+    "file": "Life_is_sweet.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b3/Life_is_sweet.jpg/330px-Life_is_sweet.jpg",
+    "width": 330,
+    "height": 247
+  }
 }

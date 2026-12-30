@@ -14,5 +14,11 @@
   "languages": 50,
   "wiki": "https://en.wikipedia.org/wiki/One_Battle_After_Another",
   "won": true,
-  "id": 1751
+  "id": 1751,
+  "poster": {
+    "file": "One_Battle_After_Another.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/5d/One_Battle_After_Another.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

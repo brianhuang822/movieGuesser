@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home",
   "won": false,
   "nominee": false,
-  "id": 5663
+  "id": 5663,
+  "poster": {
+    "file": "Spider-Man_No_Way_Home_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/00/Spider-Man_No_Way_Home_poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

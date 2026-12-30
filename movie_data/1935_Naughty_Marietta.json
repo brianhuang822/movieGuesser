@@ -15,5 +15,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 6119
+  "id": 6119,
+  "poster": {
+    "file": "Naughty_Marietta_(1935_poster).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Naughty_Marietta_%281935_poster%29.jpeg/330px-Naughty_Marietta_%281935_poster%29.jpeg",
+    "width": 330,
+    "height": 492
+  }
 }

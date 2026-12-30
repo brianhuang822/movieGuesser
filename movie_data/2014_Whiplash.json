@@ -13,5 +13,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 6877
+  "id": 6877,
+  "poster": {
+    "file": "Whiplash_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/01/Whiplash_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

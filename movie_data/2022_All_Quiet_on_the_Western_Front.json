@@ -13,5 +13,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 4171
+  "id": 4171,
+  "poster": {
+    "file": "All_quiet_on_the_western_front_(2022_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c3/All_quiet_on_the_western_front_%282022_film%29.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

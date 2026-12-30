@@ -14,5 +14,11 @@
   ],
   "languages": 60,
   "won": false,
-  "id": 3623
+  "id": 3623,
+  "poster": {
+    "file": "Arrival,_Movie_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Arrival%2C_Movie_Poster.jpg",
+    "width": 220,
+    "height": 343
+  }
 }

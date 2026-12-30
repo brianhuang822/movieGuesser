@@ -12,5 +12,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 3451
+  "id": 3451,
+  "poster": {
+    "file": "Prizzis_honor.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/16/Prizzis_honor.jpg",
+    "width": 254,
+    "height": 392
+  }
 }

@@ -14,5 +14,11 @@
   "languages": 79,
   "wiki": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers",
   "won": false,
-  "id": 3548
+  "id": 3548,
+  "poster": {
+    "file": "Lord_Rings_Two_Towers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Lord_Rings_Two_Towers.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

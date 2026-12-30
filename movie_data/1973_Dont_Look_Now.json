@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Don't_Look_Now",
   "won": false,
   "nominee": false,
-  "id": 6775
+  "id": 6775,
+  "poster": {
+    "file": "Dont_look_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b8/Dont_look_movieposter.jpg",
+    "width": 270,
+    "height": 375
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_–_Part_2",
   "won": false,
   "nominee": false,
-  "id": 5768
+  "id": 5768,
+  "poster": {
+    "file": "Harry_Potter_and_the_Deathly_Hallows_–_Part_2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/df/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2.jpg",
+    "width": 220,
+    "height": 330
+  }
 }

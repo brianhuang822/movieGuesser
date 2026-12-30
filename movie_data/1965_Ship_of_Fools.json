@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 8080
+  "id": 8080,
+  "poster": {
+    "file": "Ship_of_Fools_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Ship_of_Fools_poster.jpg",
+    "width": 255,
+    "height": 391
+  }
 }

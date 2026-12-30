@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Black_Narcissus",
   "won": false,
   "nominee": false,
-  "id": 1138
+  "id": 1138,
+  "poster": {
+    "file": "Blacknar.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Blacknar.jpg",
+    "width": 260,
+    "height": 389
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Searchers",
   "won": false,
   "nominee": false,
-  "id": 1543
+  "id": 1543,
+  "poster": {
+    "file": "SearchersPoster-BillGold.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SearchersPoster-BillGold.jpg/330px-SearchersPoster-BillGold.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

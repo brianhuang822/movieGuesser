@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Long_Good_Friday",
   "won": false,
   "nominee": false,
-  "id": 3140
+  "id": 3140,
+  "poster": {
+    "file": "LongGoodFridayPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/20/LongGoodFridayPoster.jpg",
+    "width": 204,
+    "height": 325
+  }
 }

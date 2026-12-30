@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 4135
+  "id": 4135,
+  "poster": {
+    "file": "Separate_tables.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/43/Separate_tables.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

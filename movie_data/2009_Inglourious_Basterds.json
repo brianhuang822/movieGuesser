@@ -14,5 +14,11 @@
   ],
   "languages": 69,
   "won": false,
-  "id": 3758
+  "id": 3758,
+  "poster": {
+    "file": "Inglourious_Basterds_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c3/Inglourious_Basterds_poster.jpg",
+    "width": 260,
+    "height": 385
+  }
 }

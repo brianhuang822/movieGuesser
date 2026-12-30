@@ -12,5 +12,11 @@
   ],
   "languages": 49,
   "won": true,
-  "id": 7283
+  "id": 7283,
+  "poster": {
+    "file": "Cimarron_(1931_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9e/Cimarron_%281931_film%29_poster.jpg",
+    "width": 253,
+    "height": 393
+  }
 }

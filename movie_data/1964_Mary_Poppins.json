@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": false,
-  "id": 4454
+  "id": 4454,
+  "poster": {
+    "file": "Marypoppins.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/78/Marypoppins.jpg",
+    "width": 250,
+    "height": 380
+  }
 }

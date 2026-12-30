@@ -14,5 +14,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 3699
+  "id": 3699,
+  "poster": {
+    "file": "The_Emigrants_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/21/The_Emigrants_poster.png",
+    "width": 250,
+    "height": 378
+  }
 }

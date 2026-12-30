@@ -14,5 +14,11 @@
   ],
   "languages": 60,
   "won": true,
-  "id": 9058
+  "id": 9058,
+  "poster": {
+    "file": "Argo2012Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Argo2012Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

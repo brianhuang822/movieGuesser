@@ -15,5 +15,11 @@
   ],
   "languages": 54,
   "won": true,
-  "id": 9232
+  "id": 9232,
+  "poster": {
+    "file": "West_Side_Story_1961_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/West_Side_Story_1961_film_poster.jpg/330px-West_Side_Story_1961_film_poster.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

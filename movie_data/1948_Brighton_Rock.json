@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Brighton_Rock_(1948_film)",
   "won": false,
   "nominee": false,
-  "id": 1070
+  "id": 1070,
+  "poster": {
+    "file": "Brighton_Rock.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/60/Brighton_Rock.jpg",
+    "width": 258,
+    "height": 385
+  }
 }

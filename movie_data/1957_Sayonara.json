@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 2726
+  "id": 2726,
+  "poster": {
+    "file": "Sayonara_(1957)_Film_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sayonara_%281957%29_Film_Poster.jpg/330px-Sayonara_%281957%29_Film_Poster.jpg",
+    "width": 330,
+    "height": 491
+  }
 }

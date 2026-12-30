@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 3440
+  "id": 3440,
+  "poster": {
+    "file": "Unmarried_woman.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Unmarried_woman.jpg",
+    "width": 250,
+    "height": 378
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 7084
+  "id": 7084,
+  "poster": {
+    "file": "Peyton_Place_(1957)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Peyton_Place_%281957%29_poster.jpg/330px-Peyton_Place_%281957%29_poster.jpg",
+    "width": 330,
+    "height": 440
+  }
 }

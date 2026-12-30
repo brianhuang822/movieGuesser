@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 5369
+  "id": 5369,
+  "poster": {
+    "file": "King_Richard_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/86/King_Richard_poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 56,
   "won": true,
-  "id": 9942
+  "id": 9942,
+  "poster": {
+    "file": "The_Deer_Hunter_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Deer_Hunter_poster.jpg",
+    "width": 229,
+    "height": 350
+  }
 }

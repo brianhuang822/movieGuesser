@@ -14,5 +14,11 @@
   "languages": 43,
   "wiki": "https://en.wikipedia.org/wiki/F1_(film)",
   "won": false,
-  "id": 8944
+  "id": 8944,
+  "poster": {
+    "file": "F1_(2025_film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/38/F1_%282025_film%29.png",
+    "width": 260,
+    "height": 385
+  }
 }

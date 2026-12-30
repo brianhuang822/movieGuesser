@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 8585
+  "id": 8585,
+  "poster": {
+    "file": "Shanghai_Express_(1932)_original_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Shanghai_Express_%281932%29_original_poster.jpg/330px-Shanghai_Express_%281932%29_original_poster.jpg",
+    "width": 330,
+    "height": 419
+  }
 }

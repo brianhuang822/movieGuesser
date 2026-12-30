@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 3659
+  "id": 3659,
+  "poster": {
+    "file": "Room_(2015_film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/Room_%282015_film%29.png",
+    "width": 260,
+    "height": 385
+  }
 }

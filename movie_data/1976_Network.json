@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 2297
+  "id": 2297,
+  "poster": {
+    "file": "Network_(1976_poster).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Network_%281976_poster%29.png",
+    "width": 275,
+    "height": 362
+  }
 }

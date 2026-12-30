@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War",
   "won": false,
   "nominee": false,
-  "id": 5564
+  "id": 5564,
+  "poster": {
+    "file": "Captain_America_Civil_War_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

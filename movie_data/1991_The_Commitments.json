@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Commitments_(film)",
   "won": false,
   "nominee": false,
-  "id": 6719
+  "id": 6719,
+  "poster": {
+    "file": "The_Commitments_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/38/The_Commitments_poster.png",
+    "width": 250,
+    "height": 371
+  }
 }

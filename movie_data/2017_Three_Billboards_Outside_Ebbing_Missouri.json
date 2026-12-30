@@ -14,5 +14,11 @@
   ],
   "languages": 52,
   "won": false,
-  "id": 6937
+  "id": 6937,
+  "poster": {
+    "file": "Three_Billboards_Outside_Ebbing,_Missouri_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Three_Billboards_Outside_Ebbing%2C_Missouri_poster.png",
+    "width": 220,
+    "height": 326
+  }
 }

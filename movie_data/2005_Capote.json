@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 6031
+  "id": 6031,
+  "poster": {
+    "file": "Capote_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/da/Capote_Poster.jpg",
+    "width": 250,
+    "height": 332
+  }
 }

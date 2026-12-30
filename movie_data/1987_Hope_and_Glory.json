@@ -14,5 +14,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 1300
+  "id": 1300,
+  "poster": {
+    "file": "Hope_and_Glory_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6e/Hope_and_Glory_poster.jpg",
+    "width": 256,
+    "height": 390
+  }
 }

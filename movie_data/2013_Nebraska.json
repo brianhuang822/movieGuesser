@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 6303
+  "id": 6303,
+  "poster": {
+    "file": "Nebraska_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Nebraska_Poster.jpg",
+    "width": 250,
+    "height": 367
+  }
 }

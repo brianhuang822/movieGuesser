@@ -14,5 +14,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 6111
+  "id": 6111,
+  "poster": {
+    "file": "All_That_Jazz.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3b/All_That_Jazz.jpg",
+    "width": 261,
+    "height": 382
+  }
 }

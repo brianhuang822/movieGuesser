@@ -14,5 +14,11 @@
   ],
   "languages": 22,
   "won": false,
-  "id": 1060
+  "id": 1060,
+  "poster": {
+    "file": "Disraeli_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Disraeli_poster.jpg/330px-Disraeli_poster.jpg",
+    "width": 330,
+    "height": 510
+  }
 }

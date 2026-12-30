@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 8773
+  "id": 8773,
+  "poster": {
+    "file": "Suspicion_(1941_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Suspicion_%281941_poster%29.jpg/330px-Suspicion_%281941_poster%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

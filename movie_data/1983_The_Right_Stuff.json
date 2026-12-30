@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 6329
+  "id": 6329,
+  "poster": {
+    "file": "Right_stuff_ver1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d4/Right_stuff_ver1.jpg",
+    "width": 253,
+    "height": 392
+  }
 }

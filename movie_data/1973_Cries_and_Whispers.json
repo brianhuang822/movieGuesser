@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 9548
+  "id": 9548,
+  "poster": {
+    "file": "Criesandwhispers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Criesandwhispers.jpg",
+    "width": 273,
+    "height": 364
+  }
 }

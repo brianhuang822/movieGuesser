@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 8724
+  "id": 8724,
+  "poster": {
+    "file": "Ford_v._Ferrari_(2019_film_poster).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a4/Ford_v._Ferrari_%282019_film_poster%29.png",
+    "width": 240,
+    "height": 356
+  }
 }

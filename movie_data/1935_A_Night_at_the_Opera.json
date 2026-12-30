@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(film)",
   "won": false,
   "nominee": false,
-  "id": 5718
+  "id": 5718,
+  "poster": {
+    "file": "A_Night_at_the_Opera_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/A_Night_at_the_Opera_film_poster.jpg/330px-A_Night_at_the_Opera_film_poster.jpg",
+    "width": 330,
+    "height": 404
+  }
 }

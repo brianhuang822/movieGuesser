@@ -12,5 +12,11 @@
   ],
   "languages": 37,
   "won": false,
-  "id": 2926
+  "id": 2926,
+  "poster": {
+    "file": "Philomena_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/25/Philomena_poster.jpg/330px-Philomena_poster.jpg",
+    "width": 330,
+    "height": 248
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 2746
+  "id": 2746,
+  "poster": {
+    "file": "The-piano-poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/90/The-piano-poster.jpg",
+    "width": 262,
+    "height": 381
+  }
 }

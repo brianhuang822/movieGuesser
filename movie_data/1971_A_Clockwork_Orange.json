@@ -14,5 +14,11 @@
   ],
   "languages": 60,
   "won": false,
-  "id": 7205
+  "id": 7205,
+  "poster": {
+    "file": "A_Clockwork_Orange_(1971).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/73/A_Clockwork_Orange_%281971%29.png",
+    "width": 260,
+    "height": 385
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 3801
+  "id": 3801,
+  "poster": {
+    "file": "Judgment_at_Nuremberg_(1961_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Judgment_at_Nuremberg_%281961_film_poster%29.jpg/330px-Judgment_at_Nuremberg_%281961_film_poster%29.jpg",
+    "width": 330,
+    "height": 502
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": false,
-  "id": 5405
+  "id": 5405,
+  "poster": {
+    "file": "Silver_Linings_Playbook_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/Silver_Linings_Playbook_Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

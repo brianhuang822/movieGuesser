@@ -14,5 +14,11 @@
   ],
   "languages": 22,
   "won": false,
-  "id": 2641
+  "id": 2641,
+  "poster": {
+    "file": "Rachel,_Rachel_(1968)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2f/Rachel%2C_Rachel_%281968%29_poster.jpg",
+    "width": 254,
+    "height": 388
+  }
 }

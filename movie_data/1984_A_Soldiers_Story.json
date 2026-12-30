@@ -12,5 +12,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 2016
+  "id": 2016,
+  "poster": {
+    "file": "Soldiers_story_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/06/Soldiers_story_poster.jpg",
+    "width": 254,
+    "height": 392
+  }
 }

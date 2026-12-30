@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 2071
+  "id": 2071,
+  "poster": {
+    "file": "Defiant_Ones_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/24/Defiant_Ones_poster.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 7613
+  "id": 7613,
+  "poster": {
+    "file": "Mississippi_Burning.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Mississippi_Burning.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

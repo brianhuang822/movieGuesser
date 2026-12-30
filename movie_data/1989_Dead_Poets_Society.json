@@ -11,5 +11,11 @@
   ],
   "languages": 72,
   "won": false,
-  "id": 5561
+  "id": 5561,
+  "poster": {
+    "file": "Dead_poets_society.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/86/Dead_poets_society.png",
+    "width": 261,
+    "height": 385
+  }
 }

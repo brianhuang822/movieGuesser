@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": true,
-  "id": 9949
+  "id": 9949,
+  "poster": {
+    "file": "From_Here_to_Eternity_(1953_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/From_Here_to_Eternity_%281953_poster%29.jpg/330px-From_Here_to_Eternity_%281953_poster%29.jpg",
+    "width": 330,
+    "height": 488
+  }
 }

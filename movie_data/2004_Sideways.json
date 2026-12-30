@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 3397
+  "id": 3397,
+  "poster": {
+    "file": "Sideways_poster.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/ff/Sideways_poster.JPG",
+    "width": 220,
+    "height": 334
+  }
 }

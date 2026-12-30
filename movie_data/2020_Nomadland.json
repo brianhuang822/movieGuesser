@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": true,
-  "id": 9398
+  "id": 9398,
+  "poster": {
+    "file": "Nomadland_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a5/Nomadland_poster.jpeg",
+    "width": 258,
+    "height": 387
+  }
 }

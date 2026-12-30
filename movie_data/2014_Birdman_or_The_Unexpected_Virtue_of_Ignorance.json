@@ -14,5 +14,11 @@
   ],
   "languages": 67,
   "won": true,
-  "id": 8816
+  "id": 8816,
+  "poster": {
+    "file": "Birdman_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/63/Birdman_poster.png",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 59,
   "won": true,
-  "id": 7454
+  "id": 7454,
+  "poster": {
+    "file": "The_Last_Emperor_filmposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e5/The_Last_Emperor_filmposter.jpg",
+    "width": 263,
+    "height": 378
+  }
 }

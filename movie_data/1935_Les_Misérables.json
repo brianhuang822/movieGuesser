@@ -11,5 +11,11 @@
   "languages": 14,
   "wiki": "https://en.wikipedia.org/wiki/Les_Misérables_(1935_film)",
   "won": false,
-  "id": 5859
+  "id": 5859,
+  "poster": {
+    "file": "Les_Misérables_(1935_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/90/Les_Mis%C3%A9rables_%281935_film%29_poster.jpg",
+    "width": 198,
+    "height": 503
+  }
 }

@@ -12,5 +12,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 5483
+  "id": 5483,
+  "poster": {
+    "file": "Alibiposter.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alibiposter.jpg/330px-Alibiposter.jpg",
+    "width": 330,
+    "height": 490
+  }
 }

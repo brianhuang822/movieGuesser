@@ -14,5 +14,11 @@
   ],
   "languages": 73,
   "won": true,
-  "id": 8167
+  "id": 8167,
+  "poster": {
+    "file": "Braveheart_film_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e1/Braveheart_film_poster.png",
+    "width": 259,
+    "height": 385
+  }
 }

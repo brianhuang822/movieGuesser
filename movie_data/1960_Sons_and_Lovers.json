@@ -14,5 +14,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 9424
+  "id": 9424,
+  "poster": {
+    "file": "Sons_and_Lovers_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/57/Sons_and_Lovers_poster.jpg",
+    "width": 200,
+    "height": 305
+  }
 }

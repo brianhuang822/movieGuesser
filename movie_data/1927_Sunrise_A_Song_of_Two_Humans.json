@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Sunrise:_A_Song_of_Two_Humans",
   "won": false,
   "nominee": false,
-  "id": 1973
+  "id": 1973,
+  "poster": {
+    "file": "Sunrise_-_A_Song_of_Two_Humans.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sunrise_-_A_Song_of_Two_Humans.jpg/330px-Sunrise_-_A_Song_of_Two_Humans.jpg",
+    "width": 330,
+    "height": 520
+  }
 }

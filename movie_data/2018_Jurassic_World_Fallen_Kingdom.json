@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Jurassic_World:_Fallen_Kingdom",
   "won": false,
   "nominee": false,
-  "id": 1089
+  "id": 1089,
+  "poster": {
+    "file": "Jurassic_World_Fallen_Kingdom.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Jurassic_World_Fallen_Kingdom.png",
+    "width": 258,
+    "height": 388
+  }
 }

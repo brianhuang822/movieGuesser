@@ -14,5 +14,11 @@
   ],
   "languages": 17,
   "won": false,
-  "id": 9535
+  "id": 9535,
+  "poster": {
+    "file": "Ruggles_of_Red_Cap_(1935_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ruggles_of_Red_Cap_%281935_poster%29.jpg/330px-Ruggles_of_Red_Cap_%281935_poster%29.jpg",
+    "width": 330,
+    "height": 498
+  }
 }

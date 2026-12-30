@@ -14,5 +14,11 @@
   ],
   "languages": 85,
   "won": true,
-  "id": 7002
+  "id": 7002,
+  "poster": {
+    "file": "Slumdog_Millionaire_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Slumdog_Millionaire_poster.png",
+    "width": 250,
+    "height": 187
+  }
 }

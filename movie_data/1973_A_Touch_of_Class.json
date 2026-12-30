@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 2244
+  "id": 2244,
+  "poster": {
+    "file": "A_Touch_of_Class_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/36/A_Touch_of_Class_film_poster.jpg",
+    "width": 261,
+    "height": 382
+  }
 }

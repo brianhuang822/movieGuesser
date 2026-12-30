@@ -13,5 +13,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 9927
+  "id": 9927,
+  "poster": {
+    "file": "The-Private-Life-of-Henry-VIII_-1933.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/The-Private-Life-of-Henry-VIII_-1933.jpg",
+    "width": 198,
+    "height": 503
+  }
 }

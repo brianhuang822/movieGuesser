@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 4960
+  "id": 4960,
+  "poster": {
+    "file": "Sense_and_sensibility.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Sense_and_sensibility.jpg",
+    "width": 250,
+    "height": 368
+  }
 }

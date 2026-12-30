@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 5578
+  "id": 5578,
+  "poster": {
+    "file": "Here_Comes_Mr._Jordan_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d1/Here_Comes_Mr._Jordan_poster.jpg",
+    "width": 250,
+    "height": 388
+  }
 }

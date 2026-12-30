@@ -12,5 +12,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 4554
+  "id": 4554,
+  "poster": {
+    "file": "Captain_Phillips_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a8/Captain_Phillips_Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 2291
+  "id": 2291,
+  "poster": {
+    "file": "I_Am_a_Fugitive_from_a_Chain_Gang_(1932_poster_-_retouched).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/I_Am_a_Fugitive_from_a_Chain_Gang_%281932_poster_-_retouched%29.png/330px-I_Am_a_Fugitive_from_a_Chain_Gang_%281932_poster_-_retouched%29.png",
+    "width": 330,
+    "height": 494
+  }
 }

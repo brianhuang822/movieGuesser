@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 5472
+  "id": 5472,
+  "poster": {
+    "file": "Lost_Horizon_(1937_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Lost_Horizon_%281937_film_poster%29.jpg/330px-Lost_Horizon_%281937_film_poster%29.jpg",
+    "width": 330,
+    "height": 494
+  }
 }

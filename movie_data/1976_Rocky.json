@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": true,
-  "id": 9944
+  "id": 9944,
+  "poster": {
+    "file": "Rocky_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Rocky_poster.jpg",
+    "width": 260,
+    "height": 383
+  }
 }

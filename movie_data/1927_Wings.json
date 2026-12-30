@@ -14,5 +14,11 @@
   ],
   "languages": 53,
   "won": true,
-  "id": 6548
+  "id": 6548,
+  "poster": {
+    "file": "Wings_(1927)_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wings_%281927%29_poster.jpg/330px-Wings_%281927%29_poster.jpg",
+    "width": 330,
+    "height": 412
+  }
 }

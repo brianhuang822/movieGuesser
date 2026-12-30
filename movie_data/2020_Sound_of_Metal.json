@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 7108
+  "id": 7108,
+  "poster": {
+    "file": "Sound_of_Metal_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/11/Sound_of_Metal_poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

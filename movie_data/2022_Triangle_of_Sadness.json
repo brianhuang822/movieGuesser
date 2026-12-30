@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 4295
+  "id": 4295,
+  "poster": {
+    "file": "TriangleOfSadness2022Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/TriangleOfSadness2022Poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

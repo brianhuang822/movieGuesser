@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 5169
+  "id": 5169,
+  "poster": {
+    "file": "The-Philadelphia-Story-(1940).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/The-Philadelphia-Story-%281940%29.jpg/330px-The-Philadelphia-Story-%281940%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

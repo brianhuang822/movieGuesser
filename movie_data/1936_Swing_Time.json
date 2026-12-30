@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Swing_Time_(film)",
   "won": false,
   "nominee": false,
-  "id": 6135
+  "id": 6135,
+  "poster": {
+    "file": "Swing_Time_(1936_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Swing_Time_%281936_poster%29.jpg/330px-Swing_Time_%281936_poster%29.jpg",
+    "width": 330,
+    "height": 488
+  }
 }

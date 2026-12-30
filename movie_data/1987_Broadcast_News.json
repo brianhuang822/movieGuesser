@@ -13,5 +13,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 2365
+  "id": 2365,
+  "poster": {
+    "file": "Broadcast_News.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/59/Broadcast_News.jpg",
+    "width": 255,
+    "height": 390
+  }
 }

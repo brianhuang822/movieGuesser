@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 5315
+  "id": 5315,
+  "poster": {
+    "file": "Dodsworth_(1935_poster).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dodsworth_%281935_poster%29.jpeg/330px-Dodsworth_%281935_poster%29.jpeg",
+    "width": 330,
+    "height": 490
+  }
 }

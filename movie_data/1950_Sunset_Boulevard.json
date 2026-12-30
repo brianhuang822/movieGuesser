@@ -14,5 +14,11 @@
   ],
   "languages": 52,
   "won": false,
-  "id": 4059
+  "id": 4059,
+  "poster": {
+    "file": "Sunset_Boulevard_(1950_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Sunset_Boulevard_%281950_poster%29.jpg/330px-Sunset_Boulevard_%281950_poster%29.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

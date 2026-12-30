@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 1485
+  "id": 1485,
+  "poster": {
+    "file": "The_Fugitive_movie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c7/The_Fugitive_movie.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

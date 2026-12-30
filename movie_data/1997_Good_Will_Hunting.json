@@ -14,5 +14,11 @@
   ],
   "languages": 58,
   "won": false,
-  "id": 1102
+  "id": 1102,
+  "poster": {
+    "file": "Good_Will_Hunting.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/52/Good_Will_Hunting.png",
+    "width": 255,
+    "height": 389
+  }
 }

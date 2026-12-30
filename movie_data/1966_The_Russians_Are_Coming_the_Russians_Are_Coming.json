@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 9826
+  "id": 9826,
+  "poster": {
+    "file": "Russians_are_coming.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Russians_are_coming.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

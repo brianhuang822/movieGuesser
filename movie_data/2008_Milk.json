@@ -14,5 +14,11 @@
   ],
   "languages": 55,
   "won": false,
-  "id": 8832
+  "id": 8832,
+  "poster": {
+    "file": "Milkposter08.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/02/Milkposter08.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

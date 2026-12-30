@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 9833
+  "id": 9833,
+  "poster": {
+    "file": "Boyhood_(2014).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Boyhood_%282014%29.png",
+    "width": 250,
+    "height": 370
+  }
 }

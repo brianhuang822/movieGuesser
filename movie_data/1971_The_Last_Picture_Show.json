@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 4187
+  "id": 4187,
+  "poster": {
+    "file": "The_Last_Picture_Show_(movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Last_Picture_Show_%28movie_poster%29.jpg",
+    "width": 232,
+    "height": 358
+  }
 }

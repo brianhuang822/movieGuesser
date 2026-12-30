@@ -14,5 +14,11 @@
   ],
   "languages": 67,
   "won": false,
-  "id": 7187
+  "id": 7187,
+  "poster": {
+    "file": "Black_Swan_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/68/Black_Swan_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

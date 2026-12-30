@@ -14,5 +14,11 @@
   "languages": 74,
   "wiki": "https://en.wikipedia.org/wiki/The_Godfather_Part_II",
   "won": true,
-  "id": 8283
+  "id": 8283,
+  "poster": {
+    "file": "Godfather_part_ii.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg",
+    "width": 220,
+    "height": 331
+  }
 }

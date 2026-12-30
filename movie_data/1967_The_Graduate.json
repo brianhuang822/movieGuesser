@@ -13,5 +13,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 3496
+  "id": 3496,
+  "poster": {
+    "file": "Graduateposter67.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Graduateposter67.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

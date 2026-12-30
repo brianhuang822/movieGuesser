@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": true,
-  "id": 9251
+  "id": 9251,
+  "poster": {
+    "file": "My_fair_lady_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d5/My_fair_lady_poster.jpg",
+    "width": 250,
+    "height": 375
+  }
 }

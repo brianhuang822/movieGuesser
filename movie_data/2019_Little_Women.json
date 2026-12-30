@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 4343
+  "id": 4343,
+  "poster": {
+    "file": "Little_Women_(2019_film).jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9d/Little_Women_%282019_film%29.jpeg",
+    "width": 250,
+    "height": 371
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 6939
+  "id": 6939,
+  "poster": {
+    "file": "West_Side_Story_2021_Official_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/West_Side_Story_2021_Official_Poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

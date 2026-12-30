@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War",
   "won": false,
   "nominee": false,
-  "id": 9795
+  "id": 9795,
+  "poster": {
+    "file": "Avengers_Infinity_War_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

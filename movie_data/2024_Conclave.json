@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 3212
+  "id": 3212,
+  "poster": {
+    "file": "Conclave_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Conclave_film_poster.jpg",
+    "width": 255,
+    "height": 378
+  }
 }

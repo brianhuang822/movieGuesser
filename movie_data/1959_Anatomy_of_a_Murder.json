@@ -14,5 +14,11 @@
   ],
   "languages": 39,
   "won": false,
-  "id": 1551
+  "id": 1551,
+  "poster": {
+    "file": "AnatomyMurder2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/AnatomyMurder2.jpg/330px-AnatomyMurder2.jpg",
+    "width": 330,
+    "height": 489
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 35,
   "won": false,
-  "id": 2749
+  "id": 2749,
+  "poster": {
+    "file": "Winters_bone_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6f/Winters_bone_poster.jpg",
+    "width": 250,
+    "height": 370
+  }
 }

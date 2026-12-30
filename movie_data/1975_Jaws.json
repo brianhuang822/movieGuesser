@@ -14,5 +14,11 @@
   ],
   "languages": 64,
   "won": false,
-  "id": 4637
+  "id": 4637,
+  "poster": {
+    "file": "Jaws_movie_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jaws_movie_poster.jpg/330px-Jaws_movie_poster.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

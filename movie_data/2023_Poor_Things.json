@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 7299
+  "id": 7299,
+  "poster": {
+    "file": "Poor_Things_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f3/Poor_Things_poster.jpg",
+    "width": 255,
+    "height": 378
+  }
 }

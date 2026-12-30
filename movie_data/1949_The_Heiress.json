@@ -13,5 +13,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 9008
+  "id": 9008,
+  "poster": {
+    "file": "The_Heiress_(1949_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/The_Heiress_%281949_poster%29.jpg/330px-The_Heiress_%281949_poster%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 65,
   "won": true,
-  "id": 3161
+  "id": 3161,
+  "poster": {
+    "file": "The_English_Patient_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/The_English_Patient_Poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

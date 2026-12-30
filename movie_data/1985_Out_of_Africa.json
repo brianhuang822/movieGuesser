@@ -13,5 +13,11 @@
   ],
   "languages": 56,
   "won": true,
-  "id": 6841
+  "id": 6841,
+  "poster": {
+    "file": "Out_of_Africa_(1985).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d8/Out_of_Africa_%281985%29.jpg",
+    "width": 254,
+    "height": 393
+  }
 }

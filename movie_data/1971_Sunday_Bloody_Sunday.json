@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Sunday_Bloody_Sunday_(film)",
   "won": false,
   "nominee": false,
-  "id": 6038
+  "id": 6038,
+  "poster": {
+    "file": "Sundaybloodysunday.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c9/Sundaybloodysunday.jpg",
+    "width": 256,
+    "height": 388
+  }
 }

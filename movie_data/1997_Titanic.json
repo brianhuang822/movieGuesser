@@ -14,5 +14,11 @@
   ],
   "languages": 119,
   "won": true,
-  "id": 5878
+  "id": 5878,
+  "poster": {
+    "file": "Titanic_(1997_film)_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/18/Titanic_%281997_film%29_poster.png",
+    "width": 259,
+    "height": 386
+  }
 }

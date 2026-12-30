@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": true,
-  "id": 8956
+  "id": 8956,
+  "poster": {
+    "file": "OrdinaryPeople.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/88/OrdinaryPeople.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

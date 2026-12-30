@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 4555
+  "id": 4555,
+  "poster": {
+    "file": "TrialChicago7poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c2/TrialChicago7poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

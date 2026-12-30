@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 6157
+  "id": 6157,
+  "poster": {
+    "file": "Redsposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/26/Redsposter.jpg",
+    "width": 263,
+    "height": 378
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 40,
   "won": false,
-  "id": 2529
+  "id": 2529,
+  "poster": {
+    "file": "The_Power_of_the_Dog_(film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6d/The_Power_of_the_Dog_%28film%29.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Zootopia_2",
   "won": false,
   "nominee": false,
-  "id": 1226
+  "id": 1226,
+  "poster": {
+    "file": "Zootopia_2_(2025_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Zootopia_2_%282025_film%29.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

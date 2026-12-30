@@ -14,5 +14,11 @@
   ],
   "languages": 72,
   "won": true,
-  "id": 2844
+  "id": 2844,
+  "poster": {
+    "file": "The_King's_Speech_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4a/The_King%27s_Speech_poster.jpg",
+    "width": 260,
+    "height": 195
+  }
 }

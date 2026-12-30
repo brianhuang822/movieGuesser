@@ -14,5 +14,11 @@
   ],
   "languages": 65,
   "won": true,
-  "id": 5294
+  "id": 5294,
+  "poster": {
+    "file": "American_Beauty_1999_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9a/American_Beauty_1999_film_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

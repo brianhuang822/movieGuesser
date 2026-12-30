@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 6219
+  "id": 6219,
+  "poster": {
+    "file": "Poster_lady_336.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/38/Poster_lady_336.jpg",
+    "width": 265,
+    "height": 374
+  }
 }

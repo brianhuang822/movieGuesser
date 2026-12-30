@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 7981
+  "id": 7981,
+  "poster": {
+    "file": "Coal_miners_daughter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/05/Coal_miners_daughter.jpg",
+    "width": 200,
+    "height": 300
+  }
 }

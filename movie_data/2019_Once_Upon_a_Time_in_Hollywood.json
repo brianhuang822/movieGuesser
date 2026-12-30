@@ -14,5 +14,11 @@
   ],
   "languages": 63,
   "won": false,
-  "id": 2727
+  "id": 2727,
+  "poster": {
+    "file": "Once_Upon_a_Time_in_Hollywood_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a6/Once_Upon_a_Time_in_Hollywood_poster.png",
+    "width": 259,
+    "height": 384
+  }
 }

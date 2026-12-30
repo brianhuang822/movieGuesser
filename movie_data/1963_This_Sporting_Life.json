@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/This_Sporting_Life",
   "won": false,
   "nominee": false,
-  "id": 1989
+  "id": 1989,
+  "poster": {
+    "file": "Sporting-life-poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Sporting-life-poster.jpg",
+    "width": 220,
+    "height": 303
+  }
 }

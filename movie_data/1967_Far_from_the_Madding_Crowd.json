@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd_(1967_film)",
   "won": false,
   "nominee": false,
-  "id": 9413
+  "id": 9413,
+  "poster": {
+    "file": "Far_from_the_Madding_Crowd_(1967_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Far_from_the_Madding_Crowd_%281967_film%29_poster.jpg",
+    "width": 256,
+    "height": 389
+  }
 }

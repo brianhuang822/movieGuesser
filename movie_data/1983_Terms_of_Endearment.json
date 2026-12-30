@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": true,
-  "id": 3067
+  "id": 3067,
+  "poster": {
+    "file": "Terms_of_endearment.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e9/Terms_of_endearment.png",
+    "width": 259,
+    "height": 385
+  }
 }

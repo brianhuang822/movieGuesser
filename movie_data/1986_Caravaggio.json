@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Caravaggio_(1986_film)",
   "won": false,
   "nominee": false,
-  "id": 6721
+  "id": 6721,
+  "poster": {
+    "file": "Caravaggio_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/31/Caravaggio_poster.jpg",
+    "width": 231,
+    "height": 304
+  }
 }

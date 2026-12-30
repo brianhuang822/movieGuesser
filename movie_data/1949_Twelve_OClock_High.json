@@ -11,5 +11,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 3057
+  "id": 3057,
+  "poster": {
+    "file": "Twelve_O'Clock_High_(1949_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Twelve_O%27Clock_High_%281949_poster%29.jpg/330px-Twelve_O%27Clock_High_%281949_poster%29.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

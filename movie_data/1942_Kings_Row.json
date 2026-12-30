@@ -14,5 +14,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 9737
+  "id": 9737,
+  "poster": {
+    "file": "Kingsrow_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/83/Kingsrow_movieposter.jpg",
+    "width": 260,
+    "height": 383
+  }
 }

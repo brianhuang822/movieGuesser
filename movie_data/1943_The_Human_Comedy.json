@@ -12,5 +12,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 3214
+  "id": 3214,
+  "poster": {
+    "file": "The-human-comedy-1943.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2d/The-human-comedy-1943.jpg/330px-The-human-comedy-1943.jpg",
+    "width": 330,
+    "height": 252
+  }
 }

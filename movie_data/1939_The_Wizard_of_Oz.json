@@ -14,5 +14,11 @@
   ],
   "languages": 55,
   "won": false,
-  "id": 1027
+  "id": 1027,
+  "poster": {
+    "file": "Wizard_of_oz_movie_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wizard_of_oz_movie_poster.jpg/330px-Wizard_of_oz_movie_poster.jpg",
+    "width": 330,
+    "height": 494
+  }
 }

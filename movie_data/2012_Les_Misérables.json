@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": false,
-  "id": 1824
+  "id": 1824,
+  "poster": {
+    "file": "Les-miserables-movie-poster1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Les-miserables-movie-poster1.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

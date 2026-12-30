@@ -14,5 +14,11 @@
   ],
   "languages": 26,
   "won": false,
-  "id": 1204
+  "id": 1204,
+  "poster": {
+    "file": "The_Story_of_Louis_Pasteur_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b2/The_Story_of_Louis_Pasteur_poster.jpg",
+    "width": 256,
+    "height": 387
+  }
 }

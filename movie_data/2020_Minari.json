@@ -14,5 +14,11 @@
   ],
   "languages": 33,
   "won": false,
-  "id": 7568
+  "id": 7568,
+  "poster": {
+    "file": "Minari_(film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8a/Minari_%28film%29.png",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 6880
+  "id": 6880,
+  "poster": {
+    "file": "Miracle_on_34th_Street_(1947_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Miracle_on_34th_Street_%281947_film_poster%29.jpg/330px-Miracle_on_34th_Street_%281947_film_poster%29.jpg",
+    "width": 330,
+    "height": 506
+  }
 }

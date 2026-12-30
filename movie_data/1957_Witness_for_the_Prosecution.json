@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 6397
+  "id": 6397,
+  "poster": {
+    "file": "Witness_for_the_Prosecution_(1957_film)_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Witness_for_the_Prosecution_%281957_film%29_poster.jpg",
+    "width": 220,
+    "height": 336
+  }
 }

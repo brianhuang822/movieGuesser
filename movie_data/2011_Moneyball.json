@@ -13,5 +13,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 3634
+  "id": 3634,
+  "poster": {
+    "file": "Moneyball_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2e/Moneyball_Poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

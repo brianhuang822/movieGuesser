@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": true,
-  "id": 4565
+  "id": 4565,
+  "poster": {
+    "file": "Coda_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/89/Coda_poster.jpeg",
+    "width": 258,
+    "height": 387
+  }
 }

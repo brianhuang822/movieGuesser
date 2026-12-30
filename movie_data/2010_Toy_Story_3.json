@@ -14,5 +14,11 @@
   ],
   "languages": 78,
   "won": false,
-  "id": 5889
+  "id": 5889,
+  "poster": {
+    "file": "Toy_Story_3_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/69/Toy_Story_3_poster.jpg",
+    "width": 259,
+    "height": 384
+  }
 }

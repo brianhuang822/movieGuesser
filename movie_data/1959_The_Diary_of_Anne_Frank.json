@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 7122
+  "id": 7122,
+  "poster": {
+    "file": "Diary_anne_frank.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cf/Diary_anne_frank.jpg",
+    "width": 254,
+    "height": 390
+  }
 }

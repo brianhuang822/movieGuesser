@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Zulu_(1964_film)",
   "won": false,
   "nominee": false,
-  "id": 5053
+  "id": 5053,
+  "poster": {
+    "file": "Zulu_film_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/97/Zulu_film_poster.jpg/330px-Zulu_film_poster.jpg",
+    "width": 330,
+    "height": 248
+  }
 }

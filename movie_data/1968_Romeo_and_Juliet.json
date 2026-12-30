@@ -14,5 +14,11 @@
   ],
   "languages": 41,
   "won": false,
-  "id": 2000
+  "id": 2000,
+  "poster": {
+    "file": "Romeo_and_Juliet_1968_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bc/Romeo_and_Juliet_1968_film_poster.jpg",
+    "width": 257,
+    "height": 387
+  }
 }

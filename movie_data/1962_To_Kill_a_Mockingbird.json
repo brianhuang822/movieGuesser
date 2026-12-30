@@ -14,5 +14,11 @@
   ],
   "languages": 51,
   "won": false,
-  "id": 9761
+  "id": 9761,
+  "poster": {
+    "file": "To_Kill_a_Mockingbird_(1963_US_theatrical_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/To_Kill_a_Mockingbird_%281963_US_theatrical_poster%29.jpg/330px-To_Kill_a_Mockingbird_%281963_US_theatrical_poster%29.jpg",
+    "width": 330,
+    "height": 510
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 21,
   "won": false,
-  "id": 5646
+  "id": 5646,
+  "poster": {
+    "file": "Arrowsmith_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Arrowsmith_poster.jpg/330px-Arrowsmith_poster.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 9214
+  "id": 9214,
+  "poster": {
+    "file": "Elmer_Gantry_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/82/Elmer_Gantry_poster.jpg",
+    "width": 259,
+    "height": 389
+  }
 }

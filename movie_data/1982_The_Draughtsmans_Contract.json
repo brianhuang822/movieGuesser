@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Draughtsman's_Contract",
   "won": false,
   "nominee": false,
-  "id": 2621
+  "id": 2621,
+  "poster": {
+    "file": "The_Draughtsman's_Contract_theatrical_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f5/The_Draughtsman%27s_Contract_theatrical_poster.png",
+    "width": 320,
+    "height": 242
+  }
 }

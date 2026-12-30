@@ -13,5 +13,11 @@
   ],
   "languages": 27,
   "won": false,
-  "id": 1053
+  "id": 1053,
+  "poster": {
+    "file": "Becket_Poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/ce/Becket_Poster.jpeg",
+    "width": 255,
+    "height": 391
+  }
 }

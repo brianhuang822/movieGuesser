@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi",
   "won": false,
   "nominee": false,
-  "id": 1319
+  "id": 1319,
+  "poster": {
+    "file": "Star_Wars_The_Last_Jedi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/7f/Star_Wars_The_Last_Jedi.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -13,5 +13,11 @@
   ],
   "languages": 52,
   "won": true,
-  "id": 1593
+  "id": 1593,
+  "poster": {
+    "file": "Broadway_Melody_poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Broadway_Melody_poster.jpg/330px-Broadway_Melody_poster.jpg",
+    "width": 330,
+    "height": 496
+  }
 }

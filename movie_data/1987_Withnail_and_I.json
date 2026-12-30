@@ -14,5 +14,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Withnail_and_I",
   "won": false,
   "nominee": false,
-  "id": 1228
+  "id": 1228,
+  "poster": {
+    "file": "Withnail_and_i_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fe/Withnail_and_i_poster.jpg",
+    "width": 265,
+    "height": 392
+  }
 }

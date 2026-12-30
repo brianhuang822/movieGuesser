@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker",
   "won": false,
   "nominee": false,
-  "id": 7618
+  "id": 7618,
+  "poster": {
+    "file": "Star_Wars_The_Rise_of_Skywalker_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/af/Star_Wars_The_Rise_of_Skywalker_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

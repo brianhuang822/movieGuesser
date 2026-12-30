@@ -13,5 +13,11 @@
   "wiki": "https://en.wikipedia.org/wiki/A_Hard_Day's_Night_(film)",
   "won": false,
   "nominee": false,
-  "id": 5874
+  "id": 5874,
+  "poster": {
+    "file": "A_Hard_Days_night_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/47/A_Hard_Days_night_movieposter.jpg",
+    "width": 329,
+    "height": 250
+  }
 }

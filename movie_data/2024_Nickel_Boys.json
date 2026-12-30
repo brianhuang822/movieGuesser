@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 4460
+  "id": 4460,
+  "poster": {
+    "file": "Nickel_Boys_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/1d/Nickel_Boys_film_poster.jpg",
+    "width": 256,
+    "height": 390
+  }
 }

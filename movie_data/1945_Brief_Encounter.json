@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Brief_Encounter",
   "won": false,
   "nominee": false,
-  "id": 9889
+  "id": 9889,
+  "poster": {
+    "file": "BriefEncounterPoster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3a/BriefEncounterPoster.jpg",
+    "width": 228,
+    "height": 350
+  }
 }

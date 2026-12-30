@@ -13,5 +13,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 1809
+  "id": 1809,
+  "poster": {
+    "file": "Original_movie_poster_for_the_film_The_Longest_Day.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/79/Original_movie_poster_for_the_film_The_Longest_Day.jpg",
+    "width": 193,
+    "height": 292
+  }
 }

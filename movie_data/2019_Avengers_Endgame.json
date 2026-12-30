@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Avengers:_Endgame",
   "won": false,
   "nominee": false,
-  "id": 2471
+  "id": 2471,
+  "poster": {
+    "file": "Avengers_Endgame_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

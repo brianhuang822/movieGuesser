@@ -14,5 +14,11 @@
   ],
   "languages": 43,
   "won": false,
-  "id": 9563
+  "id": 9563,
+  "poster": {
+    "file": "American_graffiti_ver1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e6/American_graffiti_ver1.jpg",
+    "width": 250,
+    "height": 369
+  }
 }

@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/My_Beautiful_Laundrette",
   "won": false,
   "nominee": false,
-  "id": 4290
+  "id": 4290,
+  "poster": {
+    "file": "My_Beautiful_Laundrette_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/My_Beautiful_Laundrette_Poster.jpg",
+    "width": 181,
+    "height": 550
+  }
 }

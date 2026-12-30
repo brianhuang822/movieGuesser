@@ -14,5 +14,11 @@
   ],
   "languages": 48,
   "won": false,
-  "id": 1757
+  "id": 1757,
+  "poster": {
+    "file": "Bonnie_and_Clyde_(1967_teaser_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bonnie_and_Clyde_%281967_teaser_poster%29.jpg/330px-Bonnie_and_Clyde_%281967_teaser_poster%29.jpg",
+    "width": 330,
+    "height": 497
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 67,
   "won": false,
-  "id": 2711
+  "id": 2711,
+  "poster": {
+    "file": "La_La_Land_(film).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png",
+    "width": 260,
+    "height": 385
+  }
 }

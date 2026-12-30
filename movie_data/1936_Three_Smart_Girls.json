@@ -14,5 +14,11 @@
   ],
   "languages": 16,
   "won": false,
-  "id": 4899
+  "id": 4899,
+  "poster": {
+    "file": "Three_Smart_Girls_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a0/Three_Smart_Girls_Poster.jpg/330px-Three_Smart_Girls_Poster.jpg",
+    "width": 330,
+    "height": 260
+  }
 }

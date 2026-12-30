@@ -14,5 +14,11 @@
   ],
   "languages": 57,
   "won": false,
-  "id": 1721
+  "id": 1721,
+  "poster": {
+    "file": "District_nine_ver2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/District_nine_ver2.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 3569
+  "id": 3569,
+  "poster": {
+    "file": "Missing_1982_film.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Missing_1982_film.jpg",
+    "width": 252,
+    "height": 395
+  }
 }

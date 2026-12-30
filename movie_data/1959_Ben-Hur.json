@@ -14,5 +14,11 @@
   ],
   "languages": 70,
   "won": true,
-  "id": 2350
+  "id": 2350,
+  "poster": {
+    "file": "Ben_Hur_1959_film_Poster.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ben_Hur_1959_film_Poster.jpg/330px-Ben_Hur_1959_film_Poster.jpg",
+    "width": 330,
+    "height": 518
+  }
 }

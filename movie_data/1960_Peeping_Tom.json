@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Peeping_Tom_(1960_film)",
   "won": false,
   "nominee": false,
-  "id": 9593
+  "id": 9593,
+  "poster": {
+    "file": "Peepingtomposter.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Peepingtomposter.jpg/330px-Peepingtomposter.jpg",
+    "width": 330,
+    "height": 492
+  }
 }

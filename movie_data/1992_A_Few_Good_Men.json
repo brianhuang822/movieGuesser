@@ -14,5 +14,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 3554
+  "id": 3554,
+  "poster": {
+    "file": "A_Few_Good_Men_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/45/A_Few_Good_Men_poster.jpg",
+    "width": 248,
+    "height": 367
+  }
 }

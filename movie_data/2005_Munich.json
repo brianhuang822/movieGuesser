@@ -14,5 +14,11 @@
   ],
   "languages": 54,
   "won": false,
-  "id": 9235
+  "id": 9235,
+  "poster": {
+    "file": "Munich_1_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/08/Munich_1_Poster.jpg",
+    "width": 236,
+    "height": 350
+  }
 }

@@ -15,5 +15,11 @@
   ],
   "languages": 34,
   "won": false,
-  "id": 9188
+  "id": 9188,
+  "poster": {
+    "file": "The_Red_Shoes_(1948_movie_poster).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/The_Red_Shoes_%281948_movie_poster%29.jpg",
+    "width": 260,
+    "height": 396
+  }
 }

@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Movie",
   "won": false,
   "nominee": false,
-  "id": 6661
+  "id": 6661,
+  "poster": {
+    "file": "The_Super_Mario_Bros._Movie_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/44/The_Super_Mario_Bros._Movie_poster.jpg",
+    "width": 250,
+    "height": 396
+  }
 }

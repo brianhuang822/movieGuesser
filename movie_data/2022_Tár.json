@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 3046
+  "id": 3046,
+  "poster": {
+    "file": "Tár_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/19/T%C3%A1r_poster.jpg",
+    "width": 258,
+    "height": 382
+  }
 }

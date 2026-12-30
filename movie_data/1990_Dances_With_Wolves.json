@@ -14,5 +14,11 @@
   ],
   "languages": 66,
   "won": true,
-  "id": 4329
+  "id": 4329,
+  "poster": {
+    "file": "Dances_with_Wolves_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/82/Dances_with_Wolves_poster.jpg",
+    "width": 242,
+    "height": 350
+  }
 }

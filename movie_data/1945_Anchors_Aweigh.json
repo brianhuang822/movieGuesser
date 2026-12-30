@@ -14,5 +14,11 @@
   ],
   "languages": 28,
   "won": false,
-  "id": 5487
+  "id": 5487,
+  "poster": {
+    "file": "Anchors_Aweigh_(1945_Film_Poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Anchors_Aweigh_%281945_Film_Poster%29.jpg/330px-Anchors_Aweigh_%281945_Film_Poster%29.jpg",
+    "width": 330,
+    "height": 495
+  }
 }

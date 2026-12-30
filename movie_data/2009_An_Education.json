@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 5330
+  "id": 5330,
+  "poster": {
+    "file": "Education_ver3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/74/Education_ver3.jpg",
+    "width": 250,
+    "height": 188
+  }
 }

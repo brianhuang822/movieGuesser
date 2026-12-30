@@ -14,5 +14,11 @@
   ],
   "languages": 49,
   "won": false,
-  "id": 6694
+  "id": 6694,
+  "poster": {
+    "file": "All_the_president's_men.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/92/All_the_president%27s_men.jpg",
+    "width": 256,
+    "height": 388
+  }
 }

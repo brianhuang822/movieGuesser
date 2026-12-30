@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/If....",
   "won": false,
   "nominee": false,
-  "id": 7874
+  "id": 7874,
+  "poster": {
+    "file": "If_British_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/cb/If_British_poster.jpg",
+    "width": 258,
+    "height": 387
+  }
 }

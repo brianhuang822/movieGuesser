@@ -14,5 +14,11 @@
   ],
   "languages": 23,
   "won": false,
-  "id": 7550
+  "id": 7550,
+  "poster": {
+    "file": "Women_Talking_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Women_Talking_poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

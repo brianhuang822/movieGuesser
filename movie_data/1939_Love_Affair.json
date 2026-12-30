@@ -13,5 +13,11 @@
   ],
   "languages": 20,
   "won": false,
-  "id": 6378
+  "id": 6378,
+  "poster": {
+    "file": "Love_Affair.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/27/Love_Affair.jpg",
+    "width": 201,
+    "height": 300
+  }
 }

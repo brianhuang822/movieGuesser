@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Saturday_Night_and_Sunday_Morning_(film)",
   "won": false,
   "nominee": false,
-  "id": 2811
+  "id": 2811,
+  "poster": {
+    "file": "Saturday_Night_Sunday_Morning.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/b1/Saturday_Night_Sunday_Morning.jpg",
+    "width": 250,
+    "height": 190
+  }
 }

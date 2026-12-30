@@ -14,5 +14,11 @@
   ],
   "languages": 29,
   "won": false,
-  "id": 8055
+  "id": 8055,
+  "poster": {
+    "file": "Kingsolomonsmines1950.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Kingsolomonsmines1950.jpg",
+    "width": 250,
+    "height": 399
+  }
 }

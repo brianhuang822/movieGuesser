@@ -14,5 +14,11 @@
   ],
   "languages": 36,
   "won": false,
-  "id": 5437
+  "id": 5437,
+  "poster": {
+    "file": "The_Awful_Truth_(1937_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Awful_Truth_%281937_poster%29.jpg/330px-The_Awful_Truth_%281937_poster%29.jpg",
+    "width": 330,
+    "height": 500
+  }
 }

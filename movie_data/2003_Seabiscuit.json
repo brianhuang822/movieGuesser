@@ -14,5 +14,11 @@
   ],
   "languages": 32,
   "won": false,
-  "id": 2986
+  "id": 2986,
+  "poster": {
+    "file": "Seabiscuit_ver2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/eb/Seabiscuit_ver2.jpg",
+    "width": 260,
+    "height": 384
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 7522
+  "id": 7522,
+  "poster": {
+    "file": "Bengal_lancer_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/33/Bengal_lancer_movieposter.jpg",
+    "width": 254,
+    "height": 391
+  }
 }

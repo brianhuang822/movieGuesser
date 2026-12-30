@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Blade_Runner",
   "won": false,
   "nominee": false,
-  "id": 1768
+  "id": 1768,
+  "poster": {
+    "file": "Blade_Runner_(1982_poster).png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Blade_Runner_%281982_poster%29.png",
+    "width": 251,
+    "height": 380
+  }
 }

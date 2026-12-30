@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": false,
-  "id": 8165
+  "id": 8165,
+  "poster": {
+    "file": "A_Star_is_Born.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/39/A_Star_is_Born.png",
+    "width": 250,
+    "height": 375
+  }
 }

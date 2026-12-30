@@ -14,5 +14,11 @@
   ],
   "languages": 30,
   "won": false,
-  "id": 2227
+  "id": 2227,
+  "poster": {
+    "file": "Henry_V_–_1944_UK_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/29/Henry_V_%E2%80%93_1944_UK_film_poster.jpg",
+    "width": 309,
+    "height": 235
+  }
 }

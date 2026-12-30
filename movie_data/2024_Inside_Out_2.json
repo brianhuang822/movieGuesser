@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Inside_Out_2",
   "won": false,
   "nominee": false,
-  "id": 8969
+  "id": 8969,
+  "poster": {
+    "file": "Inside_Out_2_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg",
+    "width": 260,
+    "height": 385
+  }
 }

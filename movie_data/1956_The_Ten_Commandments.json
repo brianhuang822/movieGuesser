@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": false,
-  "id": 9009
+  "id": 9009,
+  "poster": {
+    "file": "The_Ten_Commandments_(1956_film_poster).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Ten_Commandments_%281956_film_poster%29.jpg/330px-The_Ten_Commandments_%281956_film_poster%29.jpg",
+    "width": 330,
+    "height": 505
+  }
 }

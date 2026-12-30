@@ -12,5 +12,11 @@
   "languages": 39,
   "wiki": "https://en.wikipedia.org/wiki/Master_and_Commander:_The_Far_Side_of_the_World",
   "won": false,
-  "id": 7416
+  "id": 7416,
+  "poster": {
+    "file": "Master_and_Commander-The_Far_Side_of_the_World_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/bf/Master_and_Commander-The_Far_Side_of_the_World_poster.png",
+    "width": 258,
+    "height": 387
+  }
 }

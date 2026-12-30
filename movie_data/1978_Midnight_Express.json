@@ -11,5 +11,11 @@
   ],
   "languages": 44,
   "won": false,
-  "id": 5782
+  "id": 5782,
+  "poster": {
+    "file": "Original_poster_for_Midnight_Express,_1978.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/52/Original_poster_for_Midnight_Express%2C_1978.jpg",
+    "width": 255,
+    "height": 390
+  }
 }

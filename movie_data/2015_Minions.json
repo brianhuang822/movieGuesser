@@ -16,5 +16,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Minions_(film)",
   "won": false,
   "nominee": false,
-  "id": 7449
+  "id": 7449,
+  "poster": {
+    "file": "Minions_(2015_film).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/1/19/Minions_%282015_film%29.jpg",
+    "width": 220,
+    "height": 330
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 25,
   "won": false,
-  "id": 7614
+  "id": 7614,
+  "poster": {
+    "file": "Big_chill_ver1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/58/Big_chill_ver1.jpg",
+    "width": 252,
+    "height": 396
+  }
 }

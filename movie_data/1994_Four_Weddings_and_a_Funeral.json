@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": false,
-  "id": 6901
+  "id": 6901,
+  "poster": {
+    "file": "Four_weddings_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/35/Four_weddings_poster.jpg",
+    "width": 266,
+    "height": 374
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 7956
+  "id": 7956,
+  "poster": {
+    "file": "Hell_or_High_Water_film_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Hell_or_High_Water_film_poster.png",
+    "width": 220,
+    "height": 326
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 66,
   "won": false,
-  "id": 8348
+  "id": 8348,
+  "poster": {
+    "file": "Django_Unchained_Poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Django_Unchained_Poster.jpg",
+    "width": 220,
+    "height": 326
+  }
 }

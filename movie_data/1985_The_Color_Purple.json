@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 7982
+  "id": 7982,
+  "poster": {
+    "file": "The_Color_Purple_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/b/be/The_Color_Purple_poster.jpg",
+    "width": 257,
+    "height": 388
+  }
 }

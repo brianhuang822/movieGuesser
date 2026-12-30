@@ -14,5 +14,11 @@
   ],
   "languages": 46,
   "won": false,
-  "id": 1898
+  "id": 1898,
+  "poster": {
+    "file": "Lady_Bird_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/6/61/Lady_Bird_poster.jpeg",
+    "width": 220,
+    "height": 325
+  }
 }

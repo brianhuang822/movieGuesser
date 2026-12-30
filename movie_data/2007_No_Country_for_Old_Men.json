@@ -15,5 +15,11 @@
   ],
   "languages": 69,
   "won": true,
-  "id": 5325
+  "id": 5325,
+  "poster": {
+    "file": "No_Country_for_Old_Men_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/No_Country_for_Old_Men_poster.jpg",
+    "width": 220,
+    "height": 324
+  }
 }

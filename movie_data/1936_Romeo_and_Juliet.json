@@ -14,5 +14,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 7809
+  "id": 7809,
+  "poster": {
+    "file": "Romeo_juliet_movieposter.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e7/Romeo_juliet_movieposter.jpg",
+    "width": 249,
+    "height": 400
+  }
 }

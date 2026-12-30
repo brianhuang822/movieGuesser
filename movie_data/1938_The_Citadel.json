@@ -14,5 +14,11 @@
   ],
   "languages": 24,
   "won": false,
-  "id": 6540
+  "id": 6540,
+  "poster": {
+    "file": "Citadellobbycard.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/53/Citadellobbycard.jpg/330px-Citadellobbycard.jpg",
+    "width": 330,
+    "height": 252
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 47,
   "won": false,
-  "id": 1985
+  "id": 1985,
+  "poster": {
+    "file": "Darkest_Hour_poster.png",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/38/Darkest_Hour_poster.png",
+    "width": 259,
+    "height": 383
+  }
 }

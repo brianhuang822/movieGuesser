@@ -13,5 +13,11 @@
   ],
   "languages": 18,
   "won": false,
-  "id": 6247
+  "id": 6247,
+  "poster": {
+    "file": "TestPilot_38.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/30/TestPilot_38.jpg",
+    "width": 318,
+    "height": 243
+  }
 }

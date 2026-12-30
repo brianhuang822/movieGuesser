@@ -14,5 +14,11 @@
   ],
   "languages": 45,
   "won": false,
-  "id": 9666
+  "id": 9666,
+  "poster": {
+    "file": "Original_movie_poster_for_Cabaret.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Original_movie_poster_for_Cabaret.jpg",
+    "width": 220,
+    "height": 338
+  }
 }

@@ -14,5 +14,11 @@
   ],
   "languages": 31,
   "won": false,
-  "id": 5452
+  "id": 5452,
+  "poster": {
+    "file": "Mutiny_0.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/55/Mutiny_0.jpg",
+    "width": 252,
+    "height": 395
+  }
 }

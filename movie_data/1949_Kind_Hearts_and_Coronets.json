@@ -15,5 +15,11 @@
   "wiki": "https://en.wikipedia.org/wiki/Kind_Hearts_and_Coronets",
   "won": false,
   "nominee": false,
-  "id": 9335
+  "id": 9335,
+  "poster": {
+    "file": "Kind_Hearts_and_Coronets.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Kind_Hearts_and_Coronets.jpg/330px-Kind_Hearts_and_Coronets.jpg",
+    "width": 330,
+    "height": 242
+  }
 }

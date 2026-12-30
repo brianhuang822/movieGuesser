@@ -14,5 +14,11 @@
   ],
   "languages": 42,
   "won": false,
-  "id": 2013
+  "id": 2013,
+  "poster": {
+    "file": "Extremely_loud_and_incredibly_close_film_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Extremely_loud_and_incredibly_close_film_poster.jpg",
+    "width": 259,
+    "height": 383
+  }
 }

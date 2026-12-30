@@ -14,5 +14,11 @@
   ],
   "languages": 52,
   "won": false,
-  "id": 4025
+  "id": 4025,
+  "poster": {
+    "file": "Atonement_UK_poster.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Atonement_UK_poster.jpg",
+    "width": 240,
+    "height": 180
+  }
 }

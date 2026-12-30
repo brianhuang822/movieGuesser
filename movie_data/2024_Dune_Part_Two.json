@@ -14,5 +14,11 @@
   "languages": 52,
   "wiki": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
   "won": false,
-  "id": 8587
+  "id": 8587,
+  "poster": {
+    "file": "Dune_Part_Two_poster.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg",
+    "width": 259,
+    "height": 384
+  }
 }

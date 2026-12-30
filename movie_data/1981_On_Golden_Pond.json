@@ -14,5 +14,11 @@
   ],
   "languages": 38,
   "won": false,
-  "id": 5350
+  "id": 5350,
+  "poster": {
+    "file": "On_golden_pond.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/34/On_golden_pond.jpg",
+    "width": 258,
+    "height": 386
+  }
 }
