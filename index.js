@@ -501,7 +501,7 @@ function hidePoster() {
 async function showPoster(film) {
     hidePoster();
     const { poster } = await loadDetails(film).catch(() => ({}));
-    if (!poster || round.film !== film || !round.outcome) return;
+    if (!poster || round?.film !== film || !round.outcome) return; // they've moved on
     const image = new Image(poster.width, poster.height);
     image.alt = `Poster for ${film.name}`;
     image.onerror = () => image.isConnected && hidePoster();
@@ -515,14 +515,14 @@ async function showPoster(film) {
 }
 
 $('fullPlot').addEventListener('toggle', async () => {
-    const { film } = round;
+    const film = round?.film;
     const box = $('fullPlotText');
-    if (!$('fullPlot').open) return;
+    if (!film || !$('fullPlot').open) return;
     try {
         const { plot } = await loadDetails(film);
-        if (round.film === film) box.replaceChildren(...plot.split(/\n+/).map(paragraph));
+        if (round?.film === film) box.replaceChildren(...plot.split(/\n+/).map(paragraph));
     } catch {
-        if (round.film === film) box.textContent = "The full plot didn't load. Close this and open it again to retry.";
+        if (round?.film === film) box.textContent = "The full plot didn't load. Close this and open it again to retry.";
     }
 });
 
