@@ -5,7 +5,7 @@ Read the plot of a film with the names taken out, and guess what it is.
 Play it at https://brianhuang822.github.io/movieGuesser
 
 - There is one daily puzzle for everyone, always a Best Picture nominee, which changes at midnight. You can go back and play any day you missed, without touching your streak.
-- Or pick your lists on the home page and play random films from them: every Best Picture nominee, AFI's 100 Greatest and the 50 biggest films at the box office.
+- Or pick your lists on the home page and play random films from them: every Best Picture nominee, AFI's 100 Greatest, the BFI's 100 British films and the 50 biggest films at the box office.
 - You can narrow the nominees to a range of years, well-known films or winners.
 - From the nominations in January to the ceremony in March, **New nominees** takes you through that year's films.
 - You get seven clues: the plot in three parts, then the year, director, cast and the shape of the title.

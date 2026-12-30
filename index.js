@@ -8,6 +8,7 @@ const LISTS = {
     oscars: 'Best Picture nominee',
     afi: "One of AFI's 100",
     boxoffice: 'Box office top 50',
+    british: "One of the BFI's 100",
 };
 
 const $ = (id) => document.getElementById(id);
